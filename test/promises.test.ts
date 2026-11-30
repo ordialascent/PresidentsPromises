@@ -210,8 +210,9 @@ describe('verdicts on the board', () => {
   });
 
   it('a verdict with an open review shows as under review, keeping the provisional reading', () => {
-    const reviewed = all.find((p) => p.verdict?.review);
-    expect(reviewed).toBeDefined();
+    // The corpus may have no open review at any given time, so open one on a copy.
+    const base = all.find((p) => p.verdict)!;
+    const reviewed = { ...base, verdict: { ...base.verdict!, review: 'Confirm the figure.' } };
     const v = verdictFor(reviewed!);
     expect(v.status).toBe('review');
     expect(v.label).toMatch(/under review/i);
