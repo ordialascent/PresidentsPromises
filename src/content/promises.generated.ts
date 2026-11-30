@@ -39687,30 +39687,37 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           "links": []
         },
         "verdict": {
-          "verdict": "indeterminate",
-          "asOf": "2026-11-16",
-          "summary": "DHS's overstay reports changed their coverage between FY2016 and FY2020, and in FY2020 travel collapsed with the pandemic. The FY2020 report gives a total overstay rate of 1.48%; a comparable FY2016 rate could not be read for this verdict.",
-          "attempt": null,
-          "review": "Suspected in-country overstay rate FY2016 vs FY2020, same visa classes (DHS Entry/Exit Overstay Reports).",
+          "verdict": "broken",
+          "asOf": "2026-11-30",
+          "summary": "The suspected in-country overstay rate for air and sea arrivals did not fall. At the end of FY2016 it was 1.25% (628,799 of 50,437,278 expected departures); at the end of FY2020 it was 1.27% (584,885 of 46,195,116). The total overstay rate was 1.47% and 1.48%. Both reports cover the same classes of admission.",
+          "attempt": "initiated",
+          "review": null,
           "evidence": [
             {
-              "what": "DHS, Fiscal Year 2020 Entry/Exit Overstay Report",
-              "url": "https://www.dhs.gov/sites/default/files/2022-08/22_0802_plcy_fy20-entry-exit-overstay-report.pdf",
+              "what": "DHS, Entry/Exit Overstay Report, Fiscal Year 2016 (Executive Summary and section IV)",
+              "url": "https://www.dhs.gov/sites/default/files/publications/Entry%20and%20Exit%20Overstay%20Report%2C%20Fiscal%20Year%202016.pdf",
               "publisher": "U.S. Department of Homeland Security",
+              "date": "2017-05-22",
+              "secondary": false
+            },
+            {
+              "what": "CBP, Fiscal Year 2020 Entry/Exit Overstay Report (Executive Summary and section IV; copy hosted by the Center for Immigration Studies)",
+              "url": "https://www.cis.org/sites/default/files/2022-01/cbp_-_fy_2020_entry_exit_overstay_report.pdf",
+              "publisher": "U.S. Customs and Border Protection",
               "date": "2021-09-30",
               "secondary": false
             },
             {
-              "what": "DHS, Fiscal Year 2016 Entry/Exit Overstay Report",
-              "url": "https://www.dhs.gov/sites/default/files/publications/Entry%20and%20Exit%20Overstay%20Report%2C%20Fiscal%20Year%202016.pdf",
-              "publisher": "U.S. Department of Homeland Security",
-              "date": "2017-05-22",
+              "what": "Presidential Memorandum on Combating High Nonimmigrant Overstay Rates",
+              "url": "https://trumpwhitehouse.archives.gov/presidential-actions/presidential-memorandum-combating-high-nonimmigrant-overstay-rates/",
+              "publisher": "The White House (archived)",
+              "date": "2019-04-22",
               "secondary": false
             }
           ],
           "uncertainty": {
             "verdict": "contested",
-            "note": "DHS pages block scripts; the FY2020 rate comes from search snippets. To be settled by comparing the suspected in-country rate for the same visa classes in both reports."
+            "note": "The change is 0.02 points, within what a method change could explain. The FY2020 report counts overstays by entry, the FY2016 report by individual. DHS calls FY2020 an anomaly because COVID-19 travel restrictions cut expected departures by 17%, which raises the rate. A reader who discounts FY2020 could call this indeterminate."
           }
         }
       },
