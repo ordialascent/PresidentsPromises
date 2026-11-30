@@ -96,9 +96,8 @@ verdicts:
 
   - promise: clinton-1996-welfare-jobs
     verdict: kept
-    as_of: 2026-11-21
-    summary: By 1999, 6.8 million people had left welfare since 1993, three-quarters of them after the 1996 law, and the Welfare to Work Partnership's firms reported hiring more than a million welfare recipients by 2000.
-    review: "Welfare to Work Partnership (or HHS TANF annual report): number of welfare recipients hired into jobs by end of 2000 (about 1.1 million, from memory)."
+    as_of: 2026-11-30
+    summary: By 1999, 6.8 million people had left welfare since 1993, three-quarters of them after the 1996 law. By August 2000, the more than 20,000 businesses of the Welfare to Work Partnership had hired an estimated 1.1 million former welfare recipients.
     evidence:
       - what: Remarks at the National Welfare to Work Forum, Chicago (6.8 million left welfare since 1993; three-quarters after August 1996)
         url: https://www.presidency.ucsb.edu/documents/opening-remarks-the-national-welfare-work-forum-chicago-illinois
@@ -108,9 +107,13 @@ verdicts:
         url: https://www.presidency.ucsb.edu/documents/address-before-joint-session-the-congress-the-state-the-union-6
         publisher: The American Presidency Project
         date: 1999-01-19
+      - what: Statement on Welfare Reform, Public Papers of the Presidents, 2000, Book II ("hired an estimated 1.1 million former welfare recipients")
+        url: https://www.govinfo.gov/content/pkg/PPP-2000-book2/html/PPP-2000-book2-doc-pg1673.htm
+        publisher: govinfo (U.S. Government Publishing Office)
+        date: 2000-08-22
     uncertainty:
       verdict: probable
-      note: People leaving welfare are not the same as people hired into new jobs; the verdict rests on the hiring count still to be confirmed.
+      note: The 1.1 million is the Partnership's own estimate, relayed by the White House and not independently audited; it does not separate new jobs from existing openings.
 
   # ---- crime ----------------------------------------------------------------
 
@@ -214,14 +217,17 @@ verdicts:
 
   - promise: clinton-1996-search-every-plane
     verdict: indeterminate
-    as_of: 2026-11-21
-    summary: In July 1996 he ordered preflight inspections of every plane flying to or from the United States, every cabin and cargo hold, but no readable record shows whether the order held for every flight through the term.
-    review: "FAA security directives or GAO/DOT IG: whether preflight searches of all international flights (cabin and hold) stayed required through 2000."
+    as_of: 2026-11-30
+    summary: In July 1996 he ordered preflight inspections of every plane flying to or from the United States, every cabin and cargo hold, but no public record shows whether the order held for every flight through the term. The FAA security directives that would show it are not public, and GAO's reports do not say.
     evidence:
       - what: Remarks announcing measures to improve aviation safety and security ("we will require preflight inspections for any plane flying to or from the United States, every plane, every cabin, every cargo hold, every time")
         url: https://www.presidency.ucsb.edu/documents/remarks-announcing-measures-improve-aviation-safety-and-security-jamaica-new-york
         publisher: The American Presidency Project
         date: 1996-07-25
+      - what: GAO, Aviation Security, Additional Actions Needed to Meet Domestic and International Challenges (GAO/T-RCED-96-251; confirms the July 1996 measures, "additional inspections of aircraft"), archived copy
+        url: https://webarchive.library.unt.edu/web/20090109025758/http://www.gao.gov/archive/1996/rc96251t.pdf
+        publisher: U.S. Government Accountability Office
+        date: 1996-09-11
     uncertainty:
       verdict: contested
-      note: Kept if the requirement stayed in force; the record of its enforcement is not public in readable form.
+      note: Kept if the requirement stayed in force. FAA security directives are sensitive security information and not published, so this is unlikely to be settled.

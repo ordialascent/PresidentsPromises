@@ -117,9 +117,8 @@ verdicts:
 
   - promise: bush-1988-head-start
     verdict: kept
-    as_of: 2026-11-25
-    summary: Head Start funding rose from $1.552 billion in FY1990 to $2.202 billion in FY1992, after he asked for record increases, and the 1990 Head Start Expansion and Quality Improvement Act set aside money to expand it; funded enrollment rose from about 450,000 to about 620,000.
-    review: "ACF Head Start Program Facts: funded enrollment FY1988 (~448,000) and FY1992 (~621,000) (from memory)"
+    as_of: 2026-11-30
+    summary: Head Start funding rose from $1.206 billion in FY1988 to $2.202 billion in FY1992, after he asked for record increases, and the 1990 Head Start Expansion and Quality Improvement Act set aside money to expand it; funded enrollment rose from 448,464 to 621,078.
     evidence:
       - what: CRS RL30952, Head Start - Background and Funding, Table 3 (Head Start funding FY1990-FY2013)
         url: https://www.everycrsreport.com/reports/RL30952.html
@@ -134,6 +133,10 @@ verdicts:
         url: https://www.presidency.ucsb.edu/documents/address-before-joint-session-the-congress-the-state-the-union-2
         publisher: The American Presidency Project
         date: 1990-01-31
+      - what: HHS Administration for Children and Families, Head Start Program Fact Sheet, enrollment history by fiscal year (archived copy)
+        url: https://webarchive.library.unt.edu/web/20090807205051/http://www.acf.hhs.gov/programs/ohs/about/fy2003.html
+        publisher: U.S. Department of Health and Human Services
+        date: 2008-06-18
     uncertainty: { verdict: clear }
 
   - promise: bush-1988-college-savings
@@ -180,9 +183,8 @@ verdicts:
 
   - promise: bush-1988-ocean-dumping
     verdict: kept
-    as_of: 2026-11-25
-    summary: The 1988 Ocean Dumping Ban Act made dumping sewage sludge and industrial waste in the ocean unlawful after 31 December 1991; the last sludge dumping (New York and New Jersey) ended in June 1992.
-    review: "EPA: date the last sewage sludge dumping at the 106-Mile Site ended (June 1992, from memory)"
+    as_of: 2026-11-30
+    summary: The 1988 Ocean Dumping Ban Act made dumping sewage sludge and industrial waste in the ocean unlawful after 31 December 1991. The New Jersey authorities stopped by March 1991, and New York City, the last city still dumping sludge, stopped by 30 June 1992, which EPA called the end of the practice for all cities in the nation.
     evidence:
       - what: Ocean Dumping Ban Act of 1988, Pub. L. 100-688, Title I (sec. 104B, unlawful after 31 Dec 1991)
         url: https://www.govinfo.gov/content/pkg/STATUTE-102/pdf/STATUTE-102-Pg4139.pdf
@@ -192,6 +194,10 @@ verdicts:
         url: https://www.epa.gov/ocean-dumping/learn-about-ocean-dumping
         publisher: U.S. Environmental Protection Agency
         date: 2026-11-25
+      - what: EPA, "EPA Declares End of Ocean Dumping as New York City Ceases" (press release)
+        url: https://www.epa.gov/archive/epa/aboutepa/reilly-new-york-mark-end-sewage-sludge-dumping.html
+        publisher: U.S. Environmental Protection Agency
+        date: 1992-06-30
     uncertainty:
       verdict: probable
       note: The ban was signed by his predecessor in November 1988; the verdict judges the outcome, which is what the promise names.

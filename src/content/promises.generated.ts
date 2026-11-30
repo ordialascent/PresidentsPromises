@@ -3206,10 +3206,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-25",
-          "summary": "Head Start funding rose from $1.552 billion in FY1990 to $2.202 billion in FY1992, after he asked for record increases, and the 1990 Head Start Expansion and Quality Improvement Act set aside money to expand it; funded enrollment rose from about 450,000 to about 620,000.",
+          "asOf": "2026-11-30",
+          "summary": "Head Start funding rose from $1.206 billion in FY1988 to $2.202 billion in FY1992, after he asked for record increases, and the 1990 Head Start Expansion and Quality Improvement Act set aside money to expand it; funded enrollment rose from 448,464 to 621,078.",
           "attempt": null,
-          "review": "ACF Head Start Program Facts: funded enrollment FY1988 (~448,000) and FY1992 (~621,000) (from memory)",
+          "review": null,
           "evidence": [
             {
               "what": "CRS RL30952, Head Start - Background and Funding, Table 3 (Head Start funding FY1990-FY2013)",
@@ -3230,6 +3230,13 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "url": "https://www.presidency.ucsb.edu/documents/address-before-joint-session-the-congress-the-state-the-union-2",
               "publisher": "The American Presidency Project",
               "date": "1990-01-31",
+              "secondary": false
+            },
+            {
+              "what": "HHS Administration for Children and Families, Head Start Program Fact Sheet, enrollment history by fiscal year (archived copy)",
+              "url": "https://webarchive.library.unt.edu/web/20090807205051/http://www.acf.hhs.gov/programs/ohs/about/fy2003.html",
+              "publisher": "U.S. Department of Health and Human Services",
+              "date": "2008-06-18",
               "secondary": false
             }
           ],
@@ -3504,10 +3511,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-25",
-          "summary": "The 1988 Ocean Dumping Ban Act made dumping sewage sludge and industrial waste in the ocean unlawful after 31 December 1991; the last sludge dumping (New York and New Jersey) ended in June 1992.",
+          "asOf": "2026-11-30",
+          "summary": "The 1988 Ocean Dumping Ban Act made dumping sewage sludge and industrial waste in the ocean unlawful after 31 December 1991. The New Jersey authorities stopped by March 1991, and New York City, the last city still dumping sludge, stopped by 30 June 1992, which EPA called the end of the practice for all cities in the nation.",
           "attempt": null,
-          "review": "EPA: date the last sewage sludge dumping at the 106-Mile Site ended (June 1992, from memory)",
+          "review": null,
           "evidence": [
             {
               "what": "Ocean Dumping Ban Act of 1988, Pub. L. 100-688, Title I (sec. 104B, unlawful after 31 Dec 1991)",
@@ -3521,6 +3528,13 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "url": "https://www.epa.gov/ocean-dumping/learn-about-ocean-dumping",
               "publisher": "U.S. Environmental Protection Agency",
               "date": "2026-11-25",
+              "secondary": false
+            },
+            {
+              "what": "EPA, \"EPA Declares End of Ocean Dumping as New York City Ceases\" (press release)",
+              "url": "https://www.epa.gov/archive/epa/aboutepa/reilly-new-york-mark-end-sewage-sludge-dumping.html",
+              "publisher": "U.S. Environmental Protection Agency",
+              "date": "1992-06-30",
               "secondary": false
             }
           ],
@@ -6783,10 +6797,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "partly",
-          "asOf": "2026-11-23",
-          "summary": "Some of the Commission's main recommendations were carried out (a national AIDS policy coordinator in 1993, a White House conference in 1995, more money for care and research), but not health coverage for all people with HIV, and the ban on federal money for needle exchange stayed.",
+          "asOf": "2026-11-30",
+          "summary": "Some of the Commission's main recommendations were carried out. He named the first national AIDS policy coordinator in June 1993, held a White House conference in 1995, and Ryan White CARE Act funding rose from $385 million in FY1993 to $757 million in FY1996. Health coverage for all people with HIV did not come, and the ban on federal money for needle exchange stayed.",
           "attempt": null,
-          "review": "Confirm against the Commission's 1993 final report which recommendations were met by Jan 1997: AIDS coordinator appointed June 1993; Ryan White CARE Act funding about $350M (FY1993) to about $750M (FY1996); needle-exchange funding ban unchanged (from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "National Commission on AIDS, final report \"AIDS - An Expanding Tragedy\" (June 1993) and earlier recommendations",
@@ -6801,11 +6815,25 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "publisher": "The American Presidency Project",
               "date": "1995-12-06",
               "secondary": false
+            },
+            {
+              "what": "President's comments at AIDS announcement (appointment of Kristine Gebbie as the first AIDS Policy Coordinator)",
+              "url": "https://clintonwhitehouse6.archives.gov/1993/06/1993-06-25-presidents-comments-at-aids-announcement.html",
+              "publisher": "The White House (archived)",
+              "date": "1993-06-25",
+              "secondary": false
+            },
+            {
+              "what": "CRS RL33279, The Ryan White HIV/AIDS Program, Table 1 (funding by part, FY1991 onward)",
+              "url": "https://www.everycrsreport.com/reports/RL33279.html",
+              "publisher": "Congressional Research Service (via EveryCRSReport)",
+              "date": null,
+              "secondary": true
             }
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "Which recommendations count as central is a judgement call (see the promise's ambiguity)."
+            "note": "Which recommendations count as central is a judgement call (see the promise's ambiguity). That the needle-exchange funding ban stayed rests on secondary accounts."
           }
         }
       },
@@ -8161,10 +8189,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-23",
-          "summary": "Bank failures in 1993-1996 were paid from the FDIC's Bank Insurance Fund, financed by bank premiums; the Fund repaid its earlier Treasury borrowing and reached its target reserve ratio in 1995. Taxpayer money did go to the separate savings and loan cleanup (RTC Completion Act, December 1993).",
+          "asOf": "2026-11-30",
+          "summary": "Bank failures in 1993-1996 were paid from the FDIC's Bank Insurance Fund, financed by bank premiums. The Fund borrowed nothing new in 1993, repaid the last of its 1991-92 Federal Financing Bank borrowing on 6 August 1993, never used its Treasury credit line, and reached its target reserve ratio in May 1995. Taxpayer money did go to the separate savings and loan cleanup (RTC Completion Act, December 1993).",
           "attempt": null,
-          "review": "Confirm in the FDIC 1995 annual report that the Bank Insurance Fund drew no Treasury funds in 1993-1996 and had repaid its earlier borrowing (from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "FDIC Financial Institution Letter FIL-58-95 (Bank Insurance Fund recapitalised at end of May 1995, 1.267 percent of insured deposits)",
@@ -8181,6 +8209,13 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "secondary": false
             },
             {
+              "what": "FDIC Annual Report 1993, Bank Insurance Fund financial statements, Note 9 (\"This obligation was fully satisfied on August 6, 1993\")",
+              "url": "https://www.fdic.gov/about/financial-reports/reports/archives/fdic-ar-1993.pdf",
+              "publisher": "Federal Deposit Insurance Corporation",
+              "date": null,
+              "secondary": false
+            },
+            {
               "what": "Statement on Signing the Resolution Trust Corporation Completion Act (S. 714, Pub. L. 103-204; taxpayer funds for thrift failures)",
               "url": "https://www.presidency.ucsb.edu/documents/statement-signing-the-resolution-trust-corporation-completion-act",
               "publisher": "The American Presidency Project",
@@ -8190,7 +8225,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           ],
           "uncertainty": {
             "verdict": "contested",
-            "note": "If savings and loans count as \"banks\", the RTC Completion Act's taxpayer money makes this broken."
+            "note": "If savings and loans count as \"banks\", the RTC Completion Act's taxpayer money makes this broken. The 1996 annual report was not read; 1993-1995 are confirmed."
           }
         }
       },
@@ -10415,10 +10450,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-21",
-          "summary": "By 1999, 6.8 million people had left welfare since 1993, three-quarters of them after the 1996 law, and the Welfare to Work Partnership's firms reported hiring more than a million welfare recipients by 2000.",
+          "asOf": "2026-11-30",
+          "summary": "By 1999, 6.8 million people had left welfare since 1993, three-quarters of them after the 1996 law. By August 2000, the more than 20,000 businesses of the Welfare to Work Partnership had hired an estimated 1.1 million former welfare recipients.",
           "attempt": null,
-          "review": "Welfare to Work Partnership (or HHS TANF annual report): number of welfare recipients hired into jobs by end of 2000 (about 1.1 million, from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "Remarks at the National Welfare to Work Forum, Chicago (6.8 million left welfare since 1993; three-quarters after August 1996)",
@@ -10433,11 +10468,18 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "publisher": "The American Presidency Project",
               "date": "1999-01-19",
               "secondary": false
+            },
+            {
+              "what": "Statement on Welfare Reform, Public Papers of the Presidents, 2000, Book II (\"hired an estimated 1.1 million former welfare recipients\")",
+              "url": "https://www.govinfo.gov/content/pkg/PPP-2000-book2/html/PPP-2000-book2-doc-pg1673.htm",
+              "publisher": "govinfo (U.S. Government Publishing Office)",
+              "date": "2000-08-22",
+              "secondary": false
             }
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "People leaving welfare are not the same as people hired into new jobs; the verdict rests on the hiring count still to be confirmed."
+            "note": "The 1.1 million is the Partnership's own estimate, relayed by the White House and not independently audited; it does not separate new jobs from existing openings."
           }
         }
       },
@@ -10938,10 +10980,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "indeterminate",
-          "asOf": "2026-11-21",
-          "summary": "In July 1996 he ordered preflight inspections of every plane flying to or from the United States, every cabin and cargo hold, but no readable record shows whether the order held for every flight through the term.",
+          "asOf": "2026-11-30",
+          "summary": "In July 1996 he ordered preflight inspections of every plane flying to or from the United States, every cabin and cargo hold, but no public record shows whether the order held for every flight through the term. The FAA security directives that would show it are not public, and GAO's reports do not say.",
           "attempt": null,
-          "review": "FAA security directives or GAO/DOT IG: whether preflight searches of all international flights (cabin and hold) stayed required through 2000.",
+          "review": null,
           "evidence": [
             {
               "what": "Remarks announcing measures to improve aviation safety and security (\"we will require preflight inspections for any plane flying to or from the United States, every plane, every cabin, every cargo hold, every time\")",
@@ -10949,11 +10991,18 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "publisher": "The American Presidency Project",
               "date": "1996-07-25",
               "secondary": false
+            },
+            {
+              "what": "GAO, Aviation Security, Additional Actions Needed to Meet Domestic and International Challenges (GAO/T-RCED-96-251; confirms the July 1996 measures, \"additional inspections of aircraft\"), archived copy",
+              "url": "https://webarchive.library.unt.edu/web/20090109025758/http://www.gao.gov/archive/1996/rc96251t.pdf",
+              "publisher": "U.S. Government Accountability Office",
+              "date": "1996-09-11",
+              "secondary": false
             }
           ],
           "uncertainty": {
             "verdict": "contested",
-            "note": "Kept if the requirement stayed in force; the record of its enforcement is not public in readable form."
+            "note": "Kept if the requirement stayed in force. FAA security directives are sensitive security information and not published, so this is unlikely to be settled."
           }
         }
       },
@@ -22423,16 +22472,16 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "broken",
-          "asOf": "2026-11-15",
-          "summary": "The number of WIA adult and dislocated-worker exiters who received training declined steadily from program year 2004 to 2008. It did not double.",
+          "asOf": "2026-11-30",
+          "summary": "The number of WIA adult and dislocated-worker exiters who received training fell every year, from 202,399 in program year 2004 to 146,501 in program year 2008. It did not double.",
           "attempt": "initiated",
-          "review": "Exact trainee counts for program years 2004 and 2008 (DOL TEN 34-09).",
+          "review": null,
           "evidence": [
             {
               "what": "Training and Employment Notice 34-09, WIA training trends PY2004-PY2008",
               "url": "https://www.dol.gov/sites/dolgov/files/ETA/advisories/TEN/2010/ten34-09.pdf",
               "publisher": "U.S. Department of Labor, Employment and Training Administration",
-              "date": null,
+              "date": "2010-03-18",
               "secondary": false
             },
             {
@@ -22444,8 +22493,8 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             }
           ],
           "uncertainty": {
-            "verdict": "clear",
-            "note": null
+            "verdict": "probable",
+            "note": "All WIA adult and dislocated-worker exiters, trained or not, rose from 410,894 to 1,121,126, mostly because job seekers were co-enrolled from the Employment Service. The verdict counts training participants, the object of the promise and of his April 2004 proposal."
           }
         }
       },
@@ -22844,22 +22893,22 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "partly",
-          "asOf": "2026-11-15",
-          "summary": "Health centres opened in many poor counties, but not all. In 2007 HRSA still targeted 200 high-poverty counties with no health centre site and funded 75 of them; a 2008 round funded up to 40 more.",
+          "asOf": "2026-11-30",
+          "summary": "Health centres opened in many poor counties, but not all. In 2007 HRSA still targeted up to 200 high-poverty counties with no health centre site, and the competition funded sites in 75 of them.",
           "attempt": null,
-          "review": "Any count of poor counties without a health centre in 2008 (GAO-08-723).",
+          "review": null,
           "evidence": [
             {
               "what": "GAO-08-723, Health Resources and Services Administration — expansion of health centre sites, including the FY2007 High Poverty County competition",
-              "url": "https://www.gao.gov/assets/a279451.html",
-              "publisher": "U.S. Government Accountability Office",
-              "date": null,
+              "url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-08-723/html/GAOREPORTS-GAO-08-723.htm",
+              "publisher": "U.S. Government Accountability Office (via GovInfo)",
+              "date": "2008-08-08",
               "secondary": false
             }
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "No count of poor counties still without a centre at the deadline was found; the 2007 and 2008 rounds together could not have covered all 200 targeted counties."
+            "note": "No count of poor counties still without a centre at the deadline was found; whether a 2008 round funded more of the targeted counties was not checked."
           }
         }
       },
@@ -23532,10 +23581,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-15",
+          "asOf": "2026-11-30",
           "summary": "The maximum Pell grant rose from $4,050 in 2004-05 to $4,731 in 2008-09 ($4,241 appropriated plus the $490 add-on created in 2007).",
           "attempt": null,
-          "review": "2004-05 maximum Pell award of $4,050 (ed.gov; from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "Consolidated Appropriations Act, 2008 (Pub. L. 110-161), Division G (maximum Pell grant $4,241 for 2008-09)",
@@ -23550,6 +23599,13 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "publisher": "GovInfo (U.S. Government Publishing Office)",
               "date": "2007-09-27",
               "secondary": false
+            },
+            {
+              "what": "CRS R45418, Federal Pell Grant Program of the Higher Education Act, Primer (maximum award by award year)",
+              "url": "https://www.everycrsreport.com/reports/R45418.html",
+              "publisher": "Congressional Research Service (via EveryCRSReport)",
+              "date": "2018-11-28",
+              "secondary": true
             }
           ],
           "uncertainty": {
@@ -25049,16 +25105,23 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "indeterminate",
-          "asOf": "2026-11-15",
-          "summary": "The official figures straddle the target. Secretary Rice told the Senate on 18 January 2005 that 120,000 Iraqi troops were trained; the Defense Department reported about 136,000 by mid-February. GAO found the counts unreliable.",
+          "asOf": "2026-11-30",
+          "summary": "The official figures straddle the target. The State Department's report for late December 2004 gives components, not a total (50,798 police trained and equipped by 27 December). Secretary Rice told the Senate on 18 January 2005 that 120,000 Iraqi troops were trained; the Defense Department reported about 136,000 by mid-February. GAO found the counts unreliable.",
           "attempt": null,
-          "review": "An official Iraqi security forces count dated near 31 December 2004.",
+          "review": "State Department Iraq Weekly Status Report of 29 Dec 2004 or 5 Jan 2005: total Iraqi security forces trained and equipped.",
           "evidence": [
             {
               "what": "GAO-05-431T, Rebuilding Iraq (reliability of reported Iraqi force numbers)",
               "url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-05-431T/html/GAOREPORTS-GAO-05-431T.htm",
               "publisher": "U.S. Government Accountability Office (via GovInfo)",
               "date": "2005-03-14",
+              "secondary": false
+            },
+            {
+              "what": "State Department, Section 2207 Report to Congress, January 2005, Appendix I (security forces, as of late December 2004), archived copy",
+              "url": "https://webarchive.library.unt.edu/eot2008/20081011043749/http://www.state.gov/documents/organization/40475.pdf",
+              "publisher": "U.S. Department of State",
+              "date": "2005-01-05",
               "secondary": false
             }
           ],
@@ -26058,16 +26121,16 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "indeterminate",
-          "asOf": "2026-11-15",
-          "summary": "The measures disagree. Unincorporated self-employment fell over the term, while incorporated self-employment and the number of nonemployer businesses rose. No official series measures the share of Americans who own a business.",
+          "asOf": "2026-11-30",
+          "summary": "The measures disagree. Unincorporated self-employment fell from 10.43 million (7.5% of employment) in 2004 to 10.08 million (6.9%) in 2008, while incorporated self-employment rose from 5.15 million (3.7%) to 5.78 million (4.0%). Together the number of self-employed rose slightly and their share of employment fell slightly. No official series measures the share of Americans who own a business.",
           "attempt": null,
-          "review": "Self-employment trend 2004-2008 (BLS Monthly Labor Review, September 2010).",
+          "review": null,
           "evidence": [
             {
               "what": "Self-employment in the United States, Monthly Labor Review, September 2010 (incorporated and unincorporated self-employment, 1994-2009)",
               "url": "https://www.bls.gov/opub/mlr/2010/09/art2full.pdf",
               "publisher": "Bureau of Labor Statistics",
-              "date": null,
+              "date": "2010-09-01",
               "secondary": false
             }
           ],

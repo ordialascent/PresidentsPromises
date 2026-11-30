@@ -128,20 +128,21 @@ verdicts:
 
   - promise: bush-2004-job-training-double
     verdict: broken
-    review: 'Exact trainee counts for program years 2004 and 2008 (DOL TEN 34-09).'
-    as_of: 2026-11-15
-    summary: The number of WIA adult and dislocated-worker exiters who received training declined steadily from program year 2004 to 2008. It did not double.
+    as_of: 2026-11-30
+    summary: The number of WIA adult and dislocated-worker exiters who received training fell every year, from 202,399 in program year 2004 to 146,501 in program year 2008. It did not double.
     attempt: initiated
     evidence:
       - what: Training and Employment Notice 34-09, WIA training trends PY2004-PY2008
         url: https://www.dol.gov/sites/dolgov/files/ETA/advisories/TEN/2010/ten34-09.pdf
         publisher: U.S. Department of Labor, Employment and Training Administration
+        date: 2010-03-18
       - what: White House fact sheet proposing reforms to double the number of workers trained (formal proposal)
         url: https://georgewbush-whitehouse.archives.gov/news/releases/2004/04/print/text/20040405-7.html
         publisher: The White House (archived)
         date: 2004-04-05
     uncertainty:
-      verdict: clear
+      verdict: probable
+      note: All WIA adult and dislocated-worker exiters, trained or not, rose from 410,894 to 1,121,126, mostly because job seekers were co-enrolled from the Employment Service. The verdict counts training participants, the object of the promise and of his April 2004 proposal.
 
   - promise: bush-2004-community-colleges
     verdict: kept
@@ -191,13 +192,13 @@ verdicts:
 
   - promise: bush-2004-own-businesses
     verdict: indeterminate
-    review: 'Self-employment trend 2004-2008 (BLS Monthly Labor Review, September 2010).'
-    as_of: 2026-11-15
-    summary: The measures disagree. Unincorporated self-employment fell over the term, while incorporated self-employment and the number of nonemployer businesses rose. No official series measures the share of Americans who own a business.
+    as_of: 2026-11-30
+    summary: The measures disagree. Unincorporated self-employment fell from 10.43 million (7.5% of employment) in 2004 to 10.08 million (6.9%) in 2008, while incorporated self-employment rose from 5.15 million (3.7%) to 5.78 million (4.0%). Together the number of self-employed rose slightly and their share of employment fell slightly. No official series measures the share of Americans who own a business.
     evidence:
       - what: Self-employment in the United States, Monthly Labor Review, September 2010 (incorporated and unincorporated self-employment, 1994-2009)
         url: https://www.bls.gov/opub/mlr/2010/09/art2full.pdf
         publisher: Bureau of Labor Statistics
+        date: 2010-09-01
     uncertainty:
       verdict: contested
       note: Unincorporated self-employment gives broken; incorporated self-employment or business counts give kept.
@@ -248,16 +249,16 @@ verdicts:
 
   - promise: bush-2004-health-centers
     verdict: partly
-    review: 'Any count of poor counties without a health centre in 2008 (GAO-08-723).'
-    as_of: 2026-11-15
-    summary: Health centres opened in many poor counties, but not all. In 2007 HRSA still targeted 200 high-poverty counties with no health centre site and funded 75 of them; a 2008 round funded up to 40 more.
+    as_of: 2026-11-30
+    summary: Health centres opened in many poor counties, but not all. In 2007 HRSA still targeted up to 200 high-poverty counties with no health centre site, and the competition funded sites in 75 of them.
     evidence:
       - what: GAO-08-723, Health Resources and Services Administration — expansion of health centre sites, including the FY2007 High Poverty County competition
-        url: https://www.gao.gov/assets/a279451.html
-        publisher: U.S. Government Accountability Office
+        url: https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-08-723/html/GAOREPORTS-GAO-08-723.htm
+        publisher: U.S. Government Accountability Office (via GovInfo)
+        date: 2008-08-08
     uncertainty:
       verdict: probable
-      note: No count of poor counties still without a centre at the deadline was found; the 2007 and 2008 rounds together could not have covered all 200 targeted counties.
+      note: No count of poor counties still without a centre at the deadline was found; whether a 2008 round funded more of the targeted counties was not checked.
 
   - promise: bush-2004-child-health-enroll
     verdict: kept
@@ -372,8 +373,7 @@ verdicts:
 
   - promise: bush-2004-pell-grants
     verdict: kept
-    review: '2004-05 maximum Pell award of $4,050 (ed.gov; from memory).'
-    as_of: 2026-11-15
+    as_of: 2026-11-30
     summary: The maximum Pell grant rose from $4,050 in 2004-05 to $4,731 in 2008-09 ($4,241 appropriated plus the $490 add-on created in 2007).
     evidence:
       - what: Consolidated Appropriations Act, 2008 (Pub. L. 110-161), Division G (maximum Pell grant $4,241 for 2008-09)
@@ -384,6 +384,11 @@ verdicts:
         url: https://www.govinfo.gov/content/pkg/PLAW-110publ84/html/PLAW-110publ84.htm
         publisher: GovInfo (U.S. Government Publishing Office)
         date: 2007-09-27
+      - what: CRS R45418, Federal Pell Grant Program of the Higher Education Act, Primer (maximum award by award year)
+        url: https://www.everycrsreport.com/reports/R45418.html
+        publisher: Congressional Research Service (via EveryCRSReport)
+        date: 2018-11-28
+        secondary: true
     uncertainty:
       verdict: clear
 
@@ -471,14 +476,18 @@ verdicts:
 
   - promise: bush-2004-iraqi-troops-125k
     verdict: indeterminate
-    review: 'An official Iraqi security forces count dated near 31 December 2004.'
-    as_of: 2026-11-15
-    summary: The official figures straddle the target. Secretary Rice told the Senate on 18 January 2005 that 120,000 Iraqi troops were trained; the Defense Department reported about 136,000 by mid-February. GAO found the counts unreliable.
+    review: 'State Department Iraq Weekly Status Report of 29 Dec 2004 or 5 Jan 2005: total Iraqi security forces trained and equipped.'
+    as_of: 2026-11-30
+    summary: The official figures straddle the target. The State Department's report for late December 2004 gives components, not a total (50,798 police trained and equipped by 27 December). Secretary Rice told the Senate on 18 January 2005 that 120,000 Iraqi troops were trained; the Defense Department reported about 136,000 by mid-February. GAO found the counts unreliable.
     evidence:
       - what: GAO-05-431T, Rebuilding Iraq (reliability of reported Iraqi force numbers)
         url: https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-05-431T/html/GAOREPORTS-GAO-05-431T.htm
         publisher: U.S. Government Accountability Office (via GovInfo)
         date: 2005-03-14
+      - what: State Department, Section 2207 Report to Congress, January 2005, Appendix I (security forces, as of late December 2004), archived copy
+        url: https://webarchive.library.unt.edu/eot2008/20081011043749/http://www.state.gov/documents/organization/40475.pdf
+        publisher: U.S. Department of State
+        date: 2005-01-05
     uncertainty:
       verdict: contested
       note: No official count dated 31 December 2004 was found. Rice's January figure gives broken; the February figure, read back, could give kept.
