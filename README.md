@@ -22,14 +22,15 @@ Every promise comes from the same three source types, for every term:
 - the **final general-election debate** (the winner's turns only),
 - the **inaugural address**.
 
-Seven terms so far (2001–2029). Each source is kept verbatim and numbered in
+Twelve terms so far (1981–2029). Each source is kept verbatim and numbered in
 `corpus/`, and every promise cites the exact lines it came from. How a sentence
 becomes a promise (or an ambition, or nothing) is written down in
 [corpus/PROTOCOL.md](corpus/PROTOCOL.md) and applied the same way to every
 president. A statement from any other kind of occasion (a summit, an interview,
 a press release) is not used, because not every president has one.
 
-Kept/broken readings are not published yet.
+Every verifiable promise carries a kept, partly, broken, pending or indeterminate
+verdict, and every verdict cites its evidence.
 
 ## Shape of the thing
 

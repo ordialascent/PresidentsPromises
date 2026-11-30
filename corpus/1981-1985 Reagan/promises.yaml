@@ -1,0 +1,966 @@
+# Promises and ambitions of Ronald Reagan's 1981-1985 term, extracted under
+# corpus/PROTOCOL.md (protocol 1) from three sources: the 1980 acceptance
+# speech, the 1980 final debate (Reagan's turns) and the 1981 inaugural.
+# Every source occurrence is named by an include row in that source's
+# screening ledger (<year>-<kind>.screening.yaml); `npm run validate` checks both.
+#
+# 40 promises (high 2, medium 12, low 26)
+# 14 ambitions (high 2, medium 2, low 10)
+# Deadlines default to the end of the term (1985-01-20).
+
+protocol: 1
+promises:
+  # ---- inaugural ----------------------------------------------------------
+  - id: reagan-1980-act-now
+    kind: promise
+    sources:
+    - in: inaugural
+      ref: ¶7.4
+      quote: "We are going to begin to act, beginning today."
+    - in: inaugural
+      ref: ¶7.3
+      quote: "We must act today in order to preserve tomorrow."
+    restatement: "Begin acting on the economy and the deficit from the first day."
+    type: action
+    theme: budget
+    deadline: { stated: "beginning today", applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-healthy-economy
+    kind: ambition
+    sources:
+    - in: inaugural
+      ref: ¶11.1
+      quote: "this administration's objective will be a healthy, vigorous, growing economy that provides equal opportunities for all Americans, with no barriers born of bigotry or discrimination."
+    restatement: "Aim for a healthy, growing economy with equal opportunity for all."
+    type: outcome
+    theme: economy
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: probable
+      note: "No trigger; \"objective\" states an aim, so it is read as an ambition."
+    links: []
+
+  - id: reagan-1980-curb-federal-size
+    kind: ambition
+    sources:
+    - in: inaugural
+      ref: ¶13.1
+      quote: "It is my intention to curb the size and influence of the Federal establishment"
+    restatement: "Curb the size and influence of the federal government."
+    group: reagan-1980-federal-establishment
+    type: outcome
+    theme: government
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: medium
+      object: the size of the federal government
+      record: OMB historical tables (outlays as a share of GDP; federal civilian employment)
+      criterion: the federal government is smaller at the deadline than when he took office
+      ambiguity: "\"Size\" names no measure; outlays as a share of GDP are read as the measure, civilian employment would be another."
+    uncertainty:
+      extraction: probable
+      note: "\"It is my intention\" is read like \"I intend to\" (soft)."
+    links: []
+
+  - id: reagan-1980-states-powers
+    kind: ambition
+    sources:
+    - in: inaugural
+      ref: ¶13.1
+      quote: "to demand recognition of the distinction between the powers granted to the Federal Government and those reserved to the States or to the people."
+    restatement: "Insist on the line between federal powers and those reserved to the states."
+    group: reagan-1980-federal-establishment
+    type: ongoing
+    theme: government
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: probable
+      note: "\"It is my intention\" is read like \"I intend to\" (soft)."
+    links: []
+
+  - id: reagan-1980-compassion
+    kind: promise
+    sources:
+    - in: inaugural
+      ref: ¶19.1
+      quote: "We shall reflect the compassion that is so much a part of your makeup."
+    restatement: "Govern with the people's compassion."
+    type: ongoing
+    theme: welfare
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-propose-recovery
+    kind: promise
+    sources:
+    - in: inaugural
+      ref: ¶21.1
+      quote: "In the days ahead I will propose removing the roadblocks that have slowed our economy and reduced productivity."
+    restatement: "Propose removing the obstacles that slow the economy."
+    type: action
+    theme: economy
+    deadline: { stated: "in the days ahead", applied: 1985-01-20 }
+    verifiability:
+      level: medium
+      object: his proposals to Congress on the economy
+      record: the President's public papers (messages and addresses to Congress)
+      criterion: he sends Congress proposals to remove obstacles to economic growth
+      ambiguity: "The \"roadblocks\" are not named; proposals to cut taxes, spending or regulation count."
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-balance-levels
+    kind: promise
+    sources:
+    - in: inaugural
+      ref: ¶21.2
+      quote: "Steps will be taken aimed at restoring the balance between the various levels of government."
+    restatement: "Take steps to restore the balance between federal, state and local government."
+    type: action
+    theme: government
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: probable
+      note: "Passive voice; the steps are read as his administration's."
+    links: []
+
+  - id: reagan-1980-reawaken-industry
+    kind: promise
+    sources:
+    - in: inaugural
+      ref: ¶21.4-21.5
+      quote: "to reawaken this industrial giant"
+    restatement: "Revive American industry, as a first priority."
+    group: reagan-1980-first-priorities
+    type: outcome
+    theme: economy
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: probable
+      note: "\"It is time to\" is soft, but ¶21.5 makes these \"our first priorities\" with \"no compromise\"; read as firm."
+    links: []
+
+  - id: reagan-1980-government-within-means
+    kind: promise
+    sources:
+    - in: inaugural
+      ref: ¶21.4-21.5
+      quote: "to get government back within its means"
+    restatement: "Bring federal spending back within revenues, as a first priority."
+    group: reagan-1980-first-priorities
+    type: outcome
+    theme: budget
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: medium
+      object: the federal budget balance
+      record: Treasury/OMB federal surplus or deficit by fiscal year (FYFSD)
+      criterion: the federal budget is balanced in the last full fiscal year before the deadline (FY1984)
+      ambiguity: "\"Within its means\" is read as a balanced budget; a deficit smaller than in FY1980 would be partly."
+    uncertainty:
+      extraction: probable
+      note: "\"It is time to\" is soft, but ¶21.5 makes these \"our first priorities\" with \"no compromise\"; read as firm."
+    links: []
+
+  - id: reagan-1980-lighten-taxes
+    kind: promise
+    sources:
+    - in: inaugural
+      ref: ¶21.4-21.5
+      quote: "to lighten our punitive tax burden"
+    restatement: "Lighten the tax burden, as a first priority."
+    group: reagan-1980-first-priorities
+    type: outcome
+    theme: taxes
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: medium
+      object: the federal tax burden
+      record: OMB federal receipts as a share of GDP, by fiscal year
+      criterion: federal receipts are a smaller share of GDP in FY1984 than in FY1980
+      ambiguity: "\"Tax burden\" names no measure; federal receipts as a share of GDP are read as the measure."
+    uncertainty:
+      extraction: probable
+      note: "\"It is time to\" is soft, but ¶21.5 makes these \"our first priorities\" with \"no compromise\"; read as firm."
+    links: []
+
+  - id: reagan-1980-stand-by-allies
+    kind: promise
+    sources:
+    - in: inaugural
+      ref: ¶24.1-24.4
+      quote: "we will strengthen our historic ties and assure them of our support and firm commitment."
+    - in: acceptance
+      ref: ¶80.1
+      quote: "we shall not do so by breaking our word or casting aside old friends and allies."
+    restatement: "Strengthen ties with allies and never cast them aside."
+    type: ongoing
+    theme: foreign-policy
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-peace-no-surrender
+    kind: promise
+    sources:
+    - in: inaugural
+      ref: ¶25.2
+      quote: "We will negotiate for it, sacrifice for it; we will not surrender for it, now or ever."
+    restatement: "Negotiate and sacrifice for peace, but never surrender for it."
+    type: ongoing
+    theme: foreign-policy
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-act-for-security
+    kind: promise
+    sources:
+    - in: inaugural
+      ref: ¶26.3
+      quote: "When action is required to preserve our national security, we will act."
+    restatement: "Act when national security requires it."
+    type: ongoing
+    theme: defense
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-sufficient-strength
+    kind: promise
+    sources:
+    - in: inaugural
+      ref: ¶26.4
+      quote: "We will maintain sufficient strength to prevail if need be"
+    restatement: "Keep enough military strength to prevail if needed."
+    type: ongoing
+    theme: defense
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  # ---- acceptance ---------------------------------------------------------
+  - id: reagan-1980-governors-liaison
+    kind: promise
+    sources:
+    - in: acceptance
+      ref: ¶4.3
+      quote: "As president, I will establish a liaison with the 50 governors to encourage them to eliminate, where it exists, discrimination against women."
+    restatement: "Set up a liaison with the 50 governors to remove discrimination against women from state law."
+    group: reagan-1980-women-equity
+    type: action
+    theme: rights
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: high
+      object: a liaison between the President and the 50 governors on discrimination against women
+      record: the President's public papers
+      criterion: the liaison is established
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-monitor-laws-women
+    kind: promise
+    sources:
+    - in: acceptance
+      ref: ¶4.4
+      quote: "I will monitor federal laws to insure their implementation and to add statutes if they are needed."
+    restatement: "Monitor federal laws on discrimination against women, and propose new statutes where needed."
+    group: reagan-1980-women-equity
+    type: action
+    theme: rights
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: medium
+      object: federal laws on discrimination against women
+      record: executive orders; the President's public papers
+      criterion: a standing federal review of these laws is set up, and corrective statutes are proposed where it finds them needed
+      ambiguity: "\"Monitor\" is not defined; a formal review body with a mandate over federal law counts."
+    uncertainty:
+      extraction: probable
+      note: "\"Federal laws\" is read in the context of ¶4.3: laws on discrimination against women."
+    links: []
+
+  - id: reagan-1980-restore-capacity
+    kind: promise
+    sources:
+    - in: acceptance
+      ref: ¶19.1
+      quote: "I pledge to restore to the federal government the capacity to do the people's work without dominating their lives."
+    restatement: "Restore a federal government that works without dominating people's lives."
+    type: ongoing
+    theme: government
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-work-wisely
+    kind: promise
+    sources:
+    - in: acceptance
+      ref: ¶19.2
+      quote: "I pledge to you a government that will not only work well, but wisely"
+    restatement: "Run a government that works well and wisely."
+    type: ongoing
+    theme: government
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-overcome-stagflation
+    kind: ambition
+    sources:
+    - in: acceptance
+      ref: ¶22.1
+      quote: "we must overcome something the present administration has cooked up: a new and altogether indigestible economic stew, one part inflation, one part high unemployment, one part recession, one part runaway taxes"
+    restatement: "Overcome inflation, unemployment, recession and high taxes together."
+    type: outcome
+    theme: economy
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-protect-safety-environment
+    kind: promise
+    sources:
+    - in: acceptance
+      ref: ¶30.2
+      quote: "We will not permit the safety of our people or our environment heritage to be jeopardized"
+    restatement: "Not let energy production endanger people's safety or the environment."
+    group: reagan-1980-energy-and-environment
+    type: ongoing
+    theme: environment
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-prosperity-environment
+    kind: promise
+    sources:
+    - in: acceptance
+      ref: ¶30.2
+      quote: "we are going to reaffirm that the economic prosperity of our people is a fundamental part of our environment."
+    restatement: "Treat economic prosperity as part of environmental policy."
+    group: reagan-1980-energy-and-environment
+    type: ongoing
+    theme: economy
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-government-under-control
+    kind: promise
+    sources:
+    - in: acceptance
+      ref: ¶38.1
+      quote: "I will not accept the excuse that the federal government has grown so big and powerful that it is beyond the control of any president, any administration or Congress."
+    - in: acceptance
+      ref: ¶34.1
+      quote: "the courage to bring our government back under control"
+    restatement: "Bring the federal government back under control."
+    type: ongoing
+    theme: government
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-hiring-freeze
+    kind: promise
+    sources:
+    - in: acceptance
+      ref: ¶36.3
+      quote: "my first act as chief executive will be to impose an immediate and thorough freeze on federal hiring."
+    restatement: "Make a federal hiring freeze his first act as president."
+    group: reagan-1980-federal-diet
+    type: action
+    theme: government
+    deadline: { stated: "my first act as chief executive", applied: 1981-01-20 }
+    verifiability:
+      level: high
+      object: a freeze on federal civilian hiring
+      record: the President's public papers (memoranda)
+      criterion: a hiring freeze is ordered as his first official act
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-review-agencies
+    kind: promise
+    sources:
+    - in: acceptance
+      ref: ¶36.4
+      quote: "we are going to enlist the very best minds from business, labor and whatever quarter to conduct a detailed review of every department, bureau and agency that lives by federal appropriations."
+    restatement: "Have outside experts review every federal department and agency."
+    group: reagan-1980-federal-diet
+    type: action
+    theme: government
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: medium
+      object: a review of federal departments and agencies by people from outside government
+      record: executive orders; the review's reports
+      criterion: a review of the federal departments and agencies by members drawn from outside government is set up and carried out
+      ambiguity: "\"Every\" agency and members from \"labor\" are not checked one by one; a government-wide review by private-sector members counts."
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-enlist-employees
+    kind: promise
+    sources:
+    - in: acceptance
+      ref: ¶36.5
+      quote: "We are also going to enlist the help and ideas of many dedicated and hard working government employees at all levels"
+    restatement: "Ask federal employees for ideas on a more efficient government."
+    group: reagan-1980-federal-diet
+    type: action
+    theme: government
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-turn-over-to-states
+    kind: promise
+    sources:
+    - in: acceptance
+      ref: ¶37.4
+      quote: "Everything that can be run more effectively by state and local government we shall turn over to state and local government, along with the funding sources to pay for it."
+    restatement: "Hand federal programs that states run better to the states, with the money to pay for them."
+    group: reagan-1980-federalism
+    type: action
+    theme: government
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: medium
+      object: federal programs and their funding
+      record: enacted legislation (Statutes at Large); the President's public papers
+      criterion: a law transfers federal programs to state and local government together with funding sources to pay for them
+      ambiguity: "Which programs \"can be run more effectively\" locally is not said; any transfer of program control to the states counts, and \"funding sources\" is read as revenue the states keep, not only grants."
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-end-merry-go-round
+    kind: promise
+    sources:
+    - in: acceptance
+      ref: ¶37.5
+      quote: "We are going to put an end to the money merry-go-round where our money becomes Washington's money, to be spent by the states and cities exactly the way the federal bureaucrats tell them to."
+    restatement: "End federal strings on money spent by states and cities."
+    group: reagan-1980-federalism
+    type: action
+    theme: government
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-taxpayer-truth
+    kind: promise
+    sources:
+    - in: acceptance
+      ref: ¶38.2-38.4
+      quote: "We are going to put an end to the notion that the American taxpayer exists to fund the federal government."
+    restatement: "From the first day, establish that government exists to serve, not to be funded."
+    group: reagan-1980-january-20
+    type: ongoing
+    theme: government
+    deadline: { stated: "On January 20th", applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-tax-relief-action
+    kind: promise
+    sources:
+    - in: acceptance
+      ref: ¶39.1
+      quote: "Also on that date we are going to initiate action to get substantial relief for our taxpaying citizens"
+    restatement: "Start action on substantial tax relief on 20 January 1981."
+    group: reagan-1980-january-20
+    type: action
+    theme: taxes
+    deadline: { stated: "on that date (January 20th)", applied: 1981-01-20 }
+    verifiability:
+      level: medium
+      object: action toward a tax cut
+      record: the President's public papers for 20 January 1981
+      criterion: a formal step toward tax relief (a proposal, order or directive) is taken on 20 January 1981
+      ambiguity: "\"Initiate action\" is read as a formal executive step; announcing proposals to come does not count."
+    uncertainty:
+      extraction: probable
+      note: "\"That date\" refers back to \"January 20th\" in ¶38.4."
+    links: []
+
+  - id: reagan-1980-jobs-action
+    kind: promise
+    sources:
+    - in: acceptance
+      ref: ¶39.1
+      quote: "action to put people back to work."
+    restatement: "Start action to put people back to work on 20 January 1981."
+    group: reagan-1980-january-20
+    type: action
+    theme: economy
+    deadline: { stated: "on that date (January 20th)", applied: 1981-01-20 }
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: probable
+      note: "\"That date\" refers back to \"January 20th\" in ¶38.4."
+    links: []
+
+  - id: reagan-1980-common-sense
+    kind: promise
+    sources:
+    - in: acceptance
+      ref: ¶39.3
+      quote: "We will simply apply to government the common sense we all use in our daily lives."
+    restatement: "Run government with everyday common sense."
+    type: ongoing
+    theme: government
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-halt-fiscal-self-destruction
+    kind: ambition
+    sources:
+    - in: acceptance
+      ref: ¶43.2
+      quote: "We must halt this fiscal self-destruction and restore sanity to our economic system."
+    restatement: "Stop the rising tax burden and restore sound economics."
+    type: outcome
+    theme: budget
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-further-tax-cuts
+    kind: ambition
+    sources:
+    - in: acceptance
+      ref: ¶45.2-46.1
+      quote: "I would strive to go further."
+    restatement: "Strive for tax cuts beyond the phased 30 percent rate cut."
+    group: reagan-1980-beyond-rate-cuts
+    type: action
+    theme: taxes
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-depreciation
+    kind: ambition
+    sources:
+    - in: acceptance
+      ref: ¶46.2
+      quote: "This would include improvement in business depreciation taxes so we can stimulate investment"
+    restatement: "Improve tax depreciation for business investment."
+    group: reagan-1980-beyond-rate-cuts
+    type: action
+    theme: taxes
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: high
+      object: federal tax depreciation rules for business assets
+      record: enacted legislation (Statutes at Large)
+      criterion: a law that speeds up depreciation write-offs for business assets is enacted
+    uncertainty:
+      extraction: probable
+      note: "No trigger; it spells out what the striving in ¶46.1 \"would include\", so it takes that sentence's soft kind."
+    links: []
+
+  - id: reagan-1980-reduce-government-share
+    kind: promise
+    sources:
+    - in: acceptance
+      ref: ¶46.3
+      quote: "We will also work to reduce the cost of government as a percentage of our gross national product."
+    restatement: "Reduce federal spending as a share of the economy."
+    type: outcome
+    theme: budget
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: medium
+      object: federal outlays as a share of national output
+      record: OMB federal outlays as a share of GDP, by fiscal year
+      criterion: federal outlays are a smaller share of output in FY1984 (the last full fiscal year before the deadline) than in FY1980
+      ambiguity: "The official series now uses GDP, not GNP; GDP is read as the measure, and FY1980, the last year before he took office, as the baseline."
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-honest-priorities
+    kind: promise
+    sources:
+    - in: acceptance
+      ref: ¶47.1
+      quote: "The first task of national leadership is to set honest and realistic priorities in our policies and our budget and I pledge that my administration will do that."
+    restatement: "Set honest and realistic priorities in policy and the budget."
+    type: ongoing
+    theme: budget
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-leave-no-one-behind
+    kind: promise
+    sources:
+    - in: acceptance
+      ref: ¶49.6
+      quote: "we're not going to leave anyone behind."
+    restatement: "Leave no one behind, especially minorities."
+    type: ongoing
+    theme: welfare
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-job-skills
+    kind: promise
+    sources:
+    - in: acceptance
+      ref: ¶51.1
+      quote: "For those without skills, we'll find a way to help them get skills."
+    restatement: "Help people without skills get them."
+    type: action
+    theme: economy
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: medium
+      object: federal job training
+      record: enacted legislation (Statutes at Large)
+      criterion: a federal job-training programme is enacted or set up
+      ambiguity: "\"Find a way\" names no means; a new job-training law counts."
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-inner-city-opportunities
+    kind: promise
+    sources:
+    - in: acceptance
+      ref: ¶52.1
+      quote: "For those without job opportunities, we'll stimulate new opportunities, particularly in the inner cities where they live."
+    restatement: "Create job opportunities, especially in the inner cities."
+    type: outcome
+    theme: economy
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-restore-hope
+    kind: promise
+    sources:
+    - in: acceptance
+      ref: ¶53.1
+      quote: "For those who have abandoned hope, we'll restore hope and we'll welcome them into a great national crusade to make America great again!"
+    restatement: "Restore hope to those who have lost it."
+    type: ongoing
+    theme: welfare
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-safety-first-priority
+    kind: promise
+    sources:
+    - in: acceptance
+      ref: ¶70.2
+      quote: "As president, fulfilling that responsibility will be my number one priority."
+    restatement: "Make protecting Americans from hostile powers his first priority."
+    type: ongoing
+    theme: defense
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: probable
+      note: "\"That responsibility\" is to ensure that a hostile foreign power cannot successfully threaten Americans' safety (¶70.1)."
+    links: []
+
+  - id: reagan-1980-negotiate-in-good-faith
+    kind: ambition
+    sources:
+    - in: acceptance
+      ref: ¶73.2
+      quote: "We must always stand ready to negotiate in good faith, ready to pursue any reasonable avenue that holds forth the promise of lessening tensions and furthering the prospects of peace."
+    restatement: "Always be ready to negotiate in good faith for peace."
+    type: ongoing
+    theme: foreign-policy
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-carry-out-1932-promises
+    kind: ambition
+    sources:
+    - in: acceptance
+      ref: ¶85.2
+      quote: "we intend to do just that."
+    restatement: "Carry out the 1932 promise of a cheaper, solvent government."
+    type: action
+    theme: government
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: probable
+      note: "\"That\" is carrying out the promises he quotes from Roosevelt's 1932 acceptance speech (¶81.2-82.1): abolish useless offices, cut government's cost, make it solvent."
+    links: []
+
+  # ---- debate -------------------------------------------------------------
+  - id: reagan-1980-balanced-budget-1983
+    kind: ambition
+    sources:
+    - in: debate
+      ref: ¶18.1
+      quote: "this plan can permit the extra spending for needed refurbishing of our defensive posture, that it can provide for a balanced budget by 1983, if not earlier"
+    restatement: "Balance the federal budget by 1983 while rebuilding defense."
+    type: outcome
+    theme: budget
+    deadline: { stated: "by 1983, if not earlier", applied: 1983-12-31 }
+    verifiability:
+      level: high
+      object: the federal budget balance
+      record: Treasury/OMB federal surplus or deficit by fiscal year (FYFSD)
+      criterion: the federal budget is balanced in fiscal year 1983
+    uncertainty:
+      extraction: contested
+      note: "No trigger, and \"can\" claims what his plan is able to do rather than committing to it; read as an ambition. A reader who takes it as \"my plan will\" would count a promise (and a broken one)."
+    links: []
+
+  - id: reagan-1980-equal-opportunity
+    kind: promise
+    sources:
+    - in: debate
+      ref: ¶86.4-86.5
+      quote: "And I would do everything I could in my power to bring that about."
+    restatement: "Do everything in his power to bring about equal opportunity for all."
+    type: ongoing
+    theme: rights
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: probable
+      note: "\"That\" is \"total equal opportunity for all people\" (¶86.4); \"I would\" is read as conditioned on his election."
+    links: []
+
+  - id: reagan-1980-no-negotiation-terrorists
+    kind: promise
+    sources:
+    - in: debate
+      ref: ¶134.2
+      quote: "there will be no negotiation with terrorists of any kind."
+    restatement: "Never negotiate with terrorists."
+    type: ongoing
+    theme: foreign-policy
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: contested
+      note: "The sentence says it is time the civilized countries made this plain, so the committer may be those countries, not his administration. Included under the protocol's rule for unclear tests. Rated low because secret contacts leave no public record that could show the stance held."
+    links: []
+
+  - id: reagan-1980-halt-proliferation
+    kind: promise
+    sources:
+    - in: debate
+      ref: ¶134.4
+      quote: "nuclear proliferation, or the trying to halt it, would be a major part of a foreign policy of mine."
+    restatement: "Make halting nuclear proliferation a major part of his foreign policy."
+    type: ongoing
+    theme: foreign-policy
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: probable
+      note: "No trigger; \"would be ... a foreign policy of mine\" is read as conditioned on his election."
+    links: []
+
+  - id: reagan-1980-strong-america
+    kind: ambition
+    sources:
+    - in: debate
+      ref: ¶143.2
+      quote: "we must have a consistent foreign policy, a strong America, and a strong economy."
+    restatement: "Have a consistent foreign policy, a strong country and a strong economy."
+    type: ongoing
+    theme: foreign-policy
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-negotiate-arms-reductions
+    kind: promise
+    sources:
+    - in: debate
+      ref: ¶156.2
+      quote: "we will sit and negotiate with you as long as it takes, to have not only legitimate arms limitation but to have a reduction of these nuclear weapons to the point that neither one of us represents a threat to the other."
+    restatement: "Negotiate with the Soviet Union, as long as it takes, to reduce nuclear weapons."
+    type: ongoing
+    theme: foreign-policy
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: medium
+      object: US-Soviet negotiations on reducing nuclear weapons
+      record: the President's public papers; joint US-Soviet announcements
+      criterion: the United States opens negotiations with the Soviet Union on reducing (not only limiting) nuclear weapons and stays ready to continue them through the term
+      ambiguity: "\"As long as it takes\" has no end point; it is read as the United States not walking away from such talks, not as reaching an agreement."
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: reagan-1980-less-regulation
+    kind: ambition
+    sources:
+    - in: debate
+      ref: ¶190.3
+      quote: "And I would like to see us a little more free, as we once were."
+    restatement: "Free people and business from unnecessary regulation."
+    type: outcome
+    theme: economy
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: probable
+      note: "\"More free\" is read in the context of ¶190.2: free of unnecessary regulations."
+    links: []
+
+  - id: reagan-1980-current-beneficiaries
+    kind: promise
+    sources:
+    - in: debate
+      ref: ¶204.1
+      quote: "no one presently dependent on social security is going to have the rug pulled out from under them and not get their check."
+    - in: debate
+      ref: ¶211.5
+      quote: "I, too, am pledged to a social security program that will reassure these senior citizens of ours they're going to continue to get their money."
+    restatement: "No one now depending on Social Security will lose their check."
+    type: ongoing
+    theme: retirement
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: medium
+      object: Social Security benefits of people receiving them in 1980
+      record: enacted legislation (Statutes at Large); SSA programme records
+      criterion: no one receiving Social Security benefits in 1980 has them ended by a change of law or policy during the term
+      ambiguity: "\"Presently dependent\" is read as everyone then receiving Social Security benefits (retired, survivor, dependent and disabled); ¶211.5 speaks only of senior citizens."
+    uncertainty:
+      extraction: probable
+      note: "¶204.1 sets the premise of his proposed study (\"with the premise that ...\"), and ¶211.5 says \"I, too, am pledged\"; neither has a trigger, both are read as firm."
+    links: []
+
+  - id: reagan-1980-working-wives-benefits
+    kind: ambition
+    sources:
+    - in: debate
+      ref: ¶212.1-212.3
+      quote: "I would like to make a change that discriminates in the regulations against a wife who works"
+    restatement: "Credit working wives for the Social Security taxes they paid."
+    type: action
+    theme: retirement
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: medium
+      object: Social Security rules for married women who also paid in from their own work
+      record: enacted legislation (Statutes at Large)
+      criterion: a law raises the benefit of a working wife above the higher of her own or her husband's benefit
+      ambiguity: "He does not say how much more she should get; any law that credits her own contributions on top of the dual-entitlement rule counts."
+    uncertainty:
+      extraction: probable
+      note: "\"A change that discriminates\" is read as the change of a rule that discriminates, as ¶212.3 (\"I'd like to change that\") says."
+    links: []
+
+  - id: reagan-1980-women-regulations
+    kind: promise
+    sources:
+    - in: debate
+      ref: ¶244.1-244.2
+      quote: "I would have someone ride herd on those regulations, and we'd start eliminating those discriminations in the Federal Government against women."
+    restatement: "Review federal regulations that discriminate against women and start eliminating them."
+    group: reagan-1980-women-equity
+    type: action
+    theme: rights
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: medium
+      object: federal regulations that treat women unequally
+      record: executive orders; the Federal Register; the President's public papers
+      criterion: someone is charged with reviewing these regulations, and at least some of them are changed or removed by the deadline
+      ambiguity: "\"Start eliminating\" names no number; any discriminatory federal regulation changed or removed counts."
+    uncertainty:
+      extraction: probable
+      note: "No trigger; \"If I were President, I would\" (¶244.1) is read as conditioned on his election."
+    links: []
+
+  - id: reagan-1980-crusade
+    kind: ambition
+    sources:
+    - in: debate
+      ref: ¶265.1-265.2
+      quote: "it would be one to take government off the backs of the great people of this country"
+    restatement: "Lead a crusade to take government off people's backs."
+    type: ongoing
+    theme: government
+    deadline: { stated: null, applied: 1985-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []

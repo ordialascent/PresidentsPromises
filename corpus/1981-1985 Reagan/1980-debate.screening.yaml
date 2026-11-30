@@ -1,0 +1,47 @@
+# Screening ledger for 1980-debate.md (protocol v1).
+# Only Reagan's turns (speaker_label "GOVERNOR REAGAN") are screened.
+# Every trigger-matched sentence has a row. Ids shared with the other two
+# ledgers are further occurrences of the same promise.
+#
+# Added: ¶18.1 (his plan "can provide for a balanced budget by 1983"),
+# ¶134.2 ("there will be no negotiation with terrorists"), ¶134.4 ("would be
+# a major part of a foreign policy of mine"), ¶204.1 and ¶211.5 ("no one
+# presently dependent ...", "I, too, am pledged ...") and ¶244.1-244.2 ("If I
+# were President, I would ...").
+#
+# Not candidates: ¶60.1-60.2, ¶65.1 and ¶264.2 describe his economic plan;
+# ¶65.2 predicts its effect; ¶100.4 states a position (a separate minimum
+# wage for young people); ¶156.1 and ¶164.2 describe his position on SALT
+# II; the study of Social Security he "has proposed" (¶204.1) is a past
+# proposal. The topic headings of the published transcript (e.g. ¶11.1,
+# ¶170.1) are kept as published and carry the label of the turn before them.
+source: 1980-debate
+protocol: 1
+rows:
+  - { ref: "¶18.1", decision: include, added: true, promises: [reagan-1980-balanced-budget-1983] }
+  - { ref: "¶58.1", decision: attack, note: "Lists what Carter has blamed for inflation." }
+  - { ref: "¶59.3", decision: describe, note: "About his speaking time." }
+  - { ref: "¶61.2", decision: attack, note: "Predicts the result of Carter's plan." }
+  - { ref: "¶76.1", decision: describe, note: "A rhetorical question to Carter." }
+  - { ref: "¶86.4-86.5", decision: include, promises: [reagan-1980-equal-opportunity], note: "¶86.5 commits him to the goal named in ¶86.4." }
+  - { ref: "¶123.1", decision: others, note: "Asks for an investigation, which he says Congress should hold (¶123.2)." }
+  - { ref: "¶124.1", decision: describe, note: "Personal prayer for the hostages before the election." }
+  - { ref: "¶134.2", decision: include, added: true, promises: [reagan-1980-no-negotiation-terrorists] }
+  - { ref: "¶134.3", decision: describe, note: "Introduces a correction." }
+  - { ref: "¶134.4", decision: include, added: true, promises: [reagan-1980-halt-proliferation] }
+  - { ref: "¶143.2", decision: include, promises: [reagan-1980-strong-america] }
+  - { ref: "¶153.1", decision: describe, note: "Asks to respond." }
+  - { ref: "¶155.1", decision: describe, note: "About President Ford's view of SALT II." }
+  - { ref: "¶155.2", decision: describe, note: "About senators opposing SALT II." }
+  - { ref: "¶156.2", decision: include, promises: [reagan-1980-negotiate-arms-reductions] }
+  - { ref: "¶180.6", decision: describe, note: "Predicts better clean-coal technology." }
+  - { ref: "¶189.1", decision: describe, note: "Rebuts Carter and recalls his record as governor." }
+  - { ref: "¶190.3", decision: include, promises: [reagan-1980-less-regulation] }
+  - { ref: "¶197.2", decision: describe, note: "About offshore leasing so far." }
+  - { ref: "¶204.1", decision: include, added: true, promises: [reagan-1980-current-beneficiaries] }
+  - { ref: "¶211.5", decision: include, added: true, promises: [reagan-1980-current-beneficiaries] }
+  - { ref: "¶212.1-212.3", decision: include, promises: [reagan-1980-working-wives-benefits], note: "Three sentences on one change." }
+  - { ref: "¶244.1-244.2", decision: include, added: true, promises: [reagan-1980-women-regulations] }
+  - { ref: "¶250.3", decision: describe, note: "About the equal rights amendment." }
+  - { ref: "¶261.1", decision: ceremony, note: "Thanks the League of Women Voters." }
+  - { ref: "¶265.1-265.2", decision: include, promises: [reagan-1980-crusade] }
