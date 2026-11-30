@@ -24892,16 +24892,16 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-15",
+          "asOf": "2026-11-30",
           "summary": "Border Patrol agents rose from 10,819 in FY2004 to 17,499 in FY2008.",
           "attempt": null,
-          "review": "Border Patrol agent counts FY2004 10,819 and FY2008 17,499 (CBP staffing tables; from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "U.S. Border Patrol Fiscal Year Staffing Statistics, FY1992-FY2019",
               "url": "https://www.cbp.gov/sites/default/files/assets/documents/2020-Jan/U.S.%20Border%20Patrol%20Fiscal%20Year%20Staffing%20Statistics%20%28FY%201992%20-%20FY%202019%29_0.pdf",
               "publisher": "U.S. Customs and Border Protection",
-              "date": null,
+              "date": "2020-01-01",
               "secondary": false
             }
           ],
@@ -27895,21 +27895,21 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "partly",
-          "asOf": "2026-11-16",
+          "asOf": "2026-11-30",
           "summary": "The health law was offset (CBO estimated it, with the reconciliation act, would cut deficits by $143 billion over 2010-2019). The 2009 stimulus, which carried the tax cut, clean energy and school funding from the same speech, had no offsets and added an estimated $787 billion to deficits.",
           "attempt": null,
-          "review": "CBO scores: ARRA $787 billion added to deficits; ACA with reconciliation -$143 billion (from search snippets).",
+          "review": null,
           "evidence": [
             {
               "what": "CBO cost estimate for the conference agreement on H.R. 1, the American Recovery and Reinvestment Act of 2009",
-              "url": "https://www.cbo.gov/publication/41762",
+              "url": "https://webarchive.library.unt.edu/web/20090423145453/http://www.cbo.gov/ftpdocs/99xx/doc9989/hr1conference.pdf",
               "publisher": "Congressional Budget Office",
               "date": "2009-02-13",
               "secondary": false
             },
             {
-              "what": "CBO cost estimate for H.R. 3590 and the reconciliation proposal (net deficit reduction of $143 billion over 2010-2019)",
-              "url": "https://www.cbo.gov/publication/25049",
+              "what": "CBO letter to Speaker Pelosi on H.R. 4872, the reconciliation act, with H.R. 3590 (net deficit reduction of $143 billion over 2010-2019)",
+              "url": "https://www.cbo.gov/publication/21351",
               "publisher": "Congressional Budget Office",
               "date": "2010-03-20",
               "secondary": false
@@ -28693,16 +28693,23 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "indeterminate",
-          "asOf": "2026-11-16",
-          "summary": "No official total of federal spending and tax expenditure on renewable energy for 2008-2018 exists. EIA measures it only in sample years (FY2010, FY2013, FY2016 onward); its figures, such as wind and solar support of $12 billion in FY2013 and total renewable support of $7.4 billion in FY2016, suggest a ten-year sum below $150 billion but cannot settle it.",
+          "asOf": "2026-11-30",
+          "summary": "No official total of federal spending and tax expenditure on renewable energy for 2008-2018 exists. EIA measures it only in sample years. Total renewable support, including biofuels, was $15.6 billion in FY2010 and $15.0 billion in FY2013 (2013 dollars), then $7.4 billion in FY2016. These figures suggest a ten-year sum below $150 billion but cannot settle it.",
           "attempt": null,
-          "review": "Total federal renewable-energy support per year (EIA subsidy reports FY2010 and FY2013).",
+          "review": null,
           "evidence": [
             {
               "what": "EIA, Total energy subsidies decline since 2010, with changes in support across fuel types (FY2010 and FY2013)",
               "url": "https://www.eia.gov/todayinenergy/detail.php?id=20352",
               "publisher": "U.S. Energy Information Administration",
               "date": "2015-03-13",
+              "secondary": false
+            },
+            {
+              "what": "EIA, Direct Federal Financial Interventions and Subsidies in Energy in Fiscal Year 2013, Table ES2 (renewables FY2010 and FY2013)",
+              "url": "https://www.eia.gov/analysis/requests/subsidy/archive/2013/pdf/subsidy.pdf",
+              "publisher": "U.S. Energy Information Administration",
+              "date": "2015-03-23",
               "secondary": false
             },
             {
@@ -28715,7 +28722,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           ],
           "uncertainty": {
             "verdict": "contested",
-            "note": "Interpolating between EIA's sample years gives roughly $100-130 billion, which would make this partly. EIA's categories also differ from \"investment\" in the speech."
+            "note": "Interpolating between EIA's sample years gives roughly $100-130 billion, which would make this partly. EIA's categories also differ from \"investment\" in the speech, and its totals include biofuel tax credits ($7.0 billion in FY2010), which the promise may not cover."
           }
         }
       },
@@ -28769,10 +28776,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "broken",
-          "asOf": "2026-11-16",
-          "summary": "The Energy Department's 2017 count found about 2.2 million jobs in energy efficiency, 374,000 in solar and 102,000 in wind. Total clean-energy employment was well under five million, so five million new jobs were not created. BLS stopped its green-jobs count after 2011.",
+          "asOf": "2026-11-30",
+          "summary": "BLS counted 3,401,279 green goods and services jobs in 2011, all such jobs, not new ones. The Energy Department's 2017 count found about 2.2 million jobs in energy efficiency, 374,000 in solar and 102,000 in wind. Total clean-energy employment was well under five million, so five million new jobs were not created. BLS stopped its green-jobs count after 2011.",
           "attempt": "initiated",
-          "review": "3.4 million green goods and services jobs in 2011 (BLS; from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "U.S. Energy and Employment Report, January 2017 (employment by technology, 2016)",
@@ -28959,11 +28966,18 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "broken",
-          "asOf": "2026-11-16",
-          "summary": "The average private-sector family premium rose from about $12,300 in 2008 to $15,473 in 2012.",
+          "asOf": "2026-11-30",
+          "summary": "The average private-sector family premium rose from $12,298 in 2008 to $15,473 in 2012, 26% more.",
           "attempt": "passed-chamber",
-          "review": "The 2008 MEPS-IC private-sector family premium (about $12,300, derived).",
+          "review": null,
           "evidence": [
+            {
+              "what": "MEPS-IC Statistical Brief 251, premiums in 2008 (private-sector family coverage $12,298)",
+              "url": "https://meps.ahrq.gov/data_files/publications/st251/stat251.shtml",
+              "publisher": "Agency for Healthcare Research and Quality",
+              "date": "2009-07-01",
+              "secondary": false
+            },
             {
               "what": "MEPS-IC Statistical Brief 435, premiums in 2012 (private-sector family coverage $15,473)",
               "url": "https://meps.ahrq.gov/mepsweb/data_files/publications/st435/stat435.shtml",
@@ -28981,7 +28995,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "The 2008 figure is derived from Brief 365's 2010 figure and growth rate. The health law was enacted, but premiums rose; a reader who takes \"lower\" to mean slower growth than otherwise would need a counterfactual no record gives."
+            "note": "The health law was enacted, but premiums rose; a reader who takes \"lower\" to mean slower growth than otherwise would need a counterfactual no record gives."
           }
         }
       },
@@ -33258,22 +33272,29 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-16",
-          "summary": "The US had the largest military budget in the world in every year of the term, about three times China's, the second largest.",
+          "asOf": "2026-11-30",
+          "summary": "The US had the largest military budget in the world through the term, about three times China's, the second largest. SIPRI puts US spending at $640 billion in 2013 and $611 billion in 2016, against an estimated $188 billion and $215 billion for China.",
           "attempt": null,
-          "review": "US vs China military spending 2013-2016 (SIPRI; about 3 to 1, from memory).",
+          "review": null,
           "evidence": [
             {
-              "what": "SIPRI Military Expenditure Database (country spending 2013-2016)",
-              "url": "https://www.sipri.org/databases/milex",
+              "what": "SIPRI, Trends in World Military Expenditure, 2013 (Table 1)",
+              "url": "https://www.sipri.org/sites/default/files/files/FS/SIPRIFS1404.pdf",
               "publisher": "Stockholm International Peace Research Institute",
-              "date": null,
+              "date": "2014-04-14",
+              "secondary": false
+            },
+            {
+              "what": "SIPRI, Trends in World Military Expenditure, 2016 (Table 1)",
+              "url": "https://www.sipri.org/sites/default/files/Trends-world-military-expenditure-2016.pdf",
+              "publisher": "Stockholm International Peace Research Institute",
+              "date": "2017-04-24",
               "secondary": false
             }
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "Spending is a proxy for strength; no official ranking of military power exists."
+            "note": "Spending is a proxy for strength; no official ranking of military power exists. China's figures are SIPRI estimates, and 2014-2015 were not read."
           }
         }
       },
@@ -34088,10 +34109,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-16",
-          "summary": "The Bipartisan Budget Act of 2015 ended the \"file and suspend\" and restricted-application claiming strategies and moved payroll tax to the disability fund. The 2016 Trustees Report credits it with most of the improvement in the long-range balance, from -2.68% to -2.66% of taxable payroll.",
+          "asOf": "2026-11-30",
+          "summary": "The Bipartisan Budget Act of 2015 ended the \"file and suspend\" and restricted-application claiming strategies and moved payroll tax to the disability fund. The 2016 Trustees Report estimated that the law improved the long-range balance by 0.03% of taxable payroll; with other changes, the balance moved from -2.68% to -2.66%.",
           "attempt": null,
-          "review": "Actuarial balance -2.68% to -2.66%, mostly from the 2015 budget act (SSA Trustees Report 2016; from search snippets).",
+          "review": null,
           "evidence": [
             {
               "what": "Bipartisan Budget Act of 2015 (Pub. L. 114-74), Sec. 831 (closure of unintended loopholes) and Sec. 833 (reallocation of payroll tax rate)",
@@ -34101,8 +34122,8 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "secondary": false
             },
             {
-              "what": "2016 OASDI Trustees Report, Sec. IV.B (long-range estimates and reasons for change)",
-              "url": "https://www.ssa.gov/OACT/TR/2016/IV_B_LRest.html",
+              "what": "2016 OASDI Trustees Report (H. Doc. 114-145), Sec. IV.B and Table IV.B7 (reasons for change in the actuarial balance)",
+              "url": "https://www.govinfo.gov/content/pkg/CDOC-114hdoc145/pdf/CDOC-114hdoc145.pdf",
               "publisher": "Social Security Administration",
               "date": "2016-06-22",
               "secondary": false
@@ -34110,7 +34131,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "The improvement is very small, and the size of the 2015 Act's effect comes from the Chief Actuary's estimates and search excerpts, as ssa.gov could not be read directly."
+            "note": "The improvement is very small; a reader who expects solvency to be restored would call this partly."
           }
         }
       },
@@ -34497,16 +34518,16 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-16",
-          "summary": "US economic aid to Egypt continued every year of the term, at about $150-250 million a year in Economic Support Funds. After the 2013 coup, some military deliveries were held back, but economic aid went on.",
+          "asOf": "2026-11-30",
+          "summary": "US economic aid to Egypt continued every year of the term. Obligations were $330.6 million in FY2013, $200.0 million in FY2014, $222.7 million in FY2015 and $133.4 million in FY2016. After the 2013 coup, some military deliveries were held back, but economic aid went on.",
           "attempt": null,
-          "review": "Economic Support Fund aid to Egypt FY2013-FY2016 (about $150-250 million a year; from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "Congressional Research Service, \"Egypt: Background and U.S. Relations\" (RL33003), aid tables",
-              "url": "https://www.everycrsreport.com/reports/RL33003.html",
+              "url": "https://www.everycrsreport.com/files/20190312_RL33003_66b95b744e0b2b9a8421e03b80afae08e92425d9.pdf",
               "publisher": "Congressional Research Service (via EveryCRSReport)",
-              "date": null,
+              "date": "2019-03-12",
               "secondary": true
             }
           ],
@@ -35189,23 +35210,44 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           "links": []
         },
         "verdict": {
-          "verdict": "kept",
-          "asOf": "2026-11-16",
-          "summary": "US forces in the Asia-Pacific were kept and added to under the \"rebalance\". The Marine rotation in Darwin grew from about 250 in 2012 to about 1,250 in 2016, and a 2014 agreement with the Philippines allowed US rotations at Philippine bases.",
+          "verdict": "indeterminate",
+          "asOf": "2026-11-30",
+          "summary": "The measures point different ways. Active-duty troops permanently assigned fell between September 2012 and December 2016 in Japan (49,350 to 39,345), South Korea (27,724 to 23,468) and Guam (5,494 to 3,831). At the same time rotational forces, which these counts leave out, grew under the \"rebalance\". The Marine rotation in Darwin rose from about 200 in 2012 to about 1,250 in 2016, and a 2014 agreement allowed US rotations at Philippine bases.",
           "attempt": null,
-          "review": "Troops in Japan, Korea, Guam and Australia, December 2012 vs December 2016 (DMDC); Darwin rotation about 250 to 1,250 (from memory).",
+          "review": null,
           "evidence": [
             {
-              "what": "Defense Manpower Data Center, military personnel by duty location (quarterly reports)",
-              "url": "https://www.dmdc.osd.mil/appj/dwp/dwp_reports.jsp",
+              "what": "Defense Manpower Data Center, Military and Civilian Personnel by Location, September 2012",
+              "url": "https://dwp.dmdc.osd.mil/dwp/api/download?fileName=DMDC_Website_Location_Report_1209.xlsx&groupName=milRegionCountry",
               "publisher": "U.S. Department of Defense",
-              "date": null,
+              "date": "2012-09-30",
+              "secondary": false
+            },
+            {
+              "what": "Defense Manpower Data Center, Military and Civilian Personnel by Location, December 2016",
+              "url": "https://dwp.dmdc.osd.mil/dwp/api/download?fileName=DMDC_Website_Location_Report_1612.xlsx&groupName=milRegionCountry",
+              "publisher": "U.S. Department of Defense",
+              "date": "2016-12-31",
+              "secondary": false
+            },
+            {
+              "what": "DoD News, \"Rotational Force in Australia Paves Way for Big Growth in 2014\" (first rotation of about 200 Marines, April 2012)",
+              "url": "https://www.dvidshub.net/news/printable/507460",
+              "publisher": "U.S. Department of Defense (DVIDS)",
+              "date": "2013-09-23",
+              "secondary": false
+            },
+            {
+              "what": "DVIDS, Marine Rotational Force-Darwin 2016 (about 1,250 Marines)",
+              "url": "https://www.dvidshub.net/news/195197/marines-down-under-1st-battalion-1st-marines-sets-footprint-kicking-off-mrf-d-2016",
+              "publisher": "U.S. Department of Defense (DVIDS)",
+              "date": "2016-04-26",
               "secondary": false
             }
           ],
           "uncertainty": {
-            "verdict": "probable",
-            "note": "The Darwin and Philippines figures come from memory and are not in the cited reports; troop totals by country were not compared for 2012 and 2016."
+            "verdict": "contested",
+            "note": "Permanent counts alone would make this broken, but they leave out rotational forces (Darwin, rotational brigades in Korea, the Philippines), and the Navy count in Japan swings between reports, which suggests that sailors afloat are counted differently. No source gives a comparable total of all US forces in the region for 2012 and 2016."
           }
         }
       },
@@ -38431,14 +38473,14 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "broken",
-          "asOf": "2026-11-16",
+          "asOf": "2026-11-30",
           "summary": "The national violent crime rate was 397.5 per 100,000 in 2016 and 398.5 in 2020, the last full year of the term. It fell in 2017-2019 (to 380.8) and rose again in 2020.",
           "attempt": "initiated",
-          "review": "Violent crime rate 2016 397.5 vs 2020 398.5 per 100,000 (FBI; from search snippets, margin 0.3%).",
+          "review": null,
           "evidence": [
             {
               "what": "Congressional Research Service, \"Violent Crime Trends, 1990-2021\" (IF12281), FBI UCR rates for 2016, 2019 and 2020",
-              "url": "https://crsreports.congress.gov/product/pdf/IF/IF12281",
+              "url": "https://www.everycrsreport.com/files/2022-12-12_IF12281_0302cc1db057864c2dc0375a2952472644b4c63d.pdf",
               "publisher": "Congressional Research Service",
               "date": "2022-12-12",
               "secondary": true
@@ -39558,16 +39600,30 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "partly",
-          "asOf": "2026-11-16",
-          "summary": "Release pending hearings was cut back but did not end. From 2019, about 70,000 asylum seekers were returned to Mexico to wait for their hearings, and from March 2020 most people caught at the border were expelled under a public-health order. In FY2019 several hundred thousand family members were still released into the country, and unaccompanied children kept being released to sponsors, as the law requires.",
+          "asOf": "2026-11-30",
+          "summary": "Release pending hearings was cut back but did not end. From January 2019, about 68,000 asylum seekers were returned to Mexico to wait for their hearings, and from March 2020 most people caught at the border were expelled under a public-health order. In FY2019 ICE alone released about 200,000 family members from its custody, and Border Patrol released thousands more directly, and unaccompanied children kept being released to sponsors, as the law requires.",
           "attempt": null,
-          "review": "Family members released in FY2019; about 70,000 returned under MPP (DHS/CBP; from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "DHS, Migrant Protection Protocols (policy memorandum, 25 January 2019)",
               "url": "https://www.dhs.gov/news/2019/01/24/migrant-protection-protocols",
               "publisher": "U.S. Department of Homeland Security",
               "date": "2019-01-24",
+              "secondary": false
+            },
+            {
+              "what": "DHS, Explanation of the Decision to Terminate the Migrant Protection Protocols (about 68,000 returned, January 2019 to January 2021)",
+              "url": "https://www.dhs.gov/sites/default/files/2022-01/21_1029_mpp-termination-justification-memo-508_0.pdf",
+              "publisher": "U.S. Department of Homeland Security",
+              "date": "2021-10-29",
+              "secondary": false
+            },
+            {
+              "what": "ICE Enforcement and Removal Operations Report, Fiscal Year 2019 (about 200,000 family unit members released)",
+              "url": "https://www.ice.gov/sites/default/files/documents/Document/2019/eroReportFY2019.pdf",
+              "publisher": "U.S. Immigration and Customs Enforcement",
+              "date": "2019-12-11",
               "secondary": false
             },
             {
@@ -39580,7 +39636,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           ],
           "uncertainty": {
             "verdict": "contested",
-            "note": "The release counts are from memory (DHS and CBP pages block scripts). A reader who judges only the state at the deadline, when most crossers were expelled, could call this kept; one who counts the FY2019 releases could call it broken."
+            "note": "Border Patrol's own direct-release total for FY2019 is not published in the sources read. A reader who judges only the state at the deadline, when most crossers were expelled, could call this kept; one who counts the FY2019 releases could call it broken."
           }
         }
       },

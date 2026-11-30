@@ -511,13 +511,13 @@ verdicts:
 
   - promise: bush-2004-border-manpower
     verdict: kept
-    review: 'Border Patrol agent counts FY2004 10,819 and FY2008 17,499 (CBP staffing tables; from memory).'
-    as_of: 2026-11-15
+    as_of: 2026-11-30
     summary: Border Patrol agents rose from 10,819 in FY2004 to 17,499 in FY2008.
     evidence:
       - what: U.S. Border Patrol Fiscal Year Staffing Statistics, FY1992-FY2019
         url: https://www.cbp.gov/sites/default/files/assets/documents/2020-Jan/U.S.%20Border%20Patrol%20Fiscal%20Year%20Staffing%20Statistics%20%28FY%201992%20-%20FY%202019%29_0.pdf
         publisher: U.S. Customs and Border Protection
+        date: 2020-01-01
     uncertainty:
       verdict: clear
 

@@ -11,13 +11,12 @@ verdicts:
 
   - promise: trump-2016-restore-law-and-order
     verdict: broken
-    review: 'Violent crime rate 2016 397.5 vs 2020 398.5 per 100,000 (FBI; from search snippets, margin 0.3%).'
-    as_of: 2026-11-16
+    as_of: 2026-11-30
     summary: The national violent crime rate was 397.5 per 100,000 in 2016 and 398.5 in 2020, the last full year of the term. It fell in 2017-2019 (to 380.8) and rose again in 2020.
     attempt: initiated
     evidence:
       - what: Congressional Research Service, "Violent Crime Trends, 1990-2021" (IF12281), FBI UCR rates for 2016, 2019 and 2020
-        url: https://crsreports.congress.gov/product/pdf/IF/IF12281
+        url: https://www.everycrsreport.com/files/2022-12-12_IF12281_0302cc1db057864c2dc0375a2952472644b4c63d.pdf
         publisher: Congressional Research Service
         date: 2022-12-12
         secondary: true
@@ -48,21 +47,28 @@ verdicts:
 
   - promise: trump-2016-end-catch-and-release
     verdict: partly
-    review: 'Family members released in FY2019; about 70,000 returned under MPP (DHS/CBP; from memory).'
-    as_of: 2026-11-16
-    summary: Release pending hearings was cut back but did not end. From 2019, about 70,000 asylum seekers were returned to Mexico to wait for their hearings, and from March 2020 most people caught at the border were expelled under a public-health order. In FY2019 several hundred thousand family members were still released into the country, and unaccompanied children kept being released to sponsors, as the law requires.
+    as_of: 2026-11-30
+    summary: Release pending hearings was cut back but did not end. From January 2019, about 68,000 asylum seekers were returned to Mexico to wait for their hearings, and from March 2020 most people caught at the border were expelled under a public-health order. In FY2019 ICE alone released about 200,000 family members from its custody, and Border Patrol released thousands more directly, and unaccompanied children kept being released to sponsors, as the law requires.
     evidence:
       - what: DHS, Migrant Protection Protocols (policy memorandum, 25 January 2019)
         url: https://www.dhs.gov/news/2019/01/24/migrant-protection-protocols
         publisher: U.S. Department of Homeland Security
         date: 2019-01-24
+      - what: DHS, Explanation of the Decision to Terminate the Migrant Protection Protocols (about 68,000 returned, January 2019 to January 2021)
+        url: https://www.dhs.gov/sites/default/files/2022-01/21_1029_mpp-termination-justification-memo-508_0.pdf
+        publisher: U.S. Department of Homeland Security
+        date: 2021-10-29
+      - what: ICE Enforcement and Removal Operations Report, Fiscal Year 2019 (about 200,000 family unit members released)
+        url: https://www.ice.gov/sites/default/files/documents/Document/2019/eroReportFY2019.pdf
+        publisher: U.S. Immigration and Customs Enforcement
+        date: 2019-12-11
       - what: CDC order suspending entry of certain persons (Title 42), 85 FR 17060
         url: https://www.federalregister.gov/documents/2020/03/26/2020-06327/notice-of-order-under-sections-362-and-365-of-the-public-health-service-act-suspending-introduction-of-certain-persons-from
         publisher: Federal Register
         date: 2020-03-26
     uncertainty:
       verdict: contested
-      note: The release counts are from memory (DHS and CBP pages block scripts). A reader who judges only the state at the deadline, when most crossers were expelled, could call this kept; one who counts the FY2019 releases could call it broken.
+      note: Border Patrol's own direct-release total for FY2019 is not published in the sources read. A reader who judges only the state at the deadline, when most crossers were expelled, could call this kept; one who counts the FY2019 releases could call it broken.
 
   - promise: trump-2016-illegal-crossings-down
     verdict: kept
