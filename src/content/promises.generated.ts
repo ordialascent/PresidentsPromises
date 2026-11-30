@@ -39689,14 +39689,14 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-16",
+          "asOf": "2026-11-30",
           "summary": "Border Patrol apprehensions and expulsions at the southwest border were 400,651 in FY2020, the last full fiscal year of the term, against 408,870 in FY2016. In between they peaked at 851,508 in FY2019.",
           "attempt": null,
-          "review": "Southwest Border Patrol apprehensions and expulsions FY2016 408,870 vs FY2020 400,651 (CBP; from memory).",
+          "review": null,
           "evidence": [
             {
-              "what": "CBP, Southwest Land Border Encounters (U.S. Border Patrol, FY2016-FY2020)",
-              "url": "https://www.cbp.gov/newsroom/stats/southwest-land-border-encounters",
+              "what": "CBP, U.S. Border Patrol Southwest Border Encounters FY2020 (total 400,651; Title 42 expulsions included from March 2020)",
+              "url": "https://www.cbp.gov/newsroom/stats/sw-border-migration-fy2020",
               "publisher": "U.S. Customs and Border Protection",
               "date": "2021-01-08",
               "secondary": false
@@ -39707,11 +39707,18 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "publisher": "U.S. Customs and Border Protection",
               "date": "2021-08-01",
               "secondary": false
+            },
+            {
+              "what": "DHS, 2020 Yearbook of Immigration Statistics, Table 35 (Border Patrol apprehensions by sector, FY2011-FY2020)",
+              "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2020/table35",
+              "publisher": "U.S. Department of Homeland Security",
+              "date": "2022-02-22",
+              "secondary": false
             }
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "The FY figures are from memory (CBP blocks scripts). The FY2020 fall is small and came with the pandemic; from March 2020 expulsions replaced arrests, and repeat crossings rose, so FY2020 counts events rather than people."
+            "note": "The FY2020 fall is small and came with the pandemic; from March 2020 expulsions replaced arrests, and repeat crossings rose, so FY2020 counts events rather than people."
           }
         }
       },
@@ -41020,14 +41027,14 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-16",
-          "summary": "Under the Tax Cuts and Jobs Act, the middle fifth of households paid on average about $900 less federal tax in 2018, a cut of about 1.6% of after-tax income.",
+          "asOf": "2026-11-30",
+          "summary": "Under the Tax Cuts and Jobs Act, the middle fifth of households paid on average $930 less federal tax in 2018 by the Tax Policy Center's estimate, a cut of 1.6% of after-tax income.",
           "attempt": null,
-          "review": "Average 2018 tax cut for the middle quintile (TPC/JCT; about $900, from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "Tax Policy Center, Distributional Analysis of the Conference Agreement for the Tax Cuts and Jobs Act",
-              "url": "https://www.taxpolicycenter.org/publications/distributional-analysis-conference-agreement-tax-cuts-and-jobs-act",
+              "url": "https://www.taxpolicycenter.org/sites/default/files/publication/150816/2001641_distributional_analysis_of_the_conference_agreement_for_the_tax_cuts_and_jobs_act_0.pdf",
               "publisher": "Urban-Brookings Tax Policy Center",
               "date": "2017-12-18",
               "secondary": true
@@ -41042,7 +41049,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "The criterion sets no size, so a modest average cut meets it. The JCT published comparable tables; the TPC figure is the most cited."
+            "note": "The criterion sets no size, so a modest average cut meets it. The JCT published comparable tables; the TPC figure is the most cited. It is a model estimate of the enacted law, made before it took effect."
           }
         }
       },
@@ -41096,10 +41103,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-16",
-          "summary": "Both measures fell. With the larger standard deduction, the share of returns that itemize dropped from about 31% (2017) to about 11% (2018). The IRS's estimated average time to file a Form 1040 fell from 13 hours (2016 returns) to 12 hours (2020 returns); the estimated average cost rose from $210 to $230 in nominal terms, about flat after inflation.",
+          "asOf": "2026-11-30",
+          "summary": "Both measures fell. With the larger standard deduction, the share of returns that itemize dropped from 30.6% (46.9 million of 152.9 million, 2017) to 11.4% (17.5 million of 153.8 million, 2018). The IRS's estimated average time to file a Form 1040 fell from 13 hours (2016 returns) to 12 hours (2020 returns); the estimated average cost rose from $210 to $230 in nominal terms, about flat after inflation.",
           "attempt": null,
-          "review": "Share of returns itemizing, tax years 2017 and 2018 (IRS SOI; about 31% and 11%, from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "IRS, 2016 Form 1040 Instructions, \"Estimates of Taxpayer Burden\"",
@@ -41116,8 +41123,15 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "secondary": false
             },
             {
-              "what": "IRS Statistics of Income, individual returns by type of deduction (tax years 2017 and 2018)",
-              "url": "https://www.irs.gov/statistics/soi-tax-stats-individual-statistical-tables-by-size-of-adjusted-gross-income",
+              "what": "IRS Statistics of Income, Table 1.2, tax year 2017 (all returns; returns with itemized deductions)",
+              "url": "https://www.irs.gov/pub/irs-soi/17in12ms.xls",
+              "publisher": "Internal Revenue Service",
+              "date": "2019-09-01",
+              "secondary": false
+            },
+            {
+              "what": "IRS Statistics of Income, Table 1.2, tax year 2018 (all returns; returns with itemized deductions)",
+              "url": "https://www.irs.gov/pub/irs-soi/18in12ms.xls",
               "publisher": "Internal Revenue Service",
               "date": "2020-09-01",
               "secondary": false
@@ -41125,7 +41139,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "The itemizing shares are from memory. \"Greatly simplified for everyone\" asks more than the criterion; the time burden fell by one hour."
+            "note": "\"Greatly simplified for everyone\" asks more than the criterion; the time burden fell by one hour."
           }
         }
       },
@@ -41991,22 +42005,29 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-16",
-          "summary": "Defence spending by NATO's European members and Canada rose from about 1.4% of GDP in 2016 to about 1.8% in 2020. The cost-sharing agreement with South Korea renewed in 2019 raised its payment by 8.2%. The agreement with Japan was not renewed during the term.",
+          "asOf": "2026-11-30",
+          "summary": "Defence spending by NATO's European members and Canada rose from 1.44% of GDP in 2016 to an estimated 1.73% in 2020, and rose 3.9% in real terms in 2020 alone. The cost-sharing agreement with South Korea renewed in 2019 raised its payment by 8.2%. The agreement with Japan was not renewed during the term.",
           "attempt": null,
-          "review": "NATO Europe and Canada defence spending as % of GDP, 2016 vs 2020; Korea cost-sharing increase (from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "NATO, Defence Expenditure of NATO Countries (2013-2020)",
-              "url": "https://www.nato.int/cps/en/natohq/news_182242.htm",
+              "url": "https://www.nato.int/content/dam/nato/legacy-wcm/media_pdf/2021/3/pdf/210316-pr-2020-30-en.pdf",
               "publisher": "NATO",
               "date": "2021-03-16",
+              "secondary": false
+            },
+            {
+              "what": "ROK Ministry of Foreign Affairs, press release on the 10th Special Measures Agreement (1.0389 trillion won for 2019, an 8.2 percent increase)",
+              "url": "https://www.mofa.go.kr/eng/brd/m_5676/view.do?seq=320383",
+              "publisher": "Ministry of Foreign Affairs, Republic of Korea",
+              "date": "2019-02-10",
               "secondary": false
             }
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "The 2020 share is partly due to the fall in GDP. The Korea figure is from memory. A reader who requires renewed agreements with every host country would call this partly."
+            "note": "The 2020 share is an estimate and partly due to the fall in GDP. A reader who requires renewed agreements with every host country would call this partly."
           }
         }
       },
@@ -43134,11 +43155,18 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "partly",
-          "asOf": "2026-11-16",
-          "summary": "ICE removals of people with criminal convictions were about 139,000 in FY2016. They fell to about 128,000 in FY2017, rose above the FY2016 level in FY2018 (145,262) and FY2019 (about 150,000), and fell to about 104,000 in FY2020.",
+          "asOf": "2026-11-30",
+          "summary": "ICE removals of people with criminal convictions were 138,669 in FY2016. They fell to 127,699 in FY2017, rose above the FY2016 level in FY2018 (145,262) and FY2019 (150,141), and fell to 103,762 in FY2020.",
           "attempt": null,
-          "review": "ICE removals of people with criminal convictions FY2016-FY2020 (from memory).",
+          "review": null,
           "evidence": [
+            {
+              "what": "ICE, Fiscal Year 2016 ICE Enforcement and Removal Operations Report",
+              "url": "https://www.ice.gov/removal-statistics/2016",
+              "publisher": "U.S. Immigration and Customs Enforcement",
+              "date": "2016-12-30",
+              "secondary": false
+            },
             {
               "what": "ICE Enforcement and Removal Operations Report, Fiscal Year 2019",
               "url": "https://www.ice.gov/sites/default/files/documents/Document/2019/eroReportFY2019.pdf",
@@ -43148,7 +43176,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             },
             {
               "what": "ICE Enforcement and Removal Operations Report, Fiscal Year 2020",
-              "url": "https://www.ice.gov/doclib/news/library/reports/annual-report/iceReportFY2020.pdf",
+              "url": "https://www.ice.gov/doclib/news/library/reports/annual-report/eroReportFY2020.pdf",
               "publisher": "U.S. Immigration and Customs Enforcement",
               "date": "2020-12-23",
               "secondary": false
@@ -43156,7 +43184,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           ],
           "uncertainty": {
             "verdict": "contested",
-            "note": "Counts are from memory (ICE blocks scripts). The criterion names no year. A reader who takes the best year would call this kept; one who takes the last full year (FY2020, the pandemic year) would call it broken."
+            "note": "The criterion names no year. A reader who takes the best year would call this kept; one who takes the last full year (FY2020, the pandemic year) would call it broken."
           }
         }
       },
@@ -43210,22 +43238,22 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "broken",
-          "asOf": "2026-11-16",
-          "summary": "Processing got slower. USCIS's median time for naturalization applications rose from about 5.6 months in FY2016 to about 8.6 months in FY2020, and green-card applications also took longer.",
+          "asOf": "2026-11-30",
+          "summary": "Processing got slower. USCIS's median time for naturalization applications rose from 5.2 months in FY2016 to 9.1 months in FY2020, and for green-card applications from 6.1 to 9.3 months (family-based) and 5.5 to 8.8 months (employment-based). Non-premium temporary worker petitions were an exception, falling from 5.1 to 2.3 months.",
           "attempt": "none",
-          "review": "Naturalization (N-400) median processing time FY2016 about 5.6 vs FY2020 about 8.6 months (USCIS; from memory).",
+          "review": null,
           "evidence": [
             {
-              "what": "USCIS, Historical National Median Processing Time for all USCIS offices (FY2016-FY2020)",
-              "url": "https://egov.uscis.gov/processing-times/historic-pt",
+              "what": "USCIS, Historical Processing Times Trends FY2016-2024, Table 1 (median processing time by form)",
+              "url": "https://www.uscis.gov/sites/default/files/document/fact-sheets/historical_pt_factsheet_fy16_to_fy24.pdf",
               "publisher": "U.S. Citizenship and Immigration Services",
-              "date": "2021-01-31",
+              "date": "2024-03-05",
               "secondary": false
             }
           ],
           "uncertainty": {
-            "verdict": "probable",
-            "note": "The figures are from memory; the USCIS page needs JavaScript. The direction is not in doubt."
+            "verdict": "clear",
+            "note": null
           }
         }
       },
@@ -44134,29 +44162,29 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-16",
-          "summary": "Both caseloads were lower at the end of the term. SNAP served about 42.6 million people in January 2017 and about 41.4 million in November 2020, after a pandemic rise from 37 million. TANF recipients fell from about 2.7 million to about 2.1 million.",
+          "asOf": "2026-11-30",
+          "summary": "Both caseloads were lower at the end of the term. SNAP served 42.72 million people in January 2017 and 41.34 million in December 2020, after a pandemic rise from a low of 36.87 million in February 2020. Recipients of TANF and related state-funded cash aid averaged 3.52 million in 2017 and 2.76 million in 2020.",
           "attempt": null,
-          "review": "SNAP and TANF recipients, January 2017 vs December 2020 (USDA FNS, HHS ACF; partly from memory).",
+          "review": null,
           "evidence": [
             {
-              "what": "USDA FNS, SNAP Data Tables (national persons participating, monthly)",
-              "url": "https://www.fns.usda.gov/pd/supplemental-nutrition-assistance-program-snap",
+              "what": "USDA FNS, SNAP Data Tables, FY1969-current (US Summary sheets for FY2017, FY2020 and FY2021; persons participating, monthly)",
+              "url": "https://www.fns.usda.gov/sites/default/files/resource-files/snap-zip-fy69tocurrent-11.zip",
               "publisher": "USDA Food and Nutrition Service",
-              "date": "2021-04-09",
+              "date": "2024-03-08",
               "secondary": false
             },
             {
-              "what": "HHS ACF, TANF caseload data 2017 and 2020",
-              "url": "https://www.acf.hhs.gov/ofa/data/tanf-caseload-data-2020",
-              "publisher": "U.S. Department of Health and Human Services",
-              "date": "2021-06-01",
-              "secondary": false
+              "what": "CRS RL32760, The TANF Block Grant, Responses to Frequently Asked Questions, Table A-1 (TANF and SSP-MOE families and recipients, by year)",
+              "url": "https://www.everycrsreport.com/files/2023-11-29_RL32760_a97d9f39a60da70162cc6b8979ed4bed5e8690b9.html",
+              "publisher": "Congressional Research Service (via EveryCRSReport)",
+              "date": "2023-11-29",
+              "secondary": true
             }
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "The monthly figures are from memory and a news report (FNS and ACF pages block scripts). The SNAP margin is small; SNAP rose again in 2021."
+            "note": "The SNAP margin is small (about 1.4 million), and SNAP rose again in 2021. The cash-aid figures are yearly averages that include state-funded aid, not TANF alone for January 2017 and December 2020."
           }
         }
       },
@@ -46575,10 +46603,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-16",
+          "asOf": "2026-11-30",
           "summary": "Biden ordered national guidance for both. OSHA issued workplace guidance on 29 January 2021 and a binding standard for health care in June 2021; the CDC issued its operational strategy for reopening K-12 schools on 12 February 2021.",
           "attempt": null,
-          "review": "Dates of the OSHA workplace guidance (29 January 2021) and CDC school strategy (12 February 2021) (from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "Executive Order 13999, Protecting Worker Health and Safety (OSHA guidance within two weeks)",
@@ -46600,11 +46628,25 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "publisher": "Federal Register",
               "date": "2021-06-21",
               "secondary": false
+            },
+            {
+              "what": "OSHA national news release, \"US Department of Labor issues stronger workplace guidance on coronavirus\"",
+              "url": "https://www.osha.gov/news/newsreleases/osha-national-news-release/20210129",
+              "publisher": "U.S. Department of Labor",
+              "date": "2021-01-29",
+              "secondary": false
+            },
+            {
+              "what": "CDC press release on the updated K-12 Operational Strategy (\"Since release of the Operational Strategy on February 12, 2021\")",
+              "url": "https://archive.cdc.gov/www_cdc_gov/media/releases/2021/p0319-new-evidence-classroom-physical-distance.html",
+              "publisher": "Centers for Disease Control and Prevention",
+              "date": "2021-03-19",
+              "secondary": false
             }
           ],
           "uncertainty": {
-            "verdict": "probable",
-            "note": "The dates of the OSHA guidance and the CDC school strategy are from memory (the agency pages block scripts)."
+            "verdict": "clear",
+            "note": null
           }
         }
       },
@@ -47702,16 +47744,23 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "broken",
-          "asOf": "2026-11-16",
-          "summary": "No public insurance option was created. No bill for one passed either chamber, and the administration sent no legislative proposal for one.",
+          "asOf": "2026-11-30",
+          "summary": "No public insurance option was created, and no bill for one passed either chamber. The FY2022 budget said the President supported a public option on the ACA marketplaces, and a premium-free federal public option in states that had not expanded Medicaid, but set out no legislative proposal.",
           "attempt": "none",
-          "review": "The FY2022 budget text on the public option (from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "Inflation Reduction Act of 2022 (Public Law 117-169), the term's main health law (extends marketplace subsidies, no public option)",
               "url": "https://www.govinfo.gov/app/details/PLAW-117publ169",
               "publisher": "govinfo (U.S. Government Publishing Office)",
               "date": "2022-08-16",
+              "secondary": false
+            },
+            {
+              "what": "Budget of the U.S. Government, Fiscal Year 2022 (\"Creating Additional Public Coverage Options\")",
+              "url": "https://www.govinfo.gov/content/pkg/BUDGET-2022-BUD/pdf/BUDGET-2022-BUD.pdf",
+              "publisher": "Office of Management and Budget (via govinfo)",
+              "date": "2021-05-28",
               "secondary": false
             }
           ],
@@ -48347,10 +48396,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-16",
-          "summary": "The broad cancellation plan was struck down in June 2023, but by January 2025 the administration had cancelled about $180 billion of federal student debt for about 5 million borrowers, mostly through fixes to Public Service Loan Forgiveness, income-driven repayment and disability discharge.",
+          "asOf": "2026-11-30",
+          "summary": "The broad cancellation plan was struck down in June 2023, but by 16 January 2025 the administration had approved $188.8 billion of federal student debt relief for 5.3 million borrowers, mostly through Public Service Loan Forgiveness ($78.5 billion), income-driven repayment ($57.1 billion), borrower defense and closed schools ($34.5 billion) and disability discharge ($18.7 billion).",
           "attempt": null,
-          "review": "Total federal student debt discharged by January 2025 (about $180 billion, 5 million borrowers; from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "Biden v. Nebraska, 600 U.S. 477 (2023)",
@@ -48365,11 +48414,25 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "publisher": "Federal Register",
               "date": "2023-07-10",
               "secondary": false
+            },
+            {
+              "what": "Department of Education, \"Biden-Harris Administration Announces Final Student Loan Forgiveness and Borrower Assistance Actions\" (copy hosted by EdNC)",
+              "url": "https://www.ednc.org/wp-content/uploads/2025/04/January-16-PR-Cardona-MR.pdf",
+              "publisher": "U.S. Department of Education",
+              "date": "2025-01-16",
+              "secondary": false
+            },
+            {
+              "what": "Statement on Federal Student Loan Debt Relief Efforts (DCPD-202500049)",
+              "url": "https://www.govinfo.gov/content/pkg/DCPD-202500049/html/DCPD-202500049.htm",
+              "publisher": "govinfo (U.S. Government Publishing Office)",
+              "date": "2025-01-13",
+              "secondary": false
             }
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "The total and borrower count are from memory (ed.gov blocks scripts). The SAVE plan was blocked by courts from mid-2024."
+            "note": "The totals are the Department's own count of approved relief. The SAVE plan was blocked by courts from mid-2024."
           }
         }
       },
@@ -48694,10 +48757,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "partly",
-          "asOf": "2026-11-16",
-          "summary": "Biden ordered DACA preserved on day one, and a 2022 rule wrote it into regulation. Existing recipients kept renewing their status, but a federal court has barred approval of new applications since July 2021.",
+          "asOf": "2026-11-30",
+          "summary": "Biden ordered DACA preserved on day one, and a 2022 rule wrote it into regulation. Existing recipients kept renewing their status, but a federal court barred approval of new applications from July 2021, and the bar was still in force at the end of the term.",
           "attempt": null,
-          "review": "Whether the court bar on new DACA approvals was still in force in January 2025.",
+          "review": null,
           "evidence": [
             {
               "what": "Memorandum, Preserving and Fortifying Deferred Action for Childhood Arrivals (DACA), 86 FR 7053",
@@ -48712,11 +48775,18 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "publisher": "Federal Register",
               "date": "2022-08-30",
               "secondary": false
+            },
+            {
+              "what": "USCIS, Consideration of Deferred Action for Childhood Arrivals (DACA) (court-ordered bar on granting initial requests; 17 January 2025 update)",
+              "url": "https://www.uscis.gov/DACA",
+              "publisher": "U.S. Citizenship and Immigration Services",
+              "date": "2025-01-24",
+              "secondary": false
             }
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "The court order on new applications is from memory. A reader who counts only people already in DACA would call this kept."
+            "note": "A reader who counts only people already in DACA would call this kept."
           }
         }
       },
