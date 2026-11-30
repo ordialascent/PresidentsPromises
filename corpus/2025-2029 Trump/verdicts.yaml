@@ -23,74 +23,87 @@ verdicts:
 
   - promise: trump-2024-close-border
     verdict: pending
-    as_of: 2026-11-19
-    summary: Orders on 20 January 2025 suspended entry at the southern border and ended routine release. Border Patrol apprehensions at the southwest border fell from about 47,000 in December 2024 to about 8,000 in February 2025, the lowest monthly count on record, and have stayed near that level. Judged on the last full month before the end of the term.
+    as_of: 2026-11-30
+    summary: Orders on 20 January 2025 suspended entry at the southern border and ended routine release. Border Patrol apprehensions at the southwest border fell from 47,316 in December 2024 to 8,347 in February 2025, the lowest monthly count on record, and have stayed near that level (8,288 in October 2026). Judged on the last full month before the end of the term.
     evidence:
       - what: Proclamation 10888, Guaranteeing the States Protection Against Invasion, and Executive Order 14165, Securing Our Borders
         url: https://www.federalregister.gov/executive-order/14165
         publisher: Federal Register
         date: 2025-01-20
-      - what: CBP, Southwest Land Border Encounters (monthly Border Patrol apprehensions)
-        url: https://www.cbp.gov/newsroom/stats/southwest-land-border-encounters
+      - what: CBP, "CBP Releases February 2025 Monthly Update" (8,347 southwest border apprehensions between ports)
+        url: https://www.cbp.gov/newsroom/national-media-release/cbp-releases-february-2025-monthly-update
         publisher: U.S. Customs and Border Protection
+        date: 2025-03-12
+      - what: House Homeland Security Committee, October FY26 Border Brief (December 2024 apprehensions)
+        url: https://homeland.house.gov/wp-content/uploads/2025/12/Oct-FY26-Border-Brief.pdf
+        publisher: House Committee on Homeland Security
+        date: 2025-12-01
+        secondary: true
+      - what: DHS, "Under President Trump and Secretary Mullin, CBP's Nationwide Encounters in October Were the Lowest Ever to Start a Fiscal Year"
+        url: https://www.dhs.gov/news/2026/11/16/under-president-trump-and-secretary-mullin-cbps-nationwide-encounters-october-were
+        publisher: U.S. Department of Homeland Security
         date: 2026-11-16
     uncertainty:
-      verdict: probable
-      note: The monthly figures are from memory (cbp.gov blocks scripts) and must be read from CBP when the verdict is settled.
+      verdict: clear
 
   - promise: trump-2024-end-catch-and-release
     verdict: kept
-    review: 'Border Patrol releases into the US from February 2025 (CBP; near zero, from memory).'
-    as_of: 2026-11-16
-    summary: Executive Order 14165 ordered the end of catch-and-release on 20 January 2025. Border Patrol releases of apprehended crossers into the US fell to near zero in the months after.
+    as_of: 2026-11-30
+    summary: Executive Order 14165 ordered the end of catch-and-release on 20 January 2025. Border Patrol released no apprehended crossers into the US in any month from May 2025 to October 2026, 18 months in a row.
     evidence:
       - what: Executive Order 14165, Securing Our Borders, sec. 7
         url: https://www.federalregister.gov/executive-order/14165
         publisher: Federal Register
         date: 2025-01-20
-      - what: CBP monthly operational updates (Border Patrol releases)
-        url: https://www.cbp.gov/newsroom/stats/southwest-land-border-encounters
-        publisher: U.S. Customs and Border Protection
+      - what: DHS, "Under President Trump and Secretary Mullin, CBP's Nationwide Encounters in October Were the Lowest Ever to Start a Fiscal Year"
+        url: https://www.dhs.gov/news/2026/11/16/under-president-trump-and-secretary-mullin-cbps-nationwide-encounters-october-were
+        publisher: U.S. Department of Homeland Security
         date: 2026-11-16
     uncertainty:
       verdict: probable
-      note: The release figures are from memory (cbp.gov blocks scripts).
+      note: The monthly count is DHS's own, of Border Patrol releases; figures for February to April 2025 were not found.
 
   - promise: trump-2024-remain-in-mexico
     verdict: kept
-    review: 'DHS reinstatement announcement of 21 January 2025, and how many people were returned under it.'
-    as_of: 2026-11-16
-    summary: Executive Order 14165 directed DHS to resume the Migrant Protection Protocols, and DHS announced their reinstatement on 21 January 2025. It published an environmental assessment for the programme in April 2025.
+    as_of: 2026-11-30
+    summary: Executive Order 14165 directed DHS to resume the Migrant Protection Protocols, and DHS announced their reinstatement on 21 January 2025. It published an environmental assessment for the programme in April 2025. DHS has published no count of people returned under it, and a policy tracker reported in August 2026 that few if any people were being enrolled.
     evidence:
       - what: Executive Order 14165, Securing Our Borders, sec. 7(a)
         url: https://www.federalregister.gov/executive-order/14165
         publisher: Federal Register
         date: 2025-01-20
+      - what: DHS, "DHS Reinstates Migrant Protection Protocols, Allowing Officials to Return Applicants to Neighboring Countries"
+        url: https://www.dhs.gov/news/2025/01/21/dhs-reinstates-migrant-protection-protocols
+        publisher: U.S. Department of Homeland Security
+        date: 2025-01-21
       - what: DHS, Notice of Availability of a Draft Programmatic Environmental Assessment for actions related to the Migrant Protection Protocols
         url: https://www.federalregister.gov/d/2025-06816
         publisher: Federal Register
         date: 2025-04-25
+      - what: Immigration Policy Tracking Project, Border Restrictions and Court Orders
+        url: https://immpolicytracking.org/analyses/border-restrictions-and-court-orders/
+        publisher: Immigration Policy Tracking Project
+        date: 2026-08-24
+        secondary: true
     uncertainty:
       verdict: probable
-      note: DHS's reinstatement announcement (dhs.gov) could not be read by script. How many people were actually returned to Mexico under it is not checked; the verdict counts the reinstatement.
+      note: The criterion counts the reinstatement, which is clear. The programme appears to be little used, and a court order bars it for some asylum seekers; a reader who expects people to be returned in numbers would call this partly.
 
   - promise: trump-2024-troops-to-border
     verdict: kept
-    review: 'About 1,500 active-duty troops announced on 22 January 2025 (DoD; from memory).'
-    as_of: 2026-11-16
-    summary: Proclamation 10886 ordered the Secretary of Defense to deploy forces to the southern border. About 1,500 more active-duty troops were sent in the first week, and in April 2025 strips of the border were placed under military jurisdiction.
+    as_of: 2026-11-30
+    summary: Proclamation 10886 ordered the Secretary of Defense to deploy forces to the southern border. On 22 January 2025 the Defense Department sent 1,500 more active-duty troops, on top of about 2,500 already there, and in April 2025 strips of the border were placed under military jurisdiction.
     evidence:
       - what: Proclamation 10886, sec. 3
         url: https://www.federalregister.gov/d/2025-01948
         publisher: Federal Register
         date: 2025-01-20
-      - what: Department of Defense announcement of additional active-duty troops to the southern border
-        url: https://www.defense.gov/News/Releases/
+      - what: DoD News, "DoD Orders 1,500 Troops, Additional Assets to Southern Border" (copy on the Air Education and Training Command site)
+        url: https://www.aetc.af.mil/News/Article-Display/Article/4039241/dod-orders-1500-troops-additional-assets-to-southern-border/
         publisher: U.S. Department of Defense
         date: 2025-01-22
     uncertainty:
-      verdict: probable
-      note: The troop numbers are from memory (defense.gov blocks scripts); the order itself is clear.
+      verdict: clear
 
   - promise: trump-2024-cartels-fto
     verdict: kept
@@ -120,34 +133,36 @@ verdicts:
 
   - promise: trump-2024-mass-deportation
     verdict: pending
-    as_of: 2026-11-16
-    summary: Removals have risen, but no official count shows millions of removals so far. The term runs to January 2029.
+    as_of: 2026-11-30
+    summary: ICE reports 442,640 deportations in FY2025 and 483,200 in FY2026, each a record, about 0.93 million in two years. DHS says nearly 1.2 million people had been deported by October 2026. That is not yet millions; the term runs to January 2029.
     evidence:
+      - what: DHS, "ICE Breaks Records in Fiscal Year 2026, With Most Arrests and Deportations in Agency's History"
+        url: https://www.dhs.gov/news/2026/11/12/ice-breaks-records-fiscal-year-2026-most-arrests-and-deportations-agencys-history
+        publisher: U.S. Department of Homeland Security
+        date: 2026-11-12
       - what: DHS Office of Homeland Security Statistics, immigration enforcement and removals data
         url: https://ohss.dhs.gov/topics/immigration/immigration-enforcement
         publisher: U.S. Department of Homeland Security
         date: 2026-11-16
     uncertainty:
       verdict: probable
-      note: The official removals tables could not be read by script.
+      note: The counts are from DHS announcements, not yet from the statistical yearbook, and "deportations" may include more than formal removals.
 
   - promise: trump-2024-finish-wall
     verdict: pending
-    as_of: 2026-11-16
-    summary: The 2025 tax and spending law funded new border barrier construction, which is under way. No report yet shows the planned barrier finished.
+    as_of: 2026-11-30
+    summary: The 2025 tax and spending law funded new border barrier construction. By 25 November 2026, CBP counted 97.5 miles of new primary wall completed, 383.0 under construction and 140.1 awarded, of 620 planned, plus 5.8 miles built by the military; with replacement, secondary and waterborne barrier, 386.9 miles had been completed since January 2025.
     evidence:
       - what: One Big Beautiful Bill Act (Public Law 119-21)
         url: https://www.govinfo.gov/app/details/PLAW-119publ21
         publisher: govinfo (U.S. Government Publishing Office)
         date: 2025-07-04
-      - what: CBP, border wall status
-        url: https://www.cbp.gov/border-security/along-us-borders/border-wall-system
+      - what: CBP, Smart Wall (status table by barrier type)
+        url: https://www.cbp.gov/border-security/along-us-borders/smart-wall-map
         publisher: U.S. Customs and Border Protection
-        date: 2026-11-16
+        date: 2026-11-25
     uncertainty:
-      verdict: probable
-      note: CBP's status page could not be read by script.
-
+      verdict: clear
 
   # ---- crime -----------------------------------------------------------------------
 
@@ -544,17 +559,22 @@ verdicts:
 
   - promise: trump-2024-wisconsin-ships
     verdict: pending
-    review: 'The November 2025 frigate cutback and the Marinette build status (Navy; from memory).'
-    as_of: 2026-11-16
-    summary: Navy frigates have continued under construction at the Marinette, Wisconsin shipyard. In late 2025 the Navy cut the frigate programme back to the first ships.
+    as_of: 2026-11-30
+    summary: Two Navy frigates remain under construction at the Marinette, Wisconsin shipyard. On 25 November 2025 the Navy cancelled the last four ships of the class, which had not been started, and put the first two under review. In April 2026 the yard received a $30 million contract toward four Medium Landing Ships, mostly to be worked on in Marinette and De Pere, Wisconsin. No ship has been delivered.
     evidence:
-      - what: Naval Sea Systems Command, Constellation-class frigate programme
-        url: https://www.navsea.navy.mil/Home/Team-Ships/PEO-Ships/Constellation-Class-Frigate/
-        publisher: U.S. Navy
-        date: 2026-11-16
+      - what: Military Times, "US Navy nixes Constellation frigate program after two ships half-built" (quoting the Navy's statement)
+        url: https://www.militarytimes.com/naval/2025/11/26/us-navy-nixes-constellation-frigate-program-after-two-ships-half-built/
+        publisher: Military Times
+        date: 2025-11-26
+        secondary: true
+      - what: Seapower, "Navy Awards Marinette Marine $30 million Contract toward Medium Landing Ships" (quoting the Defense Department contract announcement)
+        url: https://seapowermagazine.org/navy-awards-marinette-marine-30-million-contract-toward-medium-landing-ships/
+        publisher: Seapower
+        date: 2026-04-15
+        secondary: true
     uncertainty:
       verdict: probable
-      note: The cutback is from memory (Navy sites block scripts).
+      note: The Navy's own statement and contract notice were read only as quoted in the trade press.
 
   - promise: trump-2024-military-anti-woke-order
     verdict: kept

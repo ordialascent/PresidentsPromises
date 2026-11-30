@@ -45707,11 +45707,25 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "broken",
-          "asOf": "2026-11-16",
-          "summary": "No $20 billion programme for state sentencing reform was enacted, and no bill for one passed either chamber.",
-          "attempt": "none",
-          "review": "Any budget request FY2022-FY2025 for a state sentencing-reform fund (none, from memory).",
+          "asOf": "2026-11-30",
+          "summary": "No $20 billion programme for state sentencing reform was enacted, and no bill for one passed either chamber. The FY2024 and FY2025 budgets asked for a ten-year Accelerating Justice System Reform programme for states ($300 million in the first year and $14.7 billion over the following nine) to reduce unnecessary incarceration; Congress did not fund it.",
+          "attempt": "initiated",
+          "review": null,
           "evidence": [
+            {
+              "what": "Budget of the U.S. Government, Fiscal Year 2024 (Accelerating Justice System Reform, $300 million and $14.7 billion over nine years)",
+              "url": "https://www.govinfo.gov/content/pkg/BUDGET-2024-BUD/pdf/BUDGET-2024-BUD.pdf",
+              "publisher": "Office of Management and Budget (via govinfo)",
+              "date": "2023-03-09",
+              "secondary": false
+            },
+            {
+              "what": "Office of Justice Programs, FY2025 Budget Request Overview (Accelerating Justice System Reform)",
+              "url": "https://www.ojp.gov/sites/ojp/files/media/document/ojpfy25budgetrequestoverview.pdf",
+              "publisher": "U.S. Department of Justice, Office of Justice Programs",
+              "date": "2024-03-11",
+              "secondary": false
+            },
             {
               "what": "Consolidated Appropriations Act, 2024 (Public Law 118-42), Department of Justice state and local grants (no such programme)",
               "url": "https://www.govinfo.gov/app/details/PLAW-118publ42",
@@ -45721,8 +45735,8 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             }
           ],
           "uncertainty": {
-            "verdict": "probable",
-            "note": "The absence of a budget request for the programme is from memory."
+            "verdict": "clear",
+            "note": null
           }
         }
       },
@@ -49568,10 +49582,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-16",
-          "summary": "The 2021 infrastructure law set aside $7.5 billion for public EV charging, $5 billion of it for chargers along highway corridors, enough by the administration's estimate for far more than 50,000. By the deadline only a few hundred chargers paid for by the highway programme were open.",
+          "asOf": "2026-11-30",
+          "summary": "The 2021 infrastructure law set aside $7.5 billion for public EV charging, $5 billion of it for chargers along highway corridors. Little of it was spent by the deadline. States had awarded or obligated $527 million of the highway money by 6 February 2025, and about 57 stations it paid for were open in 15 states by 10 February 2025.",
           "attempt": null,
-          "review": "NEVI-funded charging ports open by January 2025 (a few hundred, from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "Infrastructure Investment and Jobs Act (Public Law 117-58), Division J, Title VIII (National Electric Vehicle Infrastructure Formula Program) and sec. 11401 (Charging and Fueling Infrastructure grants)",
@@ -49579,11 +49593,18 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "publisher": "govinfo (U.S. Government Publishing Office)",
               "date": "2021-11-15",
               "secondary": false
+            },
+            {
+              "what": "CRS Insight IN12556, Status of Federal Implementation of EV Charging Infrastructure (NEVI awards and stations open, February 2025)",
+              "url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12556/IN12556.3.pdf",
+              "publisher": "Congressional Research Service",
+              "date": "2025-05-30",
+              "secondary": false
             }
           ],
           "uncertainty": {
             "verdict": "contested",
-            "note": "The criterion is funding, which was enacted. A reader who counts chargers actually built by the deadline would call this broken; the open-charger count is from memory."
+            "note": "The verdict reads \"funds\" as money enacted for highway chargers. Whether $5 billion is enough for 50,000 stations depends on station size and cost, and no official estimate ties it to that number. A reader who counts stations built or paid for by the deadline (about 57) would call this broken."
           }
         }
       },
@@ -49637,10 +49658,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "indeterminate",
-          "asOf": "2026-11-16",
-          "summary": "No record counts retrofitted buildings. The 2021 and 2022 laws funded efficiency upgrades through grants, tax deductions and rebates, but no federal count of buildings upgraded in the term exists.",
+          "asOf": "2026-11-30",
+          "summary": "No record counts retrofitted buildings. The 2021 and 2022 laws funded efficiency upgrades through grants, tax deductions and rebates, but no federal count of buildings upgraded in the term exists; the commercial-buildings deduction has no IRS form of its own, so even its use is not counted.",
           "attempt": null,
-          "review": "Buildings retrofitted 2021-2024 (IRS and DOE counts).",
+          "review": null,
           "evidence": [
             {
               "what": "Inflation Reduction Act of 2022 (Public Law 117-169), sec. 13303 (energy-efficient commercial buildings deduction) and sec. 50121-50122 (home energy rebates)",
@@ -49648,6 +49669,13 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "publisher": "govinfo (U.S. Government Publishing Office)",
               "date": "2022-08-16",
               "secondary": false
+            },
+            {
+              "what": "ACEEE Summer Study paper, Market Transformation Through Expanded Impact of 179D Tax Deduction (\"there are no specific 179D forms or IRS records tied to this deduction\")",
+              "url": "https://www.aceee.org/wp-content/uploads/2026/10/market-transformation-through-expanded-impact-of-179d.pdf",
+              "publisher": "American Council for an Energy-Efficient Economy",
+              "date": "2026-10-01",
+              "secondary": true
             }
           ],
           "uncertainty": {
@@ -49706,10 +49734,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "indeterminate",
-          "asOf": "2026-11-16",
-          "summary": "No record counts homes retrofitted to leak less energy. The Weatherization Assistance Program does a few tens of thousands of homes a year. Millions of households claimed the home-improvement tax credit for 2023, but the credit also covers equipment such as heat pumps, so the claims do not count weatherized homes.",
+          "asOf": "2026-11-30",
+          "summary": "No record counts homes retrofitted to leak less energy. The Weatherization Assistance Program weatherized 32,338 homes with DOE funds in FY2021, 29,733 in FY2022 and 23,630 in FY2023 (still being reported). For tax year 2023, 2,338,430 returns claimed the home-improvement credit, among them 669,440 for insulation, 694,450 for windows and skylights and 400,070 for doors; the categories overlap, so they give somewhere between about 0.7 and 1.8 million homes, and no figure for 2024 is published.",
           "attempt": null,
-          "review": "Homes retrofitted 2021-2024 (IRS 25C claims; DOE weatherization counts).",
+          "review": null,
           "evidence": [
             {
               "what": "Infrastructure Investment and Jobs Act (Public Law 117-58), sec. 40551 (Weatherization Assistance Program, $3.5 billion)",
@@ -49724,11 +49752,25 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "publisher": "govinfo (U.S. Government Publishing Office)",
               "date": "2022-08-16",
               "secondary": false
+            },
+            {
+              "what": "IRS, Treasury and IRS release Inflation Reduction Act clean energy statistics (tax year 2023 home improvement credit claims by type)",
+              "url": "https://www.irs.gov/newsroom/department-of-treasury-and-irs-release-inflation-reduction-act-clean-energy-statistics",
+              "publisher": "Internal Revenue Service",
+              "date": "2024-08-07",
+              "secondary": false
+            },
+            {
+              "what": "DOE, Weatherization Assistance Program Briefing Book, Table 1 (units weatherized with DOE funds by program year)",
+              "url": "https://www.energy.gov/sites/default/files/2024-11/wap-briefing-book_102024.pdf",
+              "publisher": "U.S. Department of Energy",
+              "date": "2024-10-01",
+              "secondary": false
             }
           ],
           "uncertainty": {
             "verdict": "contested",
-            "note": "Missing evidence. A reader who counts every credit claim as a retrofit could call this kept; one who counts only weatherization would call it broken."
+            "note": "Missing evidence. A reader who counts every insulation, window or door claim over 2022-2024 as a retrofit could reach 2 million and call this kept; one who counts only weatherization would call it broken."
           }
         }
       },
@@ -51436,8 +51478,8 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "pending",
-          "asOf": "2026-11-19",
-          "summary": "Orders on 20 January 2025 suspended entry at the southern border and ended routine release. Border Patrol apprehensions at the southwest border fell from about 47,000 in December 2024 to about 8,000 in February 2025, the lowest monthly count on record, and have stayed near that level. Judged on the last full month before the end of the term.",
+          "asOf": "2026-11-30",
+          "summary": "Orders on 20 January 2025 suspended entry at the southern border and ended routine release. Border Patrol apprehensions at the southwest border fell from 47,316 in December 2024 to 8,347 in February 2025, the lowest monthly count on record, and have stayed near that level (8,288 in October 2026). Judged on the last full month before the end of the term.",
           "attempt": null,
           "review": null,
           "evidence": [
@@ -51449,16 +51491,30 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "secondary": false
             },
             {
-              "what": "CBP, Southwest Land Border Encounters (monthly Border Patrol apprehensions)",
-              "url": "https://www.cbp.gov/newsroom/stats/southwest-land-border-encounters",
+              "what": "CBP, \"CBP Releases February 2025 Monthly Update\" (8,347 southwest border apprehensions between ports)",
+              "url": "https://www.cbp.gov/newsroom/national-media-release/cbp-releases-february-2025-monthly-update",
               "publisher": "U.S. Customs and Border Protection",
+              "date": "2025-03-12",
+              "secondary": false
+            },
+            {
+              "what": "House Homeland Security Committee, October FY26 Border Brief (December 2024 apprehensions)",
+              "url": "https://homeland.house.gov/wp-content/uploads/2025/12/Oct-FY26-Border-Brief.pdf",
+              "publisher": "House Committee on Homeland Security",
+              "date": "2025-12-01",
+              "secondary": true
+            },
+            {
+              "what": "DHS, \"Under President Trump and Secretary Mullin, CBP's Nationwide Encounters in October Were the Lowest Ever to Start a Fiscal Year\"",
+              "url": "https://www.dhs.gov/news/2026/11/16/under-president-trump-and-secretary-mullin-cbps-nationwide-encounters-october-were",
+              "publisher": "U.S. Department of Homeland Security",
               "date": "2026-11-16",
               "secondary": false
             }
           ],
           "uncertainty": {
-            "verdict": "probable",
-            "note": "The monthly figures are from memory (cbp.gov blocks scripts) and must be read from CBP when the verdict is settled."
+            "verdict": "clear",
+            "note": null
           }
         }
       },
@@ -52754,8 +52810,8 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "pending",
-          "asOf": "2026-11-16",
-          "summary": "The 2025 tax and spending law funded new border barrier construction, which is under way. No report yet shows the planned barrier finished.",
+          "asOf": "2026-11-30",
+          "summary": "The 2025 tax and spending law funded new border barrier construction. By 25 November 2026, CBP counted 97.5 miles of new primary wall completed, 383.0 under construction and 140.1 awarded, of 620 planned, plus 5.8 miles built by the military; with replacement, secondary and waterborne barrier, 386.9 miles had been completed since January 2025.",
           "attempt": null,
           "review": null,
           "evidence": [
@@ -52767,16 +52823,16 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "secondary": false
             },
             {
-              "what": "CBP, border wall status",
-              "url": "https://www.cbp.gov/border-security/along-us-borders/border-wall-system",
+              "what": "CBP, Smart Wall (status table by barrier type)",
+              "url": "https://www.cbp.gov/border-security/along-us-borders/smart-wall-map",
               "publisher": "U.S. Customs and Border Protection",
-              "date": "2026-11-16",
+              "date": "2026-11-25",
               "secondary": false
             }
           ],
           "uncertainty": {
-            "verdict": "probable",
-            "note": "CBP's status page could not be read by script."
+            "verdict": "clear",
+            "note": null
           }
         }
       },
@@ -54433,10 +54489,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-16",
-          "summary": "Executive Order 14165 directed DHS to resume the Migrant Protection Protocols, and DHS announced their reinstatement on 21 January 2025. It published an environmental assessment for the programme in April 2025.",
+          "asOf": "2026-11-30",
+          "summary": "Executive Order 14165 directed DHS to resume the Migrant Protection Protocols, and DHS announced their reinstatement on 21 January 2025. It published an environmental assessment for the programme in April 2025. DHS has published no count of people returned under it, and a policy tracker reported in August 2026 that few if any people were being enrolled.",
           "attempt": null,
-          "review": "DHS reinstatement announcement of 21 January 2025, and how many people were returned under it.",
+          "review": null,
           "evidence": [
             {
               "what": "Executive Order 14165, Securing Our Borders, sec. 7(a)",
@@ -54446,16 +54502,30 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "secondary": false
             },
             {
+              "what": "DHS, \"DHS Reinstates Migrant Protection Protocols, Allowing Officials to Return Applicants to Neighboring Countries\"",
+              "url": "https://www.dhs.gov/news/2025/01/21/dhs-reinstates-migrant-protection-protocols",
+              "publisher": "U.S. Department of Homeland Security",
+              "date": "2025-01-21",
+              "secondary": false
+            },
+            {
               "what": "DHS, Notice of Availability of a Draft Programmatic Environmental Assessment for actions related to the Migrant Protection Protocols",
               "url": "https://www.federalregister.gov/d/2025-06816",
               "publisher": "Federal Register",
               "date": "2025-04-25",
               "secondary": false
+            },
+            {
+              "what": "Immigration Policy Tracking Project, Border Restrictions and Court Orders",
+              "url": "https://immpolicytracking.org/analyses/border-restrictions-and-court-orders/",
+              "publisher": "Immigration Policy Tracking Project",
+              "date": "2026-08-24",
+              "secondary": true
             }
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "DHS's reinstatement announcement (dhs.gov) could not be read by script. How many people were actually returned to Mexico under it is not checked; the verdict counts the reinstatement."
+            "note": "The criterion counts the reinstatement, which is clear. The programme appears to be little used, and a court order bars it for some asylum seekers; a reader who expects people to be returned in numbers would call this partly."
           }
         }
       },
@@ -54549,11 +54619,18 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "pending",
-          "asOf": "2026-11-16",
-          "summary": "Removals have risen, but no official count shows millions of removals so far. The term runs to January 2029.",
+          "asOf": "2026-11-30",
+          "summary": "ICE reports 442,640 deportations in FY2025 and 483,200 in FY2026, each a record, about 0.93 million in two years. DHS says nearly 1.2 million people had been deported by October 2026. That is not yet millions; the term runs to January 2029.",
           "attempt": null,
           "review": null,
           "evidence": [
+            {
+              "what": "DHS, \"ICE Breaks Records in Fiscal Year 2026, With Most Arrests and Deportations in Agency's History\"",
+              "url": "https://www.dhs.gov/news/2026/11/12/ice-breaks-records-fiscal-year-2026-most-arrests-and-deportations-agencys-history",
+              "publisher": "U.S. Department of Homeland Security",
+              "date": "2026-11-12",
+              "secondary": false
+            },
             {
               "what": "DHS Office of Homeland Security Statistics, immigration enforcement and removals data",
               "url": "https://ohss.dhs.gov/topics/immigration/immigration-enforcement",
@@ -54564,7 +54641,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "The official removals tables could not be read by script."
+            "note": "The counts are from DHS announcements, not yet from the statistical yearbook, and \"deportations\" may include more than formal removals."
           }
         }
       },
@@ -55017,22 +55094,29 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "pending",
-          "asOf": "2026-11-16",
-          "summary": "Navy frigates have continued under construction at the Marinette, Wisconsin shipyard. In late 2025 the Navy cut the frigate programme back to the first ships.",
+          "asOf": "2026-11-30",
+          "summary": "Two Navy frigates remain under construction at the Marinette, Wisconsin shipyard. On 25 November 2025 the Navy cancelled the last four ships of the class, which had not been started, and put the first two under review. In April 2026 the yard received a $30 million contract toward four Medium Landing Ships, mostly to be worked on in Marinette and De Pere, Wisconsin. No ship has been delivered.",
           "attempt": null,
-          "review": "The November 2025 frigate cutback and the Marinette build status (Navy; from memory).",
+          "review": null,
           "evidence": [
             {
-              "what": "Naval Sea Systems Command, Constellation-class frigate programme",
-              "url": "https://www.navsea.navy.mil/Home/Team-Ships/PEO-Ships/Constellation-Class-Frigate/",
-              "publisher": "U.S. Navy",
-              "date": "2026-11-16",
-              "secondary": false
+              "what": "Military Times, \"US Navy nixes Constellation frigate program after two ships half-built\" (quoting the Navy's statement)",
+              "url": "https://www.militarytimes.com/naval/2025/11/26/us-navy-nixes-constellation-frigate-program-after-two-ships-half-built/",
+              "publisher": "Military Times",
+              "date": "2025-11-26",
+              "secondary": true
+            },
+            {
+              "what": "Seapower, \"Navy Awards Marinette Marine $30 million Contract toward Medium Landing Ships\" (quoting the Defense Department contract announcement)",
+              "url": "https://seapowermagazine.org/navy-awards-marinette-marine-30-million-contract-toward-medium-landing-ships/",
+              "publisher": "Seapower",
+              "date": "2026-04-15",
+              "secondary": true
             }
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "The cutback is from memory (Navy sites block scripts)."
+            "note": "The Navy's own statement and contract notice were read only as quoted in the trade press."
           }
         }
       },
@@ -56396,10 +56480,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-16",
-          "summary": "Executive Order 14165 ordered the end of catch-and-release on 20 January 2025. Border Patrol releases of apprehended crossers into the US fell to near zero in the months after.",
+          "asOf": "2026-11-30",
+          "summary": "Executive Order 14165 ordered the end of catch-and-release on 20 January 2025. Border Patrol released no apprehended crossers into the US in any month from May 2025 to October 2026, 18 months in a row.",
           "attempt": null,
-          "review": "Border Patrol releases into the US from February 2025 (CBP; near zero, from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "Executive Order 14165, Securing Our Borders, sec. 7",
@@ -56409,16 +56493,16 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "secondary": false
             },
             {
-              "what": "CBP monthly operational updates (Border Patrol releases)",
-              "url": "https://www.cbp.gov/newsroom/stats/southwest-land-border-encounters",
-              "publisher": "U.S. Customs and Border Protection",
+              "what": "DHS, \"Under President Trump and Secretary Mullin, CBP's Nationwide Encounters in October Were the Lowest Ever to Start a Fiscal Year\"",
+              "url": "https://www.dhs.gov/news/2026/11/16/under-president-trump-and-secretary-mullin-cbps-nationwide-encounters-october-were",
+              "publisher": "U.S. Department of Homeland Security",
               "date": "2026-11-16",
               "secondary": false
             }
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "The release figures are from memory (cbp.gov blocks scripts)."
+            "note": "The monthly count is DHS's own, of Border Patrol releases; figures for February to April 2025 were not found."
           }
         }
       },
@@ -56472,10 +56556,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-16",
-          "summary": "Proclamation 10886 ordered the Secretary of Defense to deploy forces to the southern border. About 1,500 more active-duty troops were sent in the first week, and in April 2025 strips of the border were placed under military jurisdiction.",
+          "asOf": "2026-11-30",
+          "summary": "Proclamation 10886 ordered the Secretary of Defense to deploy forces to the southern border. On 22 January 2025 the Defense Department sent 1,500 more active-duty troops, on top of about 2,500 already there, and in April 2025 strips of the border were placed under military jurisdiction.",
           "attempt": null,
-          "review": "About 1,500 active-duty troops announced on 22 January 2025 (DoD; from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "Proclamation 10886, sec. 3",
@@ -56485,16 +56569,16 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "secondary": false
             },
             {
-              "what": "Department of Defense announcement of additional active-duty troops to the southern border",
-              "url": "https://www.defense.gov/News/Releases/",
+              "what": "DoD News, \"DoD Orders 1,500 Troops, Additional Assets to Southern Border\" (copy on the Air Education and Training Command site)",
+              "url": "https://www.aetc.af.mil/News/Article-Display/Article/4039241/dod-orders-1500-troops-additional-assets-to-southern-border/",
               "publisher": "U.S. Department of Defense",
               "date": "2025-01-22",
               "secondary": false
             }
           ],
           "uncertainty": {
-            "verdict": "probable",
-            "note": "The troop numbers are from memory (defense.gov blocks scripts); the order itself is clear."
+            "verdict": "clear",
+            "note": null
           }
         }
       },
