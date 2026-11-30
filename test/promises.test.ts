@@ -68,13 +68,13 @@ describe('promises overview aggregation', () => {
     expect(grand).toBe(CORPUS_PROMISE_COUNT);
   });
 
-  it('the corpus-wide tier split matches the current extraction (98 / 235 / 319)', () => {
+  it('the corpus-wide tier split matches the current extraction (98 / 243 / 330)', () => {
     // Snapshot anchor — update when the corpus changes. Every term is extracted
     // under protocol 1 (their promises only; levels stand in for tiers).
     const c = { high: 0, medium: 0, low: 0 };
     for (const s of summaries) for (const q of QUALITIES) c[q] += s.counts[q];
-    expect(c).toEqual({ high: 98, medium: 235, low: 319 });
-    expect(c.high + c.medium + c.low).toBe(652);
+    expect(c).toEqual({ high: 98, medium: 243, low: 330 });
+    expect(c.high + c.medium + c.low).toBe(671);
   });
 
   it('shares are a proper distribution within each term', () => {

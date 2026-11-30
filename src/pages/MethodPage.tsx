@@ -80,8 +80,9 @@ export function MethodPage() {
           </p>
           <p>
             The collection covers {CORPUS_TERMS.length} terms, from {FIRST.label} ({FIRST.termLabel}) to{' '}
-            {LAST.label} ({LAST.termLabel}). Earlier terms are added one at a time, back to the 1976
-            election, the first since 1960 with televised debates between the nominees.
+            {LAST.label} ({LAST.termLabel}). It starts with the 1976 election, the first since 1960
+            with televised debates between the nominees, so it is the earliest term for which all
+            three sources exist.
           </p>
         </section>
 

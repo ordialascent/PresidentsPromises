@@ -1,0 +1,139 @@
+# Verdicts for Jimmy Carter's 1977-1981 term, judged under corpus/PROTOCOL.md §6.
+# One record per high or medium promise in promises.yaml. Deadline: 1981-01-20
+# unless the promise states another.
+#
+# Complete: high 0/0, medium 8/8.
+
+protocol: 1
+verdicts:
+
+  # ---- government and appointments ---------------------------------------
+
+  - promise: carter-1976-include-those-discriminated
+    verdict: kept
+    as_of: 2026-11-30
+    summary: He appointed Juanita Kreps (Commerce) and Patricia Harris (Housing and Urban Development) to his first Cabinet, and later a third woman, Shirley Hufstedler. In 1980 he said he had set out to name women and minority judges to the federal bench, where only 10 women had served before him.
+    evidence:
+      - what: Swearing-In Ceremony for Members of the Cabinet (Juanita Kreps; Patricia Harris as Secretary of Housing and Urban Development)
+        url: https://www.presidency.ucsb.edu/documents/swearing-ceremony-for-members-the-cabinet-remarks-the-ceremony
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1977-01-23
+      - what: National Association of Women Judges, remarks at a White House reception ("only 10 women had ever been appointed to the Federal bench"; Hufstedler "one of only six women ... who have ever held a Cabinet post, and I appointed three of them")
+        url: https://www.presidency.ucsb.edu/documents/national-association-women-judges-remarks-white-house-reception
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1980-10-03
+    uncertainty: { verdict: clear }
+
+  - promise: carter-1976-merit-judges
+    verdict: kept
+    as_of: 2026-11-30
+    summary: Executive Order 11972 set up the United States Circuit Judge Nominating Commission, whose panels recommend for nomination persons fully qualified to serve as circuit judges.
+    evidence:
+      - what: Executive Order 11972, United States Circuit Judge Nominating Commission (thirteen panels that "recommend for nomination as circuit judges" qualified persons)
+        url: https://www.presidency.ucsb.edu/documents/executive-order-11972-united-states-circuit-judge-nominating-commission
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1977-02-14
+    uncertainty:
+      verdict: probable
+      note: The commission covers circuit judgeships only. A reader who requires the procedure for every federal judgeship, district judges included, would call it partly.
+
+  - promise: carter-1976-merit-diplomats
+    verdict: kept
+    as_of: 2026-11-30
+    summary: Executive Order 11970 set up the Presidential Advisory Board on Ambassadorial Appointments, which examines candidates and advises the President in confidence so that only qualified people are nominated.
+    evidence:
+      - what: Executive Order 11970, Presidential Advisory Board on Ambassadorial Appointments
+        url: https://www.presidency.ucsb.edu/documents/executive-order-11970-presidential-advisory-board-ambassadorial-appointments
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1977-02-05
+      - what: Announcement of the Board's formation ("to ensure that only qualified individuals are nominated"; it considers posts for which noncareer individuals are considered)
+        url: https://www.presidency.ucsb.edu/documents/presidential-advisory-board-ambassadorial-appointments-announcement-formation-and
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1977-02-03
+    uncertainty:
+      verdict: probable
+      note: The board reviews noncareer candidates only; career diplomats were chosen through the Foreign Service. A reader who requires the panel for every ambassadorship would call it partly.
+
+  - promise: carter-1976-supreme-court-from-list
+    verdict: indeterminate
+    as_of: 2026-11-30
+    summary: No Supreme Court vacancy arose during his term, so the condition never arose. The Court's list of members shows no justice appointed between John Paul Stevens (Ford, 1975) and Sandra Day O'Connor (Reagan, 1981).
+    evidence:
+      - what: Members of the Supreme Court of the United States (appointing President and oath dates)
+        url: https://www.supremecourt.gov/about/members_text.aspx
+        publisher: Supreme Court of the United States
+    uncertainty: { verdict: clear }
+
+  - promise: carter-1976-no-amendment-campaigns
+    verdict: kept
+    as_of: 2026-11-30
+    summary: His papers show him declining to back each amendment. He said he was not in favor of an amendment to prohibit abortions, said the First Amendment's separation of church and state must be maintained when asked about school prayer, and threatened to veto a bill that barred the Justice Department from seeking busing orders.
+    evidence:
+      - what: Elk City, Oklahoma, town meeting ("I'm not in favor of a constitutional amendment to prohibit abortions")
+        url: https://www.presidency.ucsb.edu/documents/elk-city-oklahoma-remarks-and-question-and-answer-session-town-meeting
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1979-03-24
+      - what: Aliquippa, Pennsylvania, town meeting, question on prayer in public schools ("the first amendment to the Constitution, separating the church and the state, must be maintained")
+        url: https://www.presidency.ucsb.edu/documents/aliquippa-pennsylvania-remarks-and-question-and-answer-session-town-meeting
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1978-09-23
+      - what: Letter to Senate Majority Leader Byrd announcing a veto of H.R. 7584 over the Helms-Collins amendment restricting busing suits
+        url: https://www.presidency.ucsb.edu/documents/appropriations-bill-for-the-departments-state-justice-and-commerce-the-judiciary-and
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1980-12-04
+    uncertainty:
+      verdict: probable
+      note: The verdict rests on the absence of any step in support of the three amendments; the cited statements show his position, not a complete search of his papers.
+
+  # ---- taxes --------------------------------------------------------------
+
+  - promise: carter-1976-income-tax-overhaul
+    verdict: broken
+    as_of: 2026-11-30
+    summary: He sent Congress a tax reform and reduction package in January 1978. The law Congress passed, the Revenue Act of 1978, is titled as an act "to reduce income taxes" and did not overhaul the income tax system; no other overhaul was enacted by the deadline.
+    attempt: initiated
+    evidence:
+      - what: Tax Reduction and Reform Message to the Congress ("Fundamental reform of our tax laws is essential and should begin now")
+        url: https://www.presidency.ucsb.edu/documents/tax-reduction-and-reform-message-the-congress
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1978-01-20
+      - what: Revenue Act of 1978, Public Law 95-600, 92 Stat. 2763 ("An Act to amend the Internal Revenue Code of 1954 to reduce income taxes")
+        url: https://www.govinfo.gov/content/pkg/STATUTE-92/pdf/STATUTE-92-Pg2763.pdf
+        publisher: U.S. Government Publishing Office (govinfo)
+        date: 1978-11-06
+    uncertainty:
+      verdict: contested
+      note: The 1978 act changed more than rates. A reader who counts its structural changes as part of an overhaul would call it partly.
+
+  # ---- defense and foreign policy -----------------------------------------
+
+  - promise: carter-1976-no-war-internal-affairs
+    verdict: kept
+    as_of: 2026-11-30
+    summary: The CRS record lists two uses of US forces abroad in his term. In 1978 US transport aircraft gave logistical support to Belgian and French rescue operations in Zaire; in 1980 US forces tried to rescue the American hostages in Iran. Neither committed US troops to another country's internal conflict.
+    evidence:
+      - what: Instances of Use of United States Armed Forces Abroad, 1798-2023 (entries for 1978 Zaire and 1980 Iran; none for 1977 or 1979)
+        url: https://www.everycrsreport.com/reports/R42738.html
+        publisher: Congressional Research Service (copy hosted by EveryCRSReport)
+        date: 2023-06-07
+        secondary: true
+      - what: Rescue Attempt for American Hostages in Iran, letter to the Speaker of the House and the President pro tempore of the Senate reporting on the operation
+        url: https://www.presidency.ucsb.edu/documents/rescue-attempt-for-american-hostages-iran-letter-the-speaker-the-house-and-the-president
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1980-04-26
+    uncertainty:
+      verdict: contested
+      note: The 1978 Zaire airlift supported Belgian and French operations during fighting inside Zaire. A reader who counts that support as military involvement in Zaire's internal affairs, with no direct threat to US security, would call it broken.
+
+  - promise: carter-1976-nuclear-step-1977
+    verdict: kept
+    as_of: 2026-11-30
+    summary: On 26 May 1977 he signed Protocol I of the Treaty of Tlatelolco, which commits the United States to keep the Latin American nuclear-weapon-free zone in its territories there.
+    evidence:
+      - what: Treaty of Tlatelolco, remarks on signing Protocol I of the Treaty
+        url: https://www.presidency.ucsb.edu/documents/treaty-tlatelolco-remarks-signing-protocol-l-the-treaty
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1977-05-26
+    uncertainty:
+      verdict: contested
+      note: The step is a signature, and the protocol keeps nuclear weapons out of a region rather than reducing any arsenal. A reader who requires a cut in nuclear weapons would call it broken.

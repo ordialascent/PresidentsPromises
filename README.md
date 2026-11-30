@@ -22,7 +22,7 @@ Every promise comes from the same three source types, for every term:
 - the **final general-election debate** (the winner's turns only),
 - the **inaugural address**.
 
-Twelve terms so far (1981–2029). Each source is kept verbatim and numbered in
+Thirteen terms so far (1977–2029). Each source is kept verbatim and numbered in
 `corpus/`, and every promise cites the exact lines it came from. How a sentence
 becomes a promise (or an ambition, or nothing) is written down in
 [corpus/PROTOCOL.md](corpus/PROTOCOL.md) and applied the same way to every

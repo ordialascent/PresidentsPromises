@@ -1,0 +1,36 @@
+# Screening ledger for 1976-debate.md (protocol v1).
+# Only Carter's turns (speaker_label "MR. CARTER") are screened.
+# Every trigger-matched sentence has a row.
+#
+# Added: ¶57.1 ("I would never go to war ... unless our own security was
+# directly threatened"), ¶104.2 ("I would do the opposite in every
+# respect"), ¶155.3 ("I would institute the same kind of procedure as
+# President") and ¶160.2 ("I would make a selection from among those
+# persons"): each says what he would do as President, read as firm, as
+# "If I were President, I would ..." was in 1980.
+#
+# Not candidates: ¶23.1 and ¶214.5 predict; ¶25.1 and ¶26.1 ("I think we
+# could ...", "We could also have ...") say what is possible; ¶32.2 is
+# about his campaign in the last 10 days before the vote, not his term;
+# ¶57.5 hinges on a Soviet invasion of Yugoslavia that he says he does not
+# expect; ¶110.1, ¶112.3, ¶137.7, ¶137.9 and ¶151.2-151.3 state positions
+# ("I favor", "I don't favor", "as far as I would go"); ¶111.1 and ¶210.1
+# restate ¶24.1 without a trigger. ¶54.1 and ¶55.1 are the published
+# transcript's footnotes and carry the label of the turn they annotate.
+source: 1976-debate
+protocol: 1
+rows:
+  - { ref: "¶24.1", decision: include, promises: [carter-1976-put-people-back-to-work] }
+  - { ref: "¶24.5", decision: describe, note: "Quotes what people said in 1973." }
+  - { ref: "¶56.3", decision: describe, note: "Says it would be unwise to say \"we will go to war\" over Yugoslavia." }
+  - { ref: "¶57.1", decision: include, added: true, promises: [carter-1976-no-war-internal-affairs] }
+  - { ref: "¶82.2", decision: describe, note: "About Senator Dole." }
+  - { ref: "¶104.2", decision: include, added: true, promises: [carter-1976-environment-opposite] }
+  - { ref: "¶137.8", decision: include, promises: [carter-1976-minimize-abortions] }
+  - { ref: "¶137.10", decision: include, promises: [carter-1976-no-amendment-campaigns] }
+  - { ref: "¶155.3", decision: include, added: true, promises: [carter-1976-merit-judges, carter-1976-merit-diplomats] }
+  - { ref: "¶160.2", decision: include, added: true, promises: [carter-1976-supreme-court-from-list] }
+  - { ref: "¶161.1-161.2", decision: include, promises: [carter-1976-criminal-justice-reform] }
+  - { ref: "¶183.9", decision: describe, note: "Predicts what high unemployment prevents." }
+  - { ref: "¶189.5", decision: describe, note: "Predicts the election result." }
+  - { ref: "¶206.3", decision: describe, note: "A rhetorical question to voters." }

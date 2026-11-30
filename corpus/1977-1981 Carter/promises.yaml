@@ -1,0 +1,618 @@
+# Promises and ambitions of Jimmy Carter's 1977-1981 term, extracted under
+# corpus/PROTOCOL.md (protocol 1) from three sources: the 1976 acceptance
+# speech, the 1976 final debate (Carter's turns) and the 1977 inaugural.
+# Every source occurrence is named by an include row in that source's
+# screening ledger (<year>-<kind>.screening.yaml); `npm run validate` checks both.
+#
+# 19 promises (high 0, medium 8, low 11)
+# 15 ambitions (high 1, medium 1, low 13)
+# Deadlines default to the end of the term (1981-01-20).
+
+protocol: 1
+promises:
+  # ---- acceptance ---------------------------------------------------------
+  - id: carter-1976-government-back-to-people
+    kind: promise
+    sources:
+    - in: acceptance
+      ref: ¶5.4
+      quote: "And I guarantee you that it will be the year when we give the government of this country back to the people of this country."
+    restatement: "Give the government back to the people."
+    type: outcome
+    theme: government
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: probable
+      note: "No trigger; \"I guarantee you\" is read as firm. \"The year\" is 1976, so the commitment may refer to the election itself rather than to his term."
+    links: []
+
+  - id: carter-1976-efficient-government
+    kind: promise
+    sources:
+    - in: acceptance
+      ref: ¶36.2-36.3
+      quote: "As President, I want you to help me evolve an efficient, economical, purposeful, and manageable government for our nation. Now, I recognize the difficulty, but if I'm elected, it's going to be done."
+    restatement: "Make the federal government efficient, economical, purposeful and manageable."
+    type: outcome
+    theme: government
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: carter-1976-strengthen-local-government
+    kind: ambition
+    sources:
+    - in: acceptance
+      ref: ¶37.1
+      quote: "We must strengthen the government closest to the people."
+    restatement: "Strengthen state and local government."
+    type: outcome
+    theme: government
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: carter-1976-invest-in-people
+    kind: ambition
+    sources:
+    - in: acceptance
+      ref: ¶37.3
+      quote: "We should make major investments in people and not in buildings and weapons."
+    restatement: "Invest in people rather than in buildings and weapons."
+    type: ongoing
+    theme: budget
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: carter-1976-income-tax-overhaul
+    kind: promise
+    sources:
+    - in: acceptance
+      ref: ¶39.4
+      quote: "With your help, we are finally going to make it happen."
+    restatement: "Completely overhaul the income tax system."
+    type: action
+    theme: taxes
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: medium
+      object: the federal income tax system
+      record: enacted legislation (Statutes at Large, govinfo); the President's own tax messages
+      criterion: a law that overhauls the income tax system is enacted
+      ambiguity: "\"Complete overhaul\" names no measure; a law that carries the structural reform he proposed (not a rate cut alone) is read as meeting it."
+    uncertainty:
+      extraction: probable
+      note: "\"It\" refers to the \"complete overhaul of our income tax system\" named in ¶39.1, which has no trigger of its own."
+    links: []
+
+  - id: carter-1976-include-those-discriminated
+    kind: promise
+    sources:
+    - in: acceptance
+      ref: ¶42.1-42.2
+      quote: "It is time to guarantee an end to discrimination because of race or sex by full involvement in the decision making process of government by those who know what it is to suffer from discrimination. And they'll be in the government if I am elected."
+    restatement: "Appoint women and members of minorities to his government."
+    type: action
+    theme: rights
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: medium
+      object: appointments of women and minority Americans to senior federal posts
+      record: the President's nominations and appointments (Public Papers)
+      criterion: women and minority Americans are appointed to senior posts in his administration
+      ambiguity: "The words give no number; appointments to the Cabinet and the federal bench are read as \"in the government\"."
+    uncertainty:
+      extraction: probable
+      note: "\"They\" refers to \"those who know what it is to suffer from discrimination\" (¶42.1). The \"end to discrimination\" itself is the purpose of the appointments, not a separate promise."
+    links: []
+
+  - id: carter-1976-consumers-free-enterprise
+    kind: ambition
+    sources:
+    - in: acceptance
+      ref: ¶48.2
+      quote: "we intend to combine strong safeguards for consumers with minimal intrusion of government in our free economic system"
+    restatement: "Combine strong consumer protection with minimal government intrusion in the economy."
+    type: ongoing
+    theme: economy
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: probable
+      note: "\"We intend to\" is read like \"I intend to\" (soft), as in the 1980 and 1984 acceptance speeches."
+    links: []
+
+  - id: carter-1976-balanced-budget
+    kind: ambition
+    sources:
+    - in: acceptance
+      ref: ¶49.2
+      quote: "a balanced budget—which I am determined to see"
+    restatement: "Balance the federal budget."
+    type: outcome
+    theme: budget
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: high
+      object: the federal budget balance
+      record: Treasury/OMB federal surplus or deficit by fiscal year (FYFSD)
+      criterion: the federal budget is balanced in the last full fiscal year before the deadline
+    uncertainty:
+      extraction: contested
+      note: "\"I am determined to see\" states an intention (soft), and the sentence ties a balanced budget to ending high unemployment. A reader who takes \"determined\" as a pledge would count a promise."
+    links: []
+
+  - id: carter-1976-work-for-peace
+    kind: promise
+    sources:
+    - in: acceptance
+      ref: ¶52.2
+      quote: "We will pray for peace and we will work for peace, until we have removed from all nations for all time the threat of nuclear destruction."
+    restatement: "Work for peace until the threat of nuclear destruction is removed."
+    type: ongoing
+    theme: foreign-policy
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links:
+    - kind: shared
+      to: reagan-1984-eliminate-nuclear
+
+  - id: carter-1976-international-framework
+    kind: ambition
+    sources:
+    - in: acceptance
+      ref: ¶55.1
+      quote: "we must address ourselves to that role, both in what we do at home and how we act abroad'among people everywhere"
+    restatement: "Take up America's role in shaping more just relations among nations."
+    type: ongoing
+    theme: foreign-policy
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: carter-1976-america-we-will-have
+    kind: promise
+    sources:
+    - in: acceptance
+      ref: ¶65.2
+      quote: "And we can have it, and we're going to have it!"
+    - in: acceptance
+      ref: ¶68.1-68.2
+      quote: "This is the America we want. This is the America that we will have."
+    restatement: "Build the America he describes: a clean environment, excellent education, diversity and a government that respects privacy."
+    type: outcome
+    theme: government
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: probable
+      note: "\"It\" and \"this\" refer to the list of \"We can have an America …\" sentences in ¶60-65.1 and ¶67.1."
+    links: []
+
+  # ---- debate -------------------------------------------------------------
+  - id: carter-1976-put-people-back-to-work
+    kind: ambition
+    sources:
+    - in: debate
+      ref: ¶24.1
+      quote: "The major effort that we must put forward is to put our people back to work."
+    restatement: "Put unemployed Americans back to work."
+    type: outcome
+    theme: economy
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: medium
+      object: unemployment
+      record: BLS unemployment rate (LNS14000000)
+      criterion: unemployment is lower at the deadline than when he took office
+      ambiguity: "\"Back to work\" gives a direction, not a level; a lower unemployment rate is read as meeting it."
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: carter-1976-no-war-internal-affairs
+    kind: promise
+    sources:
+    - in: debate
+      ref: ¶57.1
+      quote: "I would never go to war, become militarily involved in the internal affairs of another country, unless our own security was directly threatened."
+    restatement: "Never commit US forces to another country's internal affairs unless US security is directly threatened."
+    type: ongoing
+    theme: defense
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: medium
+      object: use of US armed forces abroad
+      record: War Powers reports and the CRS record of US armed forces used abroad
+      criterion: no US forces are committed to fight in another country's internal conflict unless US security is directly threatened
+      ambiguity: "Whether a given use of force touched \"internal affairs\", and whether security was \"directly threatened\", is a judgement; rescue and evacuation of US citizens is read as not involvement in internal affairs."
+    uncertainty:
+      extraction: probable
+      note: "No trigger; a standing answer he says he has \"maintained from the very beginning\", stated as what he would do as President. Read as firm, as \"If I were President, I would …\" was in 1980."
+    links: []
+
+  - id: carter-1976-environment-opposite
+    kind: promise
+    sources:
+    - in: debate
+      ref: ¶104.2
+      quote: "I would do the opposite in every respect."
+    restatement: "Reverse the Ford administration's environmental record: enforce pollution standards, adopt an energy policy, protect natural areas and act against nuclear proliferation."
+    type: ongoing
+    theme: environment
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: contested
+      note: "No trigger; \"I would\" in answer to a question about what he would do as President is read as firm. \"The opposite\" refers to the failures he lists in ¶99-103."
+    links: []
+
+  - id: carter-1976-minimize-abortions
+    kind: promise
+    sources:
+    - in: debate
+      ref: ¶137.8
+      quote: "But short of a constitutional amendment, and within the confines of a Supreme Court ruling, I will do everything I can to minimize the need for abortions with better sex education, family planning, with better adoptive procedures."
+    restatement: "Reduce the need for abortions through sex education, family planning and better adoption procedures."
+    type: ongoing
+    theme: health
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: carter-1976-no-amendment-campaigns
+    kind: promise
+    sources:
+    - in: debate
+      ref: ¶137.10
+      quote: "However, I honor the right of people to seek the constitutional amendments on school busing, on prayer in the schools, and on abortion, but among those you named, I won't actively work for the passage of any of them."
+    restatement: "Not campaign for constitutional amendments on school busing, school prayer or abortion."
+    type: ongoing
+    theme: rights
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: medium
+      object: presidential support for constitutional amendments on busing, school prayer and abortion
+      record: the President's public papers (statements, messages to Congress)
+      criterion: he does not propose or publicly back any of the three amendments during the term
+      ambiguity: "\"Actively work\" is read as proposing or publicly backing an amendment; a verdict on conduct rests on the absence of such steps in his papers."
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: carter-1976-merit-judges
+    kind: promise
+    sources:
+    - in: debate
+      ref: ¶155.3
+      quote: "And I would institute the same kind of procedure as President, not only in judicial appointments but also in diplomatic appointments."
+    restatement: "Select federal judges on merit, from candidates named by an objective panel."
+    group: carter-1976-merit-selection
+    type: action
+    theme: crime-justice
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: medium
+      object: the procedure for selecting federal judges
+      record: executive orders (Federal Register; Public Papers)
+      criterion: a procedure is set up under which a panel names the best-qualified candidates for federal judgeships
+      ambiguity: "\"The same kind of procedure\" refers to his Georgia panels (¶155.1); a nominating panel that recommends candidates is read as the same kind, even if it covers only some judgeships."
+    uncertainty:
+      extraction: probable
+      note: "No trigger; \"I would … as President\" is read as firm. \"The same kind of procedure\" is the merit selection he describes in ¶154-155."
+    links: []
+
+  - id: carter-1976-merit-diplomats
+    kind: promise
+    sources:
+    - in: debate
+      ref: ¶155.3
+      quote: "but also in diplomatic appointments"
+    restatement: "Select ambassadors on merit, from candidates named by an objective panel."
+    group: carter-1976-merit-selection
+    type: action
+    theme: foreign-policy
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: medium
+      object: the procedure for selecting ambassadors
+      record: executive orders (Federal Register; Public Papers)
+      criterion: a procedure is set up under which a panel names the best-qualified candidates for ambassadorships
+      ambiguity: "\"The same kind of procedure\" refers to his Georgia panels (¶155.1); an advisory board that recommends candidates is read as the same kind."
+    uncertainty:
+      extraction: probable
+      note: "No trigger; \"I would … as President\" is read as firm."
+    links: []
+
+  - id: carter-1976-supreme-court-from-list
+    kind: promise
+    sources:
+    - in: debate
+      ref: ¶160.2
+      quote: "Once the search and analysis procedure had been completed, and once I am given a list of the 5 or 7 or 10 best qualified persons in the country, I would make a selection from among those persons."
+    restatement: "Fill a Supreme Court vacancy from a list of the best-qualified candidates."
+    group: carter-1976-merit-selection
+    type: action
+    theme: crime-justice
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: medium
+      object: Supreme Court appointments
+      record: Supreme Court list of members (supremecourt.gov); the President's nominations
+      criterion: any Supreme Court nominee is chosen from a list of best-qualified candidates drawn up by a search procedure
+      ambiguity: "Depends on a vacancy arising; what counts as the \"search and analysis procedure\" is not described."
+    uncertainty:
+      extraction: probable
+      note: "No trigger; \"I would\" is read as firm. The promise holds only if a vacancy arises (§6, conditional promises)."
+    links: []
+
+  - id: carter-1976-criminal-justice-reform
+    kind: ambition
+    sources:
+    - in: debate
+      ref: ¶161.1-161.2
+      quote: "I would also like to completely revise our criminal justice system to do some of the things at the Federal level and court reform that I just described, as has been done in Georgia and other States. And I would like to appoint people who would be interested in helping with that."
+    restatement: "Revise the federal criminal justice system and reform the federal courts."
+    type: action
+    theme: crime-justice
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  # ---- inaugural ----------------------------------------------------------
+  - id: carter-1976-human-rights-absolute
+    kind: ambition
+    sources:
+    - in: inaugural
+      ref: ¶12.2
+      quote: "Our commitment to human rights must be absolute, our laws fair, our national beauty preserved; the powerful must not persecute the weak, and human dignity must be enhanced."
+    restatement: "Hold to an absolute commitment to human rights, fair laws and a preserved natural heritage."
+    type: ongoing
+    theme: rights
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: carter-1976-conduct-abroad
+    kind: promise
+    sources:
+    - in: inaugural
+      ref: ¶15.2
+      quote: "We will not behave in foreign places so as to violate our rules and standards here at home, for we know that the trust which our Nation earns is essential to our strength."
+    restatement: "Hold US conduct abroad to the rules and standards that apply at home."
+    type: ongoing
+    theme: foreign-policy
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: carter-1976-maintain-strength
+    kind: promise
+    sources:
+    - in: inaugural
+      ref: ¶18.1
+      quote: "we will maintain strength so sufficient that it need not be proven in combat"
+    restatement: "Keep the armed forces strong enough to deter war."
+    type: ongoing
+    theme: defense
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: carter-1976-vigilant
+    kind: promise
+    sources:
+    - in: inaugural
+      ref: ¶19.1
+      quote: "We will be ever vigilant and never vulnerable"
+    restatement: "Stay vigilant and never leave the country vulnerable."
+    group: carter-1976-inaugural-wars
+    type: ongoing
+    theme: defense
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: carter-1976-fight-poverty
+    kind: promise
+    sources:
+    - in: inaugural
+      ref: ¶19.1
+      quote: "we will fight our wars against poverty, ignorance, and injustice"
+    restatement: "Fight poverty, ignorance and injustice."
+    group: carter-1976-inaugural-wars
+    type: ongoing
+    theme: welfare
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: carter-1976-limit-armaments
+    kind: promise
+    sources:
+    - in: inaugural
+      ref: ¶22.2
+      quote: "We pledge perseverance and wisdom in our efforts to limit the world's armaments to those necessary for each nation's own domestic safety."
+    restatement: "Persevere in efforts to limit the world's armaments."
+    type: ongoing
+    theme: foreign-policy
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: probable
+      note: "\"We pledge\" is not in the lexicon (\"I pledge\" is); read as firm, as \"we pledge\" was in the 1993 inaugural."
+    links: []
+
+  - id: carter-1976-nuclear-step-1977
+    kind: promise
+    sources:
+    - in: inaugural
+      ref: ¶22.3
+      quote: "And we will move this year a step toward our ultimate goal--the elimination of all nuclear weapons from this Earth."
+    restatement: "Take a step toward eliminating nuclear weapons in 1977."
+    type: action
+    theme: foreign-policy
+    deadline: { stated: "this year", applied: 1977-12-31 }
+    verifiability:
+      level: medium
+      object: nuclear arms control
+      record: treaties and protocols signed (Public Papers; State Department treaty records)
+      criterion: in 1977 the United States signs or concludes an agreement that limits or reduces nuclear weapons
+      ambiguity: "\"A step\" names no size; signing an agreement that limits nuclear weapons is read as a step, while talks or proposals alone are not."
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: carter-1976-hope-humility-justice
+    kind: ambition
+    sources:
+    - in: inaugural
+      ref: ¶23.2
+      quote: "that we had remembered the words of Micah and renewed our search for humility, mercy, and justice"
+    restatement: "Renew the country's search for humility, mercy and justice."
+    group: carter-1976-inaugural-hopes
+    type: outcome
+    theme: government
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: probable
+      note: "No trigger; \"I join in the hope that when my time as your President has ended, people might say …\" states what he wants his term to achieve, and ¶26.1 calls these \"my goals\". Read as soft."
+    links: []
+
+  - id: carter-1976-hope-end-barriers
+    kind: ambition
+    sources:
+    - in: inaugural
+      ref: ¶23.2
+      quote: "that we had torn down the barriers that separated those of different race and region and religion, and where there had been mistrust, built unity, with a respect for diversity"
+    restatement: "Tear down barriers of race, region and religion."
+    group: carter-1976-inaugural-hopes
+    type: outcome
+    theme: rights
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: probable
+      note: "No trigger; a hope for his term that ¶26.1 calls \"my goals\". Read as soft."
+    links: []
+
+  - id: carter-1976-hope-productive-work
+    kind: ambition
+    sources:
+    - in: inaugural
+      ref: ¶23.2
+      quote: "that we had found productive work for those able to perform it"
+    restatement: "Find productive work for everyone able to work."
+    group: carter-1976-inaugural-hopes
+    type: outcome
+    theme: economy
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: probable
+      note: "No trigger; a hope for his term that ¶26.1 calls \"my goals\". Read as soft."
+    links: []
+
+  - id: carter-1976-hope-family
+    kind: ambition
+    sources:
+    - in: inaugural
+      ref: ¶23.2
+      quote: "that we had strengthened the American family, which is the basis of our society"
+    restatement: "Strengthen the American family."
+    group: carter-1976-inaugural-hopes
+    type: outcome
+    theme: welfare
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: probable
+      note: "No trigger; a hope for his term that ¶26.1 calls \"my goals\". Read as soft."
+    links: []
+
+  - id: carter-1976-hope-equal-law
+    kind: ambition
+    sources:
+    - in: inaugural
+      ref: ¶24.1
+      quote: "that we had ensured respect for the law and equal treatment under the law, for the weak and the powerful, for the rich and the poor"
+    restatement: "Ensure respect for the law and equal treatment under it."
+    group: carter-1976-inaugural-hopes
+    type: outcome
+    theme: crime-justice
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: probable
+      note: "No trigger; a hope for his term that ¶26.1 calls \"my goals\". Read as soft."
+    links: []
+
+  - id: carter-1976-hope-proud-government
+    kind: ambition
+    sources:
+    - in: inaugural
+      ref: ¶24.1
+      quote: "that we had enabled our people to be proud of their own Government once again"
+    restatement: "Make Americans proud of their government again."
+    group: carter-1976-inaugural-hopes
+    type: outcome
+    theme: government
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: probable
+      note: "No trigger; a hope for his term that ¶26.1 calls \"my goals\". Read as soft."
+    links: []
+
+  - id: carter-1976-hope-lasting-peace
+    kind: ambition
+    sources:
+    - in: inaugural
+      ref: ¶25.1
+      quote: "I would hope that the nations of the world might say that we had built a lasting peace, based not on weapons of war but on international policies which reflect our own most precious values."
+    restatement: "Build a lasting peace based on policies that reflect American values."
+    group: carter-1976-inaugural-hopes
+    type: outcome
+    theme: foreign-policy
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: probable
+      note: "No trigger; \"I would hope\" is read like \"I hope to\" (soft)."
+    links: []
