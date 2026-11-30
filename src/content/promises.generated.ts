@@ -3123,10 +3123,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "broken",
-          "asOf": "2026-11-25",
-          "summary": "He proposed a $500 million merit schools programme in February 1989 and sent Congress the Educational Excellence Act, but no merit schools programme was enacted.",
+          "asOf": "2026-11-30",
+          "summary": "He proposed a $500 million merit schools programme in February 1989 and sent Congress the Educational Excellence Act (S. 695). The Senate passed it, and the House passed an amended version with a Presidential Schools of Distinction award on 27 July 1990, but the two versions were never reconciled. The bill's last action was on 4 August 1990, and no merit schools programme was enacted.",
           "attempt": "passed-chamber",
-          "review": "Congress.gov S. 695 (101st Congress), Educational Excellence Act of 1989: Senate passage (Feb 1990) and no enactment (from memory)",
+          "review": null,
           "evidence": [
             {
               "what": "Address on Administration Goals Before a Joint Session of Congress (proposes \"a $500 million program to reward America's best schools, merit schools\")",
@@ -3140,6 +3140,13 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "url": "https://www.presidency.ucsb.edu/documents/remarks-the-american-farm-bureau-federation-orlando-florida",
               "publisher": "The American Presidency Project",
               "date": "1990-01-08",
+              "secondary": false
+            },
+            {
+              "what": "Congress.gov, S. 695 (101st Congress), Educational Excellence Act of 1990 (tracker, House-passed summary of 27 July 1990, latest action 4 August 1990)",
+              "url": "https://www.congress.gov/bill/101st-congress/senate-bill/695",
+              "publisher": "Congress.gov",
+              "date": "1990-08-04",
               "secondary": false
             }
           ],
