@@ -179,9 +179,13 @@ verdicts:
         url: https://www.federalregister.gov/executive-order/13780
         publisher: Federal Register
         date: 2017-03-06
+      - what: NPR, "A man who killed 8 bicyclists in Manhattan is convicted and may face the death penalty" (New York truck attack of 31 October 2017)
+        url: https://www.npr.org/2023/01/27/1152043983/new-york-bike-path-terrorist-truck-attack-sayfullo-saipov-guilty
+        publisher: NPR
+        date: 2023-01-27
+        secondary: true
     uncertainty:
       verdict: clear
-      note: The New York attack is cited from memory; the attacker was convicted of terrorism-related murder in 2023.
 
   # ---- trade ------------------------------------------------------------------
 
@@ -739,9 +743,13 @@ verdicts:
         url: https://www.supremecourt.gov/opinions/19pdf/18-280_ba7d.pdf
         publisher: Supreme Court of the United States
         date: 2020-04-27
+      - what: Rogers v. Grewal (18-824), order list of 15 June 2020 ("JUSTICE THOMAS, with whom JUSTICE KAVANAUGH joins as to all but Part II, dissenting from the denial of certiorari")
+        url: https://www.supremecourt.gov/orders/courtorders/061520zor_f2bh.pdf
+        publisher: Supreme Court of the United States
+        date: 2020-06-15
     uncertainty:
       verdict: probable
-      note: Barrett is judged only from later votes, which fall after the deadline. Kavanaugh also joined part of Justice Thomas's dissent from the June 2020 refusal to hear Rogers v. Grewal (from memory).
+      note: Barrett is judged only from later votes, which fall after the deadline. Kavanaugh also joined most of Justice Thomas's dissent from the June 2020 refusal to hear Rogers v. Grewal.
 
   - promise: trump-2016-buy-american-hire-american
     verdict: kept
