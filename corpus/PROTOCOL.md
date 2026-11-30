@@ -347,6 +347,7 @@ The validator (`npm run validate`, run in CI) fails when:
 - a `medium` promise has no `ambiguity`, or a non-`clear` uncertainty has no note;
 - a verdict names a promise that is missing, `low` or an ambition, or a promise has two verdicts;
 - a `review` is empty, a verdict has no evidence, an evidence item has no `https` link, or a `broken` verdict has no `attempt`;
+- a verdict says a figure comes from memory or search snippets but has no `review`;
 - a verdict is `pending` although its deadline is before `as_of`.
 
 A term's verdicts are complete when every `high` and `medium` promise has one;

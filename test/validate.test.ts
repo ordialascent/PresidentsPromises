@@ -255,6 +255,9 @@ verdicts:
     expect(e('verdict: broken', 'verdict: pending')).toMatch(/pending, but the deadline 2005-01-20 has passed/);
     expect(e('    attempt: initiated\n', "    attempt: initiated\n    review: ''\n")).toMatch(/review must say/);
     expect(v('    attempt: initiated\n', '    attempt: initiated\n    review: Confirm the budget figure.\n').errors).toEqual([]);
+    expect(e('No tax cut was enacted.', 'No tax cut was enacted (from memory).')).toMatch(/needs review/);
+    expect(e('No tax cut was enacted.', 'No tax cut was enacted (from search snippets).')).toMatch(/needs review/);
+    expect(e('    attempt: initiated\n', '    attempt: initiated\n    review: Confirm the law.\n')).not.toMatch(/needs review/);
   });
 });
 

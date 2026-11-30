@@ -391,6 +391,11 @@ function validateVerdicts(text, byId, err, warn) {
     if (v.review !== undefined && !nonEmpty(v.review)) {
       err(where, 'review must say what is to be checked');
     }
+    const unconfirmed = /from memory|search (snippet|excerpt)s?/i;
+    const texts = [v.summary, v.uncertainty?.note, ...(Array.isArray(v.evidence) ? v.evidence.map((e) => e?.what) : [])];
+    if (v.review === undefined && texts.some((t) => typeof t === 'string' && unconfirmed.test(t))) {
+      err(where, 'a figure from memory or search snippets needs review');
+    }
     const ev = Array.isArray(v.evidence) ? v.evidence : [];
     if (!ev.length) err(where, 'a verdict needs evidence');
     ev.forEach((e, i) => {

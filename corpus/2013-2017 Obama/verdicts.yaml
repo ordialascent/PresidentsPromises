@@ -101,21 +101,20 @@ verdicts:
 
   - promise: obama-2012-social-security-strengthen
     verdict: kept
-    review: 'Actuarial balance -2.68% to -2.66%, mostly from the 2015 budget act (SSA Trustees Report 2016; from search snippets).'
-    as_of: 2026-11-16
-    summary: The Bipartisan Budget Act of 2015 ended the "file and suspend" and restricted-application claiming strategies and moved payroll tax to the disability fund. The 2016 Trustees Report credits it with most of the improvement in the long-range balance, from -2.68% to -2.66% of taxable payroll.
+    as_of: 2026-11-30
+    summary: The Bipartisan Budget Act of 2015 ended the "file and suspend" and restricted-application claiming strategies and moved payroll tax to the disability fund. The 2016 Trustees Report estimated that the law improved the long-range balance by 0.03% of taxable payroll; with other changes, the balance moved from -2.68% to -2.66%.
     evidence:
       - what: Bipartisan Budget Act of 2015 (Pub. L. 114-74), Sec. 831 (closure of unintended loopholes) and Sec. 833 (reallocation of payroll tax rate)
         url: https://www.govinfo.gov/content/pkg/PLAW-114publ74/html/PLAW-114publ74.htm
         publisher: GovInfo (U.S. Government Publishing Office)
         date: 2015-11-02
-      - what: 2016 OASDI Trustees Report, Sec. IV.B (long-range estimates and reasons for change)
-        url: https://www.ssa.gov/OACT/TR/2016/IV_B_LRest.html
+      - what: 2016 OASDI Trustees Report (H. Doc. 114-145), Sec. IV.B and Table IV.B7 (reasons for change in the actuarial balance)
+        url: https://www.govinfo.gov/content/pkg/CDOC-114hdoc145/pdf/CDOC-114hdoc145.pdf
         publisher: Social Security Administration
         date: 2016-06-22
     uncertainty:
       verdict: probable
-      note: The improvement is very small, and the size of the 2015 Act's effect comes from the Chief Actuary's estimates and search excerpts, as ssa.gov could not be read directly.
+      note: The improvement is very small; a reader who expects solvency to be restored would call this partly.
 
   - promise: obama-2012-social-security-no-privatise
     verdict: kept
@@ -196,16 +195,20 @@ verdicts:
 
   - promise: obama-2012-strongest-military
     verdict: kept
-    review: 'US vs China military spending 2013-2016 (SIPRI; about 3 to 1, from memory).'
-    as_of: 2026-11-16
-    summary: The US had the largest military budget in the world in every year of the term, about three times China's, the second largest.
+    as_of: 2026-11-30
+    summary: The US had the largest military budget in the world through the term, about three times China's, the second largest. SIPRI puts US spending at $640 billion in 2013 and $611 billion in 2016, against an estimated $188 billion and $215 billion for China.
     evidence:
-      - what: SIPRI Military Expenditure Database (country spending 2013-2016)
-        url: https://www.sipri.org/databases/milex
+      - what: SIPRI, Trends in World Military Expenditure, 2013 (Table 1)
+        url: https://www.sipri.org/sites/default/files/files/FS/SIPRIFS1404.pdf
         publisher: Stockholm International Peace Research Institute
+        date: 2014-04-14
+      - what: SIPRI, Trends in World Military Expenditure, 2016 (Table 1)
+        url: https://www.sipri.org/sites/default/files/Trends-world-military-expenditure-2016.pdf
+        publisher: Stockholm International Peace Research Institute
+        date: 2017-04-24
     uncertainty:
       verdict: probable
-      note: Spending is a proxy for strength; no official ranking of military power exists.
+      note: Spending is a proxy for strength; no official ranking of military power exists. China's figures are SIPRI estimates, and 2014-2015 were not read.
 
   - promise: obama-2012-israel-exercise
     verdict: kept
@@ -219,17 +222,29 @@ verdicts:
     uncertainty: { verdict: clear }
 
   - promise: obama-2012-pacific-presence
-    verdict: kept
-    review: 'Troops in Japan, Korea, Guam and Australia, December 2012 vs December 2016 (DMDC); Darwin rotation about 250 to 1,250 (from memory).'
-    as_of: 2026-11-16
-    summary: US forces in the Asia-Pacific were kept and added to under the "rebalance". The Marine rotation in Darwin grew from about 250 in 2012 to about 1,250 in 2016, and a 2014 agreement with the Philippines allowed US rotations at Philippine bases.
+    verdict: indeterminate
+    as_of: 2026-11-30
+    summary: The measures point different ways. Active-duty troops permanently assigned fell between September 2012 and December 2016 in Japan (49,350 to 39,345), South Korea (27,724 to 23,468) and Guam (5,494 to 3,831). At the same time rotational forces, which these counts leave out, grew under the "rebalance". The Marine rotation in Darwin rose from about 200 in 2012 to about 1,250 in 2016, and a 2014 agreement allowed US rotations at Philippine bases.
     evidence:
-      - what: Defense Manpower Data Center, military personnel by duty location (quarterly reports)
-        url: https://www.dmdc.osd.mil/appj/dwp/dwp_reports.jsp
+      - what: Defense Manpower Data Center, Military and Civilian Personnel by Location, September 2012
+        url: https://dwp.dmdc.osd.mil/dwp/api/download?fileName=DMDC_Website_Location_Report_1209.xlsx&groupName=milRegionCountry
         publisher: U.S. Department of Defense
+        date: 2012-09-30
+      - what: Defense Manpower Data Center, Military and Civilian Personnel by Location, December 2016
+        url: https://dwp.dmdc.osd.mil/dwp/api/download?fileName=DMDC_Website_Location_Report_1612.xlsx&groupName=milRegionCountry
+        publisher: U.S. Department of Defense
+        date: 2016-12-31
+      - what: DoD News, "Rotational Force in Australia Paves Way for Big Growth in 2014" (first rotation of about 200 Marines, April 2012)
+        url: https://www.dvidshub.net/news/printable/507460
+        publisher: U.S. Department of Defense (DVIDS)
+        date: 2013-09-23
+      - what: DVIDS, Marine Rotational Force-Darwin 2016 (about 1,250 Marines)
+        url: https://www.dvidshub.net/news/195197/marines-down-under-1st-battalion-1st-marines-sets-footprint-kicking-off-mrf-d-2016
+        publisher: U.S. Department of Defense (DVIDS)
+        date: 2016-04-26
     uncertainty:
-      verdict: probable
-      note: The Darwin and Philippines figures come from memory and are not in the cited reports; troop totals by country were not compared for 2012 and 2016.
+      verdict: contested
+      note: Permanent counts alone would make this broken, but they leave out rotational forces (Darwin, rotational brigades in Korea, the Philippines), and the Navy count in Japan swings between reports, which suggests that sailors afloat are counted differently. No source gives a comparable total of all US forces in the region for 2012 and 2016.
 
   - promise: obama-2012-benghazi-justice
     verdict: kept
@@ -314,13 +329,13 @@ verdicts:
 
   - promise: obama-2012-egypt-economy
     verdict: kept
-    review: 'Economic Support Fund aid to Egypt FY2013-FY2016 (about $150-250 million a year; from memory).'
-    as_of: 2026-11-16
-    summary: US economic aid to Egypt continued every year of the term, at about $150-250 million a year in Economic Support Funds. After the 2013 coup, some military deliveries were held back, but economic aid went on.
+    as_of: 2026-11-30
+    summary: US economic aid to Egypt continued every year of the term. Obligations were $330.6 million in FY2013, $200.0 million in FY2014, $222.7 million in FY2015 and $133.4 million in FY2016. After the 2013 coup, some military deliveries were held back, but economic aid went on.
     evidence:
       - what: 'Congressional Research Service, "Egypt: Background and U.S. Relations" (RL33003), aid tables'
-        url: https://www.everycrsreport.com/reports/RL33003.html
+        url: https://www.everycrsreport.com/files/20190312_RL33003_66b95b744e0b2b9a8421e03b80afae08e92425d9.pdf
         publisher: Congressional Research Service (via EveryCRSReport)
+        date: 2019-03-12
         secondary: true
     uncertainty: { verdict: clear }
 

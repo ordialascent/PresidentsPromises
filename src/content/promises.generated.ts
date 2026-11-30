@@ -3123,10 +3123,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "broken",
-          "asOf": "2026-11-25",
-          "summary": "He proposed a $500 million merit schools programme in February 1989 and sent Congress the Educational Excellence Act, but no merit schools programme was enacted.",
+          "asOf": "2026-11-30",
+          "summary": "He proposed a $500 million merit schools programme in February 1989 and sent Congress the Educational Excellence Act (S. 695). The Senate passed it, and the House passed an amended version with a Presidential Schools of Distinction award on 27 July 1990, but the two versions were never reconciled. The bill's last action was on 4 August 1990, and no merit schools programme was enacted.",
           "attempt": "passed-chamber",
-          "review": "Congress.gov S. 695 (101st Congress), Educational Excellence Act of 1989: Senate passage (Feb 1990) and no enactment (from memory)",
+          "review": null,
           "evidence": [
             {
               "what": "Address on Administration Goals Before a Joint Session of Congress (proposes \"a $500 million program to reward America's best schools, merit schools\")",
@@ -3140,6 +3140,13 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "url": "https://www.presidency.ucsb.edu/documents/remarks-the-american-farm-bureau-federation-orlando-florida",
               "publisher": "The American Presidency Project",
               "date": "1990-01-08",
+              "secondary": false
+            },
+            {
+              "what": "Congress.gov, S. 695 (101st Congress), Educational Excellence Act of 1990 (tracker, House-passed summary of 27 July 1990, latest action 4 August 1990)",
+              "url": "https://www.congress.gov/bill/101st-congress/senate-bill/695",
+              "publisher": "Congress.gov",
+              "date": "1990-08-04",
               "secondary": false
             }
           ],
@@ -3199,10 +3206,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-25",
-          "summary": "Head Start funding rose from $1.552 billion in FY1990 to $2.202 billion in FY1992, after he asked for record increases, and the 1990 Head Start Expansion and Quality Improvement Act set aside money to expand it; funded enrollment rose from about 450,000 to about 620,000.",
+          "asOf": "2026-11-30",
+          "summary": "Head Start funding rose from $1.206 billion in FY1988 to $2.202 billion in FY1992, after he asked for record increases, and the 1990 Head Start Expansion and Quality Improvement Act set aside money to expand it; funded enrollment rose from 448,464 to 621,078.",
           "attempt": null,
-          "review": "ACF Head Start Program Facts: funded enrollment FY1988 (~448,000) and FY1992 (~621,000) (from memory)",
+          "review": null,
           "evidence": [
             {
               "what": "CRS RL30952, Head Start - Background and Funding, Table 3 (Head Start funding FY1990-FY2013)",
@@ -3223,6 +3230,13 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "url": "https://www.presidency.ucsb.edu/documents/address-before-joint-session-the-congress-the-state-the-union-2",
               "publisher": "The American Presidency Project",
               "date": "1990-01-31",
+              "secondary": false
+            },
+            {
+              "what": "HHS Administration for Children and Families, Head Start Program Fact Sheet, enrollment history by fiscal year (archived copy)",
+              "url": "https://webarchive.library.unt.edu/web/20090807205051/http://www.acf.hhs.gov/programs/ohs/about/fy2003.html",
+              "publisher": "U.S. Department of Health and Human Services",
+              "date": "2008-06-18",
               "secondary": false
             }
           ],
@@ -3497,10 +3511,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-25",
-          "summary": "The 1988 Ocean Dumping Ban Act made dumping sewage sludge and industrial waste in the ocean unlawful after 31 December 1991; the last sludge dumping (New York and New Jersey) ended in June 1992.",
+          "asOf": "2026-11-30",
+          "summary": "The 1988 Ocean Dumping Ban Act made dumping sewage sludge and industrial waste in the ocean unlawful after 31 December 1991. The New Jersey authorities stopped by March 1991, and New York City, the last city still dumping sludge, stopped by 30 June 1992, which EPA called the end of the practice for all cities in the nation.",
           "attempt": null,
-          "review": "EPA: date the last sewage sludge dumping at the 106-Mile Site ended (June 1992, from memory)",
+          "review": null,
           "evidence": [
             {
               "what": "Ocean Dumping Ban Act of 1988, Pub. L. 100-688, Title I (sec. 104B, unlawful after 31 Dec 1991)",
@@ -3514,6 +3528,13 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "url": "https://www.epa.gov/ocean-dumping/learn-about-ocean-dumping",
               "publisher": "U.S. Environmental Protection Agency",
               "date": "2026-11-25",
+              "secondary": false
+            },
+            {
+              "what": "EPA, \"EPA Declares End of Ocean Dumping as New York City Ceases\" (press release)",
+              "url": "https://www.epa.gov/archive/epa/aboutepa/reilly-new-york-mark-end-sewage-sludge-dumping.html",
+              "publisher": "U.S. Environmental Protection Agency",
+              "date": "1992-06-30",
               "secondary": false
             }
           ],
@@ -6776,10 +6797,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "partly",
-          "asOf": "2026-11-23",
-          "summary": "Some of the Commission's main recommendations were carried out (a national AIDS policy coordinator in 1993, a White House conference in 1995, more money for care and research), but not health coverage for all people with HIV, and the ban on federal money for needle exchange stayed.",
+          "asOf": "2026-11-30",
+          "summary": "Some of the Commission's main recommendations were carried out. He named the first national AIDS policy coordinator in June 1993, held a White House conference in 1995, and Ryan White CARE Act funding rose from $385 million in FY1993 to $757 million in FY1996. Health coverage for all people with HIV did not come, and the ban on federal money for needle exchange stayed.",
           "attempt": null,
-          "review": "Confirm against the Commission's 1993 final report which recommendations were met by Jan 1997: AIDS coordinator appointed June 1993; Ryan White CARE Act funding about $350M (FY1993) to about $750M (FY1996); needle-exchange funding ban unchanged (from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "National Commission on AIDS, final report \"AIDS - An Expanding Tragedy\" (June 1993) and earlier recommendations",
@@ -6794,11 +6815,25 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "publisher": "The American Presidency Project",
               "date": "1995-12-06",
               "secondary": false
+            },
+            {
+              "what": "President's comments at AIDS announcement (appointment of Kristine Gebbie as the first AIDS Policy Coordinator)",
+              "url": "https://clintonwhitehouse6.archives.gov/1993/06/1993-06-25-presidents-comments-at-aids-announcement.html",
+              "publisher": "The White House (archived)",
+              "date": "1993-06-25",
+              "secondary": false
+            },
+            {
+              "what": "CRS RL33279, The Ryan White HIV/AIDS Program, Table 1 (funding by part, FY1991 onward)",
+              "url": "https://www.everycrsreport.com/reports/RL33279.html",
+              "publisher": "Congressional Research Service (via EveryCRSReport)",
+              "date": null,
+              "secondary": true
             }
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "Which recommendations count as central is a judgement call (see the promise's ambiguity)."
+            "note": "Which recommendations count as central is a judgement call (see the promise's ambiguity). That the needle-exchange funding ban stayed rests on secondary accounts."
           }
         }
       },
@@ -8154,10 +8189,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-23",
-          "summary": "Bank failures in 1993-1996 were paid from the FDIC's Bank Insurance Fund, financed by bank premiums; the Fund repaid its earlier Treasury borrowing and reached its target reserve ratio in 1995. Taxpayer money did go to the separate savings and loan cleanup (RTC Completion Act, December 1993).",
+          "asOf": "2026-11-30",
+          "summary": "Bank failures in 1993-1996 were paid from the FDIC's Bank Insurance Fund, financed by bank premiums. The Fund borrowed nothing new in 1993, repaid the last of its 1991-92 Federal Financing Bank borrowing on 6 August 1993, never used its Treasury credit line, and reached its target reserve ratio in May 1995. Taxpayer money did go to the separate savings and loan cleanup (RTC Completion Act, December 1993).",
           "attempt": null,
-          "review": "Confirm in the FDIC 1995 annual report that the Bank Insurance Fund drew no Treasury funds in 1993-1996 and had repaid its earlier borrowing (from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "FDIC Financial Institution Letter FIL-58-95 (Bank Insurance Fund recapitalised at end of May 1995, 1.267 percent of insured deposits)",
@@ -8174,6 +8209,13 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "secondary": false
             },
             {
+              "what": "FDIC Annual Report 1993, Bank Insurance Fund financial statements, Note 9 (\"This obligation was fully satisfied on August 6, 1993\")",
+              "url": "https://www.fdic.gov/about/financial-reports/reports/archives/fdic-ar-1993.pdf",
+              "publisher": "Federal Deposit Insurance Corporation",
+              "date": null,
+              "secondary": false
+            },
+            {
               "what": "Statement on Signing the Resolution Trust Corporation Completion Act (S. 714, Pub. L. 103-204; taxpayer funds for thrift failures)",
               "url": "https://www.presidency.ucsb.edu/documents/statement-signing-the-resolution-trust-corporation-completion-act",
               "publisher": "The American Presidency Project",
@@ -8183,7 +8225,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           ],
           "uncertainty": {
             "verdict": "contested",
-            "note": "If savings and loans count as \"banks\", the RTC Completion Act's taxpayer money makes this broken."
+            "note": "If savings and loans count as \"banks\", the RTC Completion Act's taxpayer money makes this broken. The 1996 annual report was not read; 1993-1995 are confirmed."
           }
         }
       },
@@ -10408,10 +10450,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-21",
-          "summary": "By 1999, 6.8 million people had left welfare since 1993, three-quarters of them after the 1996 law, and the Welfare to Work Partnership's firms reported hiring more than a million welfare recipients by 2000.",
+          "asOf": "2026-11-30",
+          "summary": "By 1999, 6.8 million people had left welfare since 1993, three-quarters of them after the 1996 law. By August 2000, the more than 20,000 businesses of the Welfare to Work Partnership had hired an estimated 1.1 million former welfare recipients.",
           "attempt": null,
-          "review": "Welfare to Work Partnership (or HHS TANF annual report): number of welfare recipients hired into jobs by end of 2000 (about 1.1 million, from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "Remarks at the National Welfare to Work Forum, Chicago (6.8 million left welfare since 1993; three-quarters after August 1996)",
@@ -10426,11 +10468,18 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "publisher": "The American Presidency Project",
               "date": "1999-01-19",
               "secondary": false
+            },
+            {
+              "what": "Statement on Welfare Reform, Public Papers of the Presidents, 2000, Book II (\"hired an estimated 1.1 million former welfare recipients\")",
+              "url": "https://www.govinfo.gov/content/pkg/PPP-2000-book2/html/PPP-2000-book2-doc-pg1673.htm",
+              "publisher": "govinfo (U.S. Government Publishing Office)",
+              "date": "2000-08-22",
+              "secondary": false
             }
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "People leaving welfare are not the same as people hired into new jobs; the verdict rests on the hiring count still to be confirmed."
+            "note": "The 1.1 million is the Partnership's own estimate, relayed by the White House and not independently audited; it does not separate new jobs from existing openings."
           }
         }
       },
@@ -10728,30 +10777,30 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           "links": []
         },
         "verdict": {
-          "verdict": "kept",
-          "asOf": "2026-11-21",
-          "summary": "Procurement budget authority rose from about $43bn in FY1996 to about $63bn for FY2001, enacted in August 2000, about 45 percent more; for FY2000 alone the rise was about 29 percent.",
+          "verdict": "partly",
+          "asOf": "2026-11-30",
+          "summary": "Procurement budget authority rose from $42.6bn in FY1996 to $55.0bn in FY2000, 29 percent more, short of the promised 40 percent (23 percent after inflation). The FY2001 budget, enacted in August 2000, reached $62.1bn, 46 percent above FY1996.",
           "attempt": null,
-          "review": "DoD Green Book (National Defense Budget Estimates FY2002), Table 6-8: procurement budget authority FY1996, FY2000 and FY2001 (about $42.6bn, $55bn, $62.6bn, from memory).",
+          "review": null,
           "evidence": [
+            {
+              "what": "National Defense Budget Estimates for FY2002 (Green Book), Table 6-8, DoD budget authority by title, procurement FY1995-FY2002 (archived copy)",
+              "url": "https://webarchive.library.unt.edu/web/20130214212357/http://comptroller.defense.gov/defbudget/Docs/fy2002_greenbook.pdf",
+              "publisher": "Under Secretary of Defense (Comptroller)",
+              "date": "2001-08-01",
+              "secondary": false
+            },
             {
               "what": "Department of Defense Appropriations Act, 2001, Pub. L. 106-259 (signed 9 August 2000)",
               "url": "https://www.govinfo.gov/content/pkg/PLAW-106publ259/pdf/PLAW-106publ259.pdf",
               "publisher": "GovInfo",
               "date": "2000-08-09",
               "secondary": false
-            },
-            {
-              "what": "National Defense Budget Estimates for FY2002 (Green Book), procurement budget authority by year",
-              "url": "https://comptroller.defense.gov/Portals/45/Documents/defbudget/fy2002/fy2002_greenbook.pdf",
-              "publisher": "Under Secretary of Defense (Comptroller)",
-              "date": null,
-              "secondary": false
             }
           ],
           "uncertainty": {
             "verdict": "contested",
-            "note": "If \"by the year 2000\" means fiscal 2000 funding, the rise was about 29 percent and the verdict would be partly."
+            "note": "The criterion reads \"by the year 2000\" as fiscal 2000 funding, which rose 29 percent. A reader who counts the FY2001 budget, enacted during calendar 2000, would call this kept (46 percent)."
           }
         }
       },
@@ -10854,11 +10903,11 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           "links": []
         },
         "verdict": {
-          "verdict": "indeterminate",
-          "asOf": "2026-11-21",
-          "summary": "The FAA bought and installed certified explosives detection machines at large airports from 1997 on, but whether every major airport had them by January 2001 could not be confirmed from a readable record.",
+          "verdict": "partly",
+          "asOf": "2026-11-30",
+          "summary": "The FAA bought and installed certified explosives detection machines from 1997 on, but not at all major airports. Even by 30 September 2001, eight months after the term ended, there were 142 certified bulk detection machines at only 47 airports, fewer than the number of major (Category X and I) airports.",
           "attempt": null,
-          "review": "DOT Inspector General or GAO (e.g. GAO/RCED-00-75): number of certified explosives detection systems installed by airport, and whether all Category X airports had one by end of 2000.",
+          "review": null,
           "evidence": [
             {
               "what": "Remarks announcing measures to improve aviation safety and security (field tests of explosive detection machines; plan to bring them to all airports)",
@@ -10868,16 +10917,16 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "secondary": false
             },
             {
-              "what": "GAO, Aviation Security, Long-Standing Problems Impair Airport Screeners' Performance (GAO/RCED-00-75)",
-              "url": "https://www.gao.gov/products/rced-00-75",
-              "publisher": "U.S. Government Accountability Office",
-              "date": "2000-06-28",
+              "what": "DOT Inspector General, Deployment and Use of Security Technology, statement before the House Aviation Subcommittee (CC-2002-007), deployment as of 30 September 2001 (archived copy)",
+              "url": "https://webarchive.library.unt.edu/web/20161103173709/https://www.oig.dot.gov/sites/default/files/cc2002007.pdf",
+              "publisher": "U.S. Department of Transportation, Office of Inspector General",
+              "date": "2001-10-11",
               "secondary": false
             }
           ],
           "uncertainty": {
-            "verdict": "contested",
-            "note": "Settled once the deployment count is read; kept if every major airport had a certified machine, partly if only some did."
+            "verdict": "probable",
+            "note": "The count is from after the deadline, so the January 2001 figure was at most this. The number of Category X and I airports is not given in the source; that it exceeds 47 rests on FAA's airport categories (about 80 airports), not on a cited count."
           }
         }
       },
@@ -10931,10 +10980,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "indeterminate",
-          "asOf": "2026-11-21",
-          "summary": "In July 1996 he ordered preflight inspections of every plane flying to or from the United States, every cabin and cargo hold, but no readable record shows whether the order held for every flight through the term.",
+          "asOf": "2026-11-30",
+          "summary": "In July 1996 he ordered preflight inspections of every plane flying to or from the United States, every cabin and cargo hold, but no public record shows whether the order held for every flight through the term. The FAA security directives that would show it are not public, and GAO's reports do not say.",
           "attempt": null,
-          "review": "FAA security directives or GAO/DOT IG: whether preflight searches of all international flights (cabin and hold) stayed required through 2000.",
+          "review": null,
           "evidence": [
             {
               "what": "Remarks announcing measures to improve aviation safety and security (\"we will require preflight inspections for any plane flying to or from the United States, every plane, every cabin, every cargo hold, every time\")",
@@ -10942,11 +10991,18 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "publisher": "The American Presidency Project",
               "date": "1996-07-25",
               "secondary": false
+            },
+            {
+              "what": "GAO, Aviation Security, Additional Actions Needed to Meet Domestic and International Challenges (GAO/T-RCED-96-251; confirms the July 1996 measures, \"additional inspections of aircraft\"), archived copy",
+              "url": "https://webarchive.library.unt.edu/web/20090109025758/http://www.gao.gov/archive/1996/rc96251t.pdf",
+              "publisher": "U.S. Government Accountability Office",
+              "date": "1996-09-11",
+              "secondary": false
             }
           ],
           "uncertainty": {
             "verdict": "contested",
-            "note": "Kept if the requirement stayed in force; the record of its enforcement is not public in readable form."
+            "note": "Kept if the requirement stayed in force. FAA security directives are sensitive security information and not published, so this is unlikely to be settled."
           }
         }
       },
@@ -11416,10 +11472,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "partly",
-          "asOf": "2026-11-21",
-          "summary": "The COPS programme funded its 100,000th officer in 1999, ahead of schedule, but fewer officers than that were actually on the street by January 2001.",
+          "asOf": "2026-11-30",
+          "summary": "The COPS programme funded its 100,000th officer in 1999, ahead of schedule, but far fewer were on the street. In February 1999 it had funded more than 92,300 officers, of whom 50,139 had been hired and deployed; the COPS Office's own projection, cited by the Inspector General, was 59,765 deployed by the end of FY2000.",
           "attempt": null,
-          "review": "DOJ COPS Office or DOJ Inspector General: number of COPS-funded officers actually deployed by end of 2000 (well under 100,000, from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "1999 State of the Union (\"This year, we will reach our goal of 100,000 community police officers ahead of schedule and under budget\")",
@@ -11427,11 +11483,18 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "publisher": "The American Presidency Project",
               "date": "1999-01-19",
               "secondary": false
+            },
+            {
+              "what": "DOJ Office of the Inspector General, Audit Report 99-21, Management and Administration of the COPS Grant Program (Executive Summary)",
+              "url": "https://oig.justice.gov/sites/default/files/legacy/reports/COPS/a9921/index.htm",
+              "publisher": "U.S. Department of Justice, Office of the Inspector General",
+              "date": "1999-07-01",
+              "secondary": false
             }
           ],
           "uncertainty": {
             "verdict": "contested",
-            "note": "Counted by funded positions, which is how the administration counted, the goal was met and the verdict would be kept."
+            "note": "Counted by funded positions, which is how the administration counted, the goal was met and the verdict would be kept. The deployed figure for the end of FY2000 is a projection by the COPS Office, and COPS counted officers on the street by telephoning grantees, unverified according to the Inspector General."
           }
         }
       }
@@ -22409,16 +22472,16 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "broken",
-          "asOf": "2026-11-15",
-          "summary": "The number of WIA adult and dislocated-worker exiters who received training declined steadily from program year 2004 to 2008. It did not double.",
+          "asOf": "2026-11-30",
+          "summary": "The number of WIA adult and dislocated-worker exiters who received training fell every year, from 202,399 in program year 2004 to 146,501 in program year 2008. It did not double.",
           "attempt": "initiated",
-          "review": "Exact trainee counts for program years 2004 and 2008 (DOL TEN 34-09).",
+          "review": null,
           "evidence": [
             {
               "what": "Training and Employment Notice 34-09, WIA training trends PY2004-PY2008",
               "url": "https://www.dol.gov/sites/dolgov/files/ETA/advisories/TEN/2010/ten34-09.pdf",
               "publisher": "U.S. Department of Labor, Employment and Training Administration",
-              "date": null,
+              "date": "2010-03-18",
               "secondary": false
             },
             {
@@ -22430,8 +22493,8 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             }
           ],
           "uncertainty": {
-            "verdict": "clear",
-            "note": null
+            "verdict": "probable",
+            "note": "All WIA adult and dislocated-worker exiters, trained or not, rose from 410,894 to 1,121,126, mostly because job seekers were co-enrolled from the Employment Service. The verdict counts training participants, the object of the promise and of his April 2004 proposal."
           }
         }
       },
@@ -22830,22 +22893,22 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "partly",
-          "asOf": "2026-11-15",
-          "summary": "Health centres opened in many poor counties, but not all. In 2007 HRSA still targeted 200 high-poverty counties with no health centre site and funded 75 of them; a 2008 round funded up to 40 more.",
+          "asOf": "2026-11-30",
+          "summary": "Health centres opened in many poor counties, but not all. In 2007 HRSA still targeted up to 200 high-poverty counties with no health centre site, and the competition funded sites in 75 of them.",
           "attempt": null,
-          "review": "Any count of poor counties without a health centre in 2008 (GAO-08-723).",
+          "review": null,
           "evidence": [
             {
               "what": "GAO-08-723, Health Resources and Services Administration — expansion of health centre sites, including the FY2007 High Poverty County competition",
-              "url": "https://www.gao.gov/assets/a279451.html",
-              "publisher": "U.S. Government Accountability Office",
-              "date": null,
+              "url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-08-723/html/GAOREPORTS-GAO-08-723.htm",
+              "publisher": "U.S. Government Accountability Office (via GovInfo)",
+              "date": "2008-08-08",
               "secondary": false
             }
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "No count of poor counties still without a centre at the deadline was found; the 2007 and 2008 rounds together could not have covered all 200 targeted counties."
+            "note": "No count of poor counties still without a centre at the deadline was found; whether a 2008 round funded more of the targeted counties was not checked."
           }
         }
       },
@@ -23518,10 +23581,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-15",
+          "asOf": "2026-11-30",
           "summary": "The maximum Pell grant rose from $4,050 in 2004-05 to $4,731 in 2008-09 ($4,241 appropriated plus the $490 add-on created in 2007).",
           "attempt": null,
-          "review": "2004-05 maximum Pell award of $4,050 (ed.gov; from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "Consolidated Appropriations Act, 2008 (Pub. L. 110-161), Division G (maximum Pell grant $4,241 for 2008-09)",
@@ -23536,6 +23599,13 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "publisher": "GovInfo (U.S. Government Publishing Office)",
               "date": "2007-09-27",
               "secondary": false
+            },
+            {
+              "what": "CRS R45418, Federal Pell Grant Program of the Higher Education Act, Primer (maximum award by award year)",
+              "url": "https://www.everycrsreport.com/reports/R45418.html",
+              "publisher": "Congressional Research Service (via EveryCRSReport)",
+              "date": "2018-11-28",
+              "secondary": true
             }
           ],
           "uncertainty": {
@@ -24822,16 +24892,16 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-15",
+          "asOf": "2026-11-30",
           "summary": "Border Patrol agents rose from 10,819 in FY2004 to 17,499 in FY2008.",
           "attempt": null,
-          "review": "Border Patrol agent counts FY2004 10,819 and FY2008 17,499 (CBP staffing tables; from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "U.S. Border Patrol Fiscal Year Staffing Statistics, FY1992-FY2019",
               "url": "https://www.cbp.gov/sites/default/files/assets/documents/2020-Jan/U.S.%20Border%20Patrol%20Fiscal%20Year%20Staffing%20Statistics%20%28FY%201992%20-%20FY%202019%29_0.pdf",
               "publisher": "U.S. Customs and Border Protection",
-              "date": null,
+              "date": "2020-01-01",
               "secondary": false
             }
           ],
@@ -25034,12 +25104,26 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           ]
         },
         "verdict": {
-          "verdict": "indeterminate",
-          "asOf": "2026-11-15",
-          "summary": "The official figures straddle the target. Secretary Rice told the Senate on 18 January 2005 that 120,000 Iraqi troops were trained; the Defense Department reported about 136,000 by mid-February. GAO found the counts unreliable.",
-          "attempt": null,
-          "review": "An official Iraqi security forces count dated near 31 December 2004.",
+          "verdict": "broken",
+          "asOf": "2026-11-30",
+          "summary": "The official count fell short at the deadline. The State Department's weekly status report of 22 December 2004, the last count of the year, put Iraqi security forces \"partially or fully trained\" at 118,009, police included (53,571 police, 40,115 National Guard, 14,500 armed forces, 14,267 border police). The count passed 125,000 only in January 2005 (126,961).",
+          "attempt": "initiated",
+          "review": null,
           "evidence": [
+            {
+              "what": "Brookings Institution, Iraq Index, 19 January 2005, \"Size of Iraqi Security Forces on Duty\" (monthly figures as announced by officials; December 2004 from the State Department Iraq Weekly Status of 22 December 2004)",
+              "url": "https://www.brookings.edu/wp-content/uploads/2017/11/index20050119.pdf",
+              "publisher": "Brookings Institution",
+              "date": "2005-01-19",
+              "secondary": true
+            },
+            {
+              "what": "State Department, Section 2207 Report to Congress, January 2005, Appendix I (security forces, as of late December 2004), archived copy",
+              "url": "https://webarchive.library.unt.edu/eot2008/20081011043749/http://www.state.gov/documents/organization/40475.pdf",
+              "publisher": "U.S. Department of State",
+              "date": "2005-01-05",
+              "secondary": false
+            },
             {
               "what": "GAO-05-431T, Rebuilding Iraq (reliability of reported Iraqi force numbers)",
               "url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-05-431T/html/GAOREPORTS-GAO-05-431T.htm",
@@ -25049,8 +25133,8 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             }
           ],
           "uncertainty": {
-            "verdict": "contested",
-            "note": "No official count dated 31 December 2004 was found. Rice's January figure gives broken; the February figure, read back, could give kept."
+            "verdict": "probable",
+            "note": "The figure is the State Department's, as compiled by Brookings; the weekly report itself was not read. GAO found the reported counts unreliable. Counted as troops only, without police, the figure would be lower still."
           }
         }
       },
@@ -26044,16 +26128,16 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "indeterminate",
-          "asOf": "2026-11-15",
-          "summary": "The measures disagree. Unincorporated self-employment fell over the term, while incorporated self-employment and the number of nonemployer businesses rose. No official series measures the share of Americans who own a business.",
+          "asOf": "2026-11-30",
+          "summary": "The measures disagree. Unincorporated self-employment fell from 10.43 million (7.5% of employment) in 2004 to 10.08 million (6.9%) in 2008, while incorporated self-employment rose from 5.15 million (3.7%) to 5.78 million (4.0%). Together the number of self-employed rose slightly and their share of employment fell slightly. No official series measures the share of Americans who own a business.",
           "attempt": null,
-          "review": "Self-employment trend 2004-2008 (BLS Monthly Labor Review, September 2010).",
+          "review": null,
           "evidence": [
             {
               "what": "Self-employment in the United States, Monthly Labor Review, September 2010 (incorporated and unincorporated self-employment, 1994-2009)",
               "url": "https://www.bls.gov/opub/mlr/2010/09/art2full.pdf",
               "publisher": "Bureau of Labor Statistics",
-              "date": null,
+              "date": "2010-09-01",
               "secondary": false
             }
           ],
@@ -27818,21 +27902,21 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "partly",
-          "asOf": "2026-11-16",
+          "asOf": "2026-11-30",
           "summary": "The health law was offset (CBO estimated it, with the reconciliation act, would cut deficits by $143 billion over 2010-2019). The 2009 stimulus, which carried the tax cut, clean energy and school funding from the same speech, had no offsets and added an estimated $787 billion to deficits.",
           "attempt": null,
-          "review": "CBO scores: ARRA $787 billion added to deficits; ACA with reconciliation -$143 billion (from search snippets).",
+          "review": null,
           "evidence": [
             {
               "what": "CBO cost estimate for the conference agreement on H.R. 1, the American Recovery and Reinvestment Act of 2009",
-              "url": "https://www.cbo.gov/publication/41762",
+              "url": "https://webarchive.library.unt.edu/web/20090423145453/http://www.cbo.gov/ftpdocs/99xx/doc9989/hr1conference.pdf",
               "publisher": "Congressional Budget Office",
               "date": "2009-02-13",
               "secondary": false
             },
             {
-              "what": "CBO cost estimate for H.R. 3590 and the reconciliation proposal (net deficit reduction of $143 billion over 2010-2019)",
-              "url": "https://www.cbo.gov/publication/25049",
+              "what": "CBO letter to Speaker Pelosi on H.R. 4872, the reconciliation act, with H.R. 3590 (net deficit reduction of $143 billion over 2010-2019)",
+              "url": "https://www.cbo.gov/publication/21351",
               "publisher": "Congressional Budget Office",
               "date": "2010-03-20",
               "secondary": false
@@ -28616,16 +28700,23 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "indeterminate",
-          "asOf": "2026-11-16",
-          "summary": "No official total of federal spending and tax expenditure on renewable energy for 2008-2018 exists. EIA measures it only in sample years (FY2010, FY2013, FY2016 onward); its figures, such as wind and solar support of $12 billion in FY2013 and total renewable support of $7.4 billion in FY2016, suggest a ten-year sum below $150 billion but cannot settle it.",
+          "asOf": "2026-11-30",
+          "summary": "No official total of federal spending and tax expenditure on renewable energy for 2008-2018 exists. EIA measures it only in sample years. Total renewable support, including biofuels, was $15.6 billion in FY2010 and $15.0 billion in FY2013 (2013 dollars), then $7.4 billion in FY2016. These figures suggest a ten-year sum below $150 billion but cannot settle it.",
           "attempt": null,
-          "review": "Total federal renewable-energy support per year (EIA subsidy reports FY2010 and FY2013).",
+          "review": null,
           "evidence": [
             {
               "what": "EIA, Total energy subsidies decline since 2010, with changes in support across fuel types (FY2010 and FY2013)",
               "url": "https://www.eia.gov/todayinenergy/detail.php?id=20352",
               "publisher": "U.S. Energy Information Administration",
               "date": "2015-03-13",
+              "secondary": false
+            },
+            {
+              "what": "EIA, Direct Federal Financial Interventions and Subsidies in Energy in Fiscal Year 2013, Table ES2 (renewables FY2010 and FY2013)",
+              "url": "https://www.eia.gov/analysis/requests/subsidy/archive/2013/pdf/subsidy.pdf",
+              "publisher": "U.S. Energy Information Administration",
+              "date": "2015-03-23",
               "secondary": false
             },
             {
@@ -28638,7 +28729,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           ],
           "uncertainty": {
             "verdict": "contested",
-            "note": "Interpolating between EIA's sample years gives roughly $100-130 billion, which would make this partly. EIA's categories also differ from \"investment\" in the speech."
+            "note": "Interpolating between EIA's sample years gives roughly $100-130 billion, which would make this partly. EIA's categories also differ from \"investment\" in the speech, and its totals include biofuel tax credits ($7.0 billion in FY2010), which the promise may not cover."
           }
         }
       },
@@ -28692,10 +28783,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "broken",
-          "asOf": "2026-11-16",
-          "summary": "The Energy Department's 2017 count found about 2.2 million jobs in energy efficiency, 374,000 in solar and 102,000 in wind. Total clean-energy employment was well under five million, so five million new jobs were not created. BLS stopped its green-jobs count after 2011.",
+          "asOf": "2026-11-30",
+          "summary": "BLS counted 3,401,279 green goods and services jobs in 2011, all such jobs, not new ones. The Energy Department's 2017 count found about 2.2 million jobs in energy efficiency, 374,000 in solar and 102,000 in wind. Total clean-energy employment was well under five million, so five million new jobs were not created. BLS stopped its green-jobs count after 2011.",
           "attempt": "initiated",
-          "review": "3.4 million green goods and services jobs in 2011 (BLS; from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "U.S. Energy and Employment Report, January 2017 (employment by technology, 2016)",
@@ -28882,11 +28973,18 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "broken",
-          "asOf": "2026-11-16",
-          "summary": "The average private-sector family premium rose from about $12,300 in 2008 to $15,473 in 2012.",
+          "asOf": "2026-11-30",
+          "summary": "The average private-sector family premium rose from $12,298 in 2008 to $15,473 in 2012, 26% more.",
           "attempt": "passed-chamber",
-          "review": "The 2008 MEPS-IC private-sector family premium (about $12,300, derived).",
+          "review": null,
           "evidence": [
+            {
+              "what": "MEPS-IC Statistical Brief 251, premiums in 2008 (private-sector family coverage $12,298)",
+              "url": "https://meps.ahrq.gov/data_files/publications/st251/stat251.shtml",
+              "publisher": "Agency for Healthcare Research and Quality",
+              "date": "2009-07-01",
+              "secondary": false
+            },
             {
               "what": "MEPS-IC Statistical Brief 435, premiums in 2012 (private-sector family coverage $15,473)",
               "url": "https://meps.ahrq.gov/mepsweb/data_files/publications/st435/stat435.shtml",
@@ -28904,7 +29002,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "The 2008 figure is derived from Brief 365's 2010 figure and growth rate. The health law was enacted, but premiums rose; a reader who takes \"lower\" to mean slower growth than otherwise would need a counterfactual no record gives."
+            "note": "The health law was enacted, but premiums rose; a reader who takes \"lower\" to mean slower growth than otherwise would need a counterfactual no record gives."
           }
         }
       },
@@ -33181,22 +33279,29 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-16",
-          "summary": "The US had the largest military budget in the world in every year of the term, about three times China's, the second largest.",
+          "asOf": "2026-11-30",
+          "summary": "The US had the largest military budget in the world through the term, about three times China's, the second largest. SIPRI puts US spending at $640 billion in 2013 and $611 billion in 2016, against an estimated $188 billion and $215 billion for China.",
           "attempt": null,
-          "review": "US vs China military spending 2013-2016 (SIPRI; about 3 to 1, from memory).",
+          "review": null,
           "evidence": [
             {
-              "what": "SIPRI Military Expenditure Database (country spending 2013-2016)",
-              "url": "https://www.sipri.org/databases/milex",
+              "what": "SIPRI, Trends in World Military Expenditure, 2013 (Table 1)",
+              "url": "https://www.sipri.org/sites/default/files/files/FS/SIPRIFS1404.pdf",
               "publisher": "Stockholm International Peace Research Institute",
-              "date": null,
+              "date": "2014-04-14",
+              "secondary": false
+            },
+            {
+              "what": "SIPRI, Trends in World Military Expenditure, 2016 (Table 1)",
+              "url": "https://www.sipri.org/sites/default/files/Trends-world-military-expenditure-2016.pdf",
+              "publisher": "Stockholm International Peace Research Institute",
+              "date": "2017-04-24",
               "secondary": false
             }
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "Spending is a proxy for strength; no official ranking of military power exists."
+            "note": "Spending is a proxy for strength; no official ranking of military power exists. China's figures are SIPRI estimates, and 2014-2015 were not read."
           }
         }
       },
@@ -34011,10 +34116,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-16",
-          "summary": "The Bipartisan Budget Act of 2015 ended the \"file and suspend\" and restricted-application claiming strategies and moved payroll tax to the disability fund. The 2016 Trustees Report credits it with most of the improvement in the long-range balance, from -2.68% to -2.66% of taxable payroll.",
+          "asOf": "2026-11-30",
+          "summary": "The Bipartisan Budget Act of 2015 ended the \"file and suspend\" and restricted-application claiming strategies and moved payroll tax to the disability fund. The 2016 Trustees Report estimated that the law improved the long-range balance by 0.03% of taxable payroll; with other changes, the balance moved from -2.68% to -2.66%.",
           "attempt": null,
-          "review": "Actuarial balance -2.68% to -2.66%, mostly from the 2015 budget act (SSA Trustees Report 2016; from search snippets).",
+          "review": null,
           "evidence": [
             {
               "what": "Bipartisan Budget Act of 2015 (Pub. L. 114-74), Sec. 831 (closure of unintended loopholes) and Sec. 833 (reallocation of payroll tax rate)",
@@ -34024,8 +34129,8 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "secondary": false
             },
             {
-              "what": "2016 OASDI Trustees Report, Sec. IV.B (long-range estimates and reasons for change)",
-              "url": "https://www.ssa.gov/OACT/TR/2016/IV_B_LRest.html",
+              "what": "2016 OASDI Trustees Report (H. Doc. 114-145), Sec. IV.B and Table IV.B7 (reasons for change in the actuarial balance)",
+              "url": "https://www.govinfo.gov/content/pkg/CDOC-114hdoc145/pdf/CDOC-114hdoc145.pdf",
               "publisher": "Social Security Administration",
               "date": "2016-06-22",
               "secondary": false
@@ -34033,7 +34138,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "The improvement is very small, and the size of the 2015 Act's effect comes from the Chief Actuary's estimates and search excerpts, as ssa.gov could not be read directly."
+            "note": "The improvement is very small; a reader who expects solvency to be restored would call this partly."
           }
         }
       },
@@ -34420,16 +34525,16 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-16",
-          "summary": "US economic aid to Egypt continued every year of the term, at about $150-250 million a year in Economic Support Funds. After the 2013 coup, some military deliveries were held back, but economic aid went on.",
+          "asOf": "2026-11-30",
+          "summary": "US economic aid to Egypt continued every year of the term. Obligations were $330.6 million in FY2013, $200.0 million in FY2014, $222.7 million in FY2015 and $133.4 million in FY2016. After the 2013 coup, some military deliveries were held back, but economic aid went on.",
           "attempt": null,
-          "review": "Economic Support Fund aid to Egypt FY2013-FY2016 (about $150-250 million a year; from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "Congressional Research Service, \"Egypt: Background and U.S. Relations\" (RL33003), aid tables",
-              "url": "https://www.everycrsreport.com/reports/RL33003.html",
+              "url": "https://www.everycrsreport.com/files/20190312_RL33003_66b95b744e0b2b9a8421e03b80afae08e92425d9.pdf",
               "publisher": "Congressional Research Service (via EveryCRSReport)",
-              "date": null,
+              "date": "2019-03-12",
               "secondary": true
             }
           ],
@@ -35112,23 +35217,44 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           "links": []
         },
         "verdict": {
-          "verdict": "kept",
-          "asOf": "2026-11-16",
-          "summary": "US forces in the Asia-Pacific were kept and added to under the \"rebalance\". The Marine rotation in Darwin grew from about 250 in 2012 to about 1,250 in 2016, and a 2014 agreement with the Philippines allowed US rotations at Philippine bases.",
+          "verdict": "indeterminate",
+          "asOf": "2026-11-30",
+          "summary": "The measures point different ways. Active-duty troops permanently assigned fell between September 2012 and December 2016 in Japan (49,350 to 39,345), South Korea (27,724 to 23,468) and Guam (5,494 to 3,831). At the same time rotational forces, which these counts leave out, grew under the \"rebalance\". The Marine rotation in Darwin rose from about 200 in 2012 to about 1,250 in 2016, and a 2014 agreement allowed US rotations at Philippine bases.",
           "attempt": null,
-          "review": "Troops in Japan, Korea, Guam and Australia, December 2012 vs December 2016 (DMDC); Darwin rotation about 250 to 1,250 (from memory).",
+          "review": null,
           "evidence": [
             {
-              "what": "Defense Manpower Data Center, military personnel by duty location (quarterly reports)",
-              "url": "https://www.dmdc.osd.mil/appj/dwp/dwp_reports.jsp",
+              "what": "Defense Manpower Data Center, Military and Civilian Personnel by Location, September 2012",
+              "url": "https://dwp.dmdc.osd.mil/dwp/api/download?fileName=DMDC_Website_Location_Report_1209.xlsx&groupName=milRegionCountry",
               "publisher": "U.S. Department of Defense",
-              "date": null,
+              "date": "2012-09-30",
+              "secondary": false
+            },
+            {
+              "what": "Defense Manpower Data Center, Military and Civilian Personnel by Location, December 2016",
+              "url": "https://dwp.dmdc.osd.mil/dwp/api/download?fileName=DMDC_Website_Location_Report_1612.xlsx&groupName=milRegionCountry",
+              "publisher": "U.S. Department of Defense",
+              "date": "2016-12-31",
+              "secondary": false
+            },
+            {
+              "what": "DoD News, \"Rotational Force in Australia Paves Way for Big Growth in 2014\" (first rotation of about 200 Marines, April 2012)",
+              "url": "https://www.dvidshub.net/news/printable/507460",
+              "publisher": "U.S. Department of Defense (DVIDS)",
+              "date": "2013-09-23",
+              "secondary": false
+            },
+            {
+              "what": "DVIDS, Marine Rotational Force-Darwin 2016 (about 1,250 Marines)",
+              "url": "https://www.dvidshub.net/news/195197/marines-down-under-1st-battalion-1st-marines-sets-footprint-kicking-off-mrf-d-2016",
+              "publisher": "U.S. Department of Defense (DVIDS)",
+              "date": "2016-04-26",
               "secondary": false
             }
           ],
           "uncertainty": {
-            "verdict": "probable",
-            "note": "The Darwin and Philippines figures come from memory and are not in the cited reports; troop totals by country were not compared for 2012 and 2016."
+            "verdict": "contested",
+            "note": "Permanent counts alone would make this broken, but they leave out rotational forces (Darwin, rotational brigades in Korea, the Philippines), and the Navy count in Japan swings between reports, which suggests that sailors afloat are counted differently. No source gives a comparable total of all US forces in the region for 2012 and 2016."
           }
         }
       },
@@ -38354,14 +38480,14 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "broken",
-          "asOf": "2026-11-16",
+          "asOf": "2026-11-30",
           "summary": "The national violent crime rate was 397.5 per 100,000 in 2016 and 398.5 in 2020, the last full year of the term. It fell in 2017-2019 (to 380.8) and rose again in 2020.",
           "attempt": "initiated",
-          "review": "Violent crime rate 2016 397.5 vs 2020 398.5 per 100,000 (FBI; from search snippets, margin 0.3%).",
+          "review": null,
           "evidence": [
             {
               "what": "Congressional Research Service, \"Violent Crime Trends, 1990-2021\" (IF12281), FBI UCR rates for 2016, 2019 and 2020",
-              "url": "https://crsreports.congress.gov/product/pdf/IF/IF12281",
+              "url": "https://www.everycrsreport.com/files/2022-12-12_IF12281_0302cc1db057864c2dc0375a2952472644b4c63d.pdf",
               "publisher": "Congressional Research Service",
               "date": "2022-12-12",
               "secondary": true
@@ -39481,16 +39607,30 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "partly",
-          "asOf": "2026-11-16",
-          "summary": "Release pending hearings was cut back but did not end. From 2019, about 70,000 asylum seekers were returned to Mexico to wait for their hearings, and from March 2020 most people caught at the border were expelled under a public-health order. In FY2019 several hundred thousand family members were still released into the country, and unaccompanied children kept being released to sponsors, as the law requires.",
+          "asOf": "2026-11-30",
+          "summary": "Release pending hearings was cut back but did not end. From January 2019, about 68,000 asylum seekers were returned to Mexico to wait for their hearings, and from March 2020 most people caught at the border were expelled under a public-health order. In FY2019 ICE alone released about 200,000 family members from its custody, and Border Patrol released thousands more directly, and unaccompanied children kept being released to sponsors, as the law requires.",
           "attempt": null,
-          "review": "Family members released in FY2019; about 70,000 returned under MPP (DHS/CBP; from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "DHS, Migrant Protection Protocols (policy memorandum, 25 January 2019)",
               "url": "https://www.dhs.gov/news/2019/01/24/migrant-protection-protocols",
               "publisher": "U.S. Department of Homeland Security",
               "date": "2019-01-24",
+              "secondary": false
+            },
+            {
+              "what": "DHS, Explanation of the Decision to Terminate the Migrant Protection Protocols (about 68,000 returned, January 2019 to January 2021)",
+              "url": "https://www.dhs.gov/sites/default/files/2022-01/21_1029_mpp-termination-justification-memo-508_0.pdf",
+              "publisher": "U.S. Department of Homeland Security",
+              "date": "2021-10-29",
+              "secondary": false
+            },
+            {
+              "what": "ICE Enforcement and Removal Operations Report, Fiscal Year 2019 (about 200,000 family unit members released)",
+              "url": "https://www.ice.gov/sites/default/files/documents/Document/2019/eroReportFY2019.pdf",
+              "publisher": "U.S. Immigration and Customs Enforcement",
+              "date": "2019-12-11",
               "secondary": false
             },
             {
@@ -39503,7 +39643,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           ],
           "uncertainty": {
             "verdict": "contested",
-            "note": "The release counts are from memory (DHS and CBP pages block scripts). A reader who judges only the state at the deadline, when most crossers were expelled, could call this kept; one who counts the FY2019 releases could call it broken."
+            "note": "Border Patrol's own direct-release total for FY2019 is not published in the sources read. A reader who judges only the state at the deadline, when most crossers were expelled, could call this kept; one who counts the FY2019 releases could call it broken."
           }
         }
       },
@@ -39612,14 +39752,14 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-16",
+          "asOf": "2026-11-30",
           "summary": "Border Patrol apprehensions and expulsions at the southwest border were 400,651 in FY2020, the last full fiscal year of the term, against 408,870 in FY2016. In between they peaked at 851,508 in FY2019.",
           "attempt": null,
-          "review": "Southwest Border Patrol apprehensions and expulsions FY2016 408,870 vs FY2020 400,651 (CBP; from memory).",
+          "review": null,
           "evidence": [
             {
-              "what": "CBP, Southwest Land Border Encounters (U.S. Border Patrol, FY2016-FY2020)",
-              "url": "https://www.cbp.gov/newsroom/stats/southwest-land-border-encounters",
+              "what": "CBP, U.S. Border Patrol Southwest Border Encounters FY2020 (total 400,651; Title 42 expulsions included from March 2020)",
+              "url": "https://www.cbp.gov/newsroom/stats/sw-border-migration-fy2020",
               "publisher": "U.S. Customs and Border Protection",
               "date": "2021-01-08",
               "secondary": false
@@ -39630,11 +39770,18 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "publisher": "U.S. Customs and Border Protection",
               "date": "2021-08-01",
               "secondary": false
+            },
+            {
+              "what": "DHS, 2020 Yearbook of Immigration Statistics, Table 35 (Border Patrol apprehensions by sector, FY2011-FY2020)",
+              "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2020/table35",
+              "publisher": "U.S. Department of Homeland Security",
+              "date": "2022-02-22",
+              "secondary": false
             }
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "The FY figures are from memory (CBP blocks scripts). The FY2020 fall is small and came with the pandemic; from March 2020 expulsions replaced arrests, and repeat crossings rose, so FY2020 counts events rather than people."
+            "note": "The FY2020 fall is small and came with the pandemic; from March 2020 expulsions replaced arrests, and repeat crossings rose, so FY2020 counts events rather than people."
           }
         }
       },
@@ -39687,30 +39834,37 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           "links": []
         },
         "verdict": {
-          "verdict": "indeterminate",
-          "asOf": "2026-11-16",
-          "summary": "DHS's overstay reports changed their coverage between FY2016 and FY2020, and in FY2020 travel collapsed with the pandemic. The FY2020 report gives a total overstay rate of 1.48%; a comparable FY2016 rate could not be read for this verdict.",
-          "attempt": null,
-          "review": "Suspected in-country overstay rate FY2016 vs FY2020, same visa classes (DHS Entry/Exit Overstay Reports).",
+          "verdict": "broken",
+          "asOf": "2026-11-30",
+          "summary": "The suspected in-country overstay rate for air and sea arrivals did not fall. At the end of FY2016 it was 1.25% (628,799 of 50,437,278 expected departures); at the end of FY2020 it was 1.27% (584,885 of 46,195,116). The total overstay rate was 1.47% and 1.48%. Both reports cover the same classes of admission.",
+          "attempt": "initiated",
+          "review": null,
           "evidence": [
             {
-              "what": "DHS, Fiscal Year 2020 Entry/Exit Overstay Report",
-              "url": "https://www.dhs.gov/sites/default/files/2022-08/22_0802_plcy_fy20-entry-exit-overstay-report.pdf",
+              "what": "DHS, Entry/Exit Overstay Report, Fiscal Year 2016 (Executive Summary and section IV)",
+              "url": "https://www.dhs.gov/sites/default/files/publications/Entry%20and%20Exit%20Overstay%20Report%2C%20Fiscal%20Year%202016.pdf",
               "publisher": "U.S. Department of Homeland Security",
+              "date": "2017-05-22",
+              "secondary": false
+            },
+            {
+              "what": "CBP, Fiscal Year 2020 Entry/Exit Overstay Report (Executive Summary and section IV; copy hosted by the Center for Immigration Studies)",
+              "url": "https://www.cis.org/sites/default/files/2022-01/cbp_-_fy_2020_entry_exit_overstay_report.pdf",
+              "publisher": "U.S. Customs and Border Protection",
               "date": "2021-09-30",
               "secondary": false
             },
             {
-              "what": "DHS, Fiscal Year 2016 Entry/Exit Overstay Report",
-              "url": "https://www.dhs.gov/sites/default/files/publications/Entry%20and%20Exit%20Overstay%20Report%2C%20Fiscal%20Year%202016.pdf",
-              "publisher": "U.S. Department of Homeland Security",
-              "date": "2017-05-22",
+              "what": "Presidential Memorandum on Combating High Nonimmigrant Overstay Rates",
+              "url": "https://trumpwhitehouse.archives.gov/presidential-actions/presidential-memorandum-combating-high-nonimmigrant-overstay-rates/",
+              "publisher": "The White House (archived)",
+              "date": "2019-04-22",
               "secondary": false
             }
           ],
           "uncertainty": {
             "verdict": "contested",
-            "note": "DHS pages block scripts; the FY2020 rate comes from search snippets. To be settled by comparing the suspected in-country rate for the same visa classes in both reports."
+            "note": "The change is 0.02 points, within what a method change could explain. The FY2020 report counts overstays by entry, the FY2016 report by individual. DHS calls FY2020 an anomaly because COVID-19 travel restrictions cut expected departures by 17%, which raises the rate. A reader who discounts FY2020 could call this indeterminate."
           }
         }
       },
@@ -40936,14 +41090,14 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-16",
-          "summary": "Under the Tax Cuts and Jobs Act, the middle fifth of households paid on average about $900 less federal tax in 2018, a cut of about 1.6% of after-tax income.",
+          "asOf": "2026-11-30",
+          "summary": "Under the Tax Cuts and Jobs Act, the middle fifth of households paid on average $930 less federal tax in 2018 by the Tax Policy Center's estimate, a cut of 1.6% of after-tax income.",
           "attempt": null,
-          "review": "Average 2018 tax cut for the middle quintile (TPC/JCT; about $900, from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "Tax Policy Center, Distributional Analysis of the Conference Agreement for the Tax Cuts and Jobs Act",
-              "url": "https://www.taxpolicycenter.org/publications/distributional-analysis-conference-agreement-tax-cuts-and-jobs-act",
+              "url": "https://www.taxpolicycenter.org/sites/default/files/publication/150816/2001641_distributional_analysis_of_the_conference_agreement_for_the_tax_cuts_and_jobs_act_0.pdf",
               "publisher": "Urban-Brookings Tax Policy Center",
               "date": "2017-12-18",
               "secondary": true
@@ -40958,7 +41112,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "The criterion sets no size, so a modest average cut meets it. The JCT published comparable tables; the TPC figure is the most cited."
+            "note": "The criterion sets no size, so a modest average cut meets it. The JCT published comparable tables; the TPC figure is the most cited. It is a model estimate of the enacted law, made before it took effect."
           }
         }
       },
@@ -41012,10 +41166,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-16",
-          "summary": "Both measures fell. With the larger standard deduction, the share of returns that itemize dropped from about 31% (2017) to about 11% (2018). The IRS's estimated average time to file a Form 1040 fell from 13 hours (2016 returns) to 12 hours (2020 returns); the estimated average cost rose from $210 to $230 in nominal terms, about flat after inflation.",
+          "asOf": "2026-11-30",
+          "summary": "Both measures fell. With the larger standard deduction, the share of returns that itemize dropped from 30.6% (46.9 million of 152.9 million, 2017) to 11.4% (17.5 million of 153.8 million, 2018). The IRS's estimated average time to file a Form 1040 fell from 13 hours (2016 returns) to 12 hours (2020 returns); the estimated average cost rose from $210 to $230 in nominal terms, about flat after inflation.",
           "attempt": null,
-          "review": "Share of returns itemizing, tax years 2017 and 2018 (IRS SOI; about 31% and 11%, from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "IRS, 2016 Form 1040 Instructions, \"Estimates of Taxpayer Burden\"",
@@ -41032,8 +41186,15 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "secondary": false
             },
             {
-              "what": "IRS Statistics of Income, individual returns by type of deduction (tax years 2017 and 2018)",
-              "url": "https://www.irs.gov/statistics/soi-tax-stats-individual-statistical-tables-by-size-of-adjusted-gross-income",
+              "what": "IRS Statistics of Income, Table 1.2, tax year 2017 (all returns; returns with itemized deductions)",
+              "url": "https://www.irs.gov/pub/irs-soi/17in12ms.xls",
+              "publisher": "Internal Revenue Service",
+              "date": "2019-09-01",
+              "secondary": false
+            },
+            {
+              "what": "IRS Statistics of Income, Table 1.2, tax year 2018 (all returns; returns with itemized deductions)",
+              "url": "https://www.irs.gov/pub/irs-soi/18in12ms.xls",
               "publisher": "Internal Revenue Service",
               "date": "2020-09-01",
               "secondary": false
@@ -41041,7 +41202,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "The itemizing shares are from memory. \"Greatly simplified for everyone\" asks more than the criterion; the time burden fell by one hour."
+            "note": "\"Greatly simplified for everyone\" asks more than the criterion; the time burden fell by one hour."
           }
         }
       },
@@ -41907,22 +42068,29 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-16",
-          "summary": "Defence spending by NATO's European members and Canada rose from about 1.4% of GDP in 2016 to about 1.8% in 2020. The cost-sharing agreement with South Korea renewed in 2019 raised its payment by 8.2%. The agreement with Japan was not renewed during the term.",
+          "asOf": "2026-11-30",
+          "summary": "Defence spending by NATO's European members and Canada rose from 1.44% of GDP in 2016 to an estimated 1.73% in 2020, and rose 3.9% in real terms in 2020 alone. The cost-sharing agreement with South Korea renewed in 2019 raised its payment by 8.2%. The agreement with Japan was not renewed during the term.",
           "attempt": null,
-          "review": "NATO Europe and Canada defence spending as % of GDP, 2016 vs 2020; Korea cost-sharing increase (from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "NATO, Defence Expenditure of NATO Countries (2013-2020)",
-              "url": "https://www.nato.int/cps/en/natohq/news_182242.htm",
+              "url": "https://www.nato.int/content/dam/nato/legacy-wcm/media_pdf/2021/3/pdf/210316-pr-2020-30-en.pdf",
               "publisher": "NATO",
               "date": "2021-03-16",
+              "secondary": false
+            },
+            {
+              "what": "ROK Ministry of Foreign Affairs, press release on the 10th Special Measures Agreement (1.0389 trillion won for 2019, an 8.2 percent increase)",
+              "url": "https://www.mofa.go.kr/eng/brd/m_5676/view.do?seq=320383",
+              "publisher": "Ministry of Foreign Affairs, Republic of Korea",
+              "date": "2019-02-10",
               "secondary": false
             }
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "The 2020 share is partly due to the fall in GDP. The Korea figure is from memory. A reader who requires renewed agreements with every host country would call this partly."
+            "note": "The 2020 share is an estimate and partly due to the fall in GDP. A reader who requires renewed agreements with every host country would call this partly."
           }
         }
       },
@@ -42856,11 +43024,18 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "publisher": "Supreme Court of the United States",
               "date": "2020-04-27",
               "secondary": false
+            },
+            {
+              "what": "Rogers v. Grewal (18-824), order list of 15 June 2020 (\"JUSTICE THOMAS, with whom JUSTICE KAVANAUGH joins as to all but Part II, dissenting from the denial of certiorari\")",
+              "url": "https://www.supremecourt.gov/orders/courtorders/061520zor_f2bh.pdf",
+              "publisher": "Supreme Court of the United States",
+              "date": "2020-06-15",
+              "secondary": false
             }
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "Barrett is judged only from later votes, which fall after the deadline. Kavanaugh also joined part of Justice Thomas's dissent from the June 2020 refusal to hear Rogers v. Grewal (from memory)."
+            "note": "Barrett is judged only from later votes, which fall after the deadline. Kavanaugh also joined most of Justice Thomas's dissent from the June 2020 refusal to hear Rogers v. Grewal."
           }
         }
       },
@@ -42953,23 +43128,30 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           "links": []
         },
         "verdict": {
-          "verdict": "indeterminate",
-          "asOf": "2026-11-16",
-          "summary": "DHS publishes an estimate of total unlawful entries (caught plus got-aways) in its Border Security Metrics Reports, but the FY2016 and FY2020 estimates could not be read for this verdict. Apprehensions alone fell slightly (see illegal-crossings-down).",
-          "attempt": null,
-          "review": "Estimated unlawful entries FY2016 vs FY2020 (DHS Border Security Metrics Report).",
+          "verdict": "broken",
+          "asOf": "2026-11-30",
+          "summary": "DHS's model-based estimate of total successful unlawful entries between ports at the southwest border was about 200,000 in FY2020, above FY2016 (about 150,000, read from the report's chart). Detected got-aways rose from 106,030 to 135,593, and the estimated apprehension rate fell from 76.4% to 66.2%. In FY2019, before the pandemic, the apprehension rate had reached 89.5%.",
+          "attempt": "initiated",
+          "review": null,
           "evidence": [
             {
-              "what": "DHS Office of Immigration Statistics, Border Security Metrics Report (estimated unlawful entries between ports)",
-              "url": "https://www.dhs.gov/immigration-statistics/border-security-metrics-report",
+              "what": "DHS Office of Immigration Statistics, Border Security Metrics Report FY2021 (2020 data), Table 1 (model-based apprehension rate), Table 2b (got-aways) and Figure 3 (estimated total successful unlawful entries, FY2000-2020)",
+              "url": "https://ohss.dhs.gov/sites/default/files/2023-12/2022_0427_plcy_border_security_metrics_report_FY2021_%25282020_data%2529.pdf",
               "publisher": "U.S. Department of Homeland Security",
-              "date": "2022-07-01",
+              "date": "2022-04-27",
+              "secondary": false
+            },
+            {
+              "what": "Executive Order 13767, Border Security and Immigration Enforcement Improvements",
+              "url": "https://www.federalregister.gov/executive-order/13767",
+              "publisher": "Federal Register",
+              "date": "2017-01-25",
               "secondary": false
             }
           ],
           "uncertainty": {
             "verdict": "contested",
-            "note": "Missing evidence, not conflict. To be settled once the DHS estimates for FY2016 and FY2020 are read."
+            "note": "The FY2016 total is read from a chart (the report gives no table), and the estimate rests on a model GAO says has not been re-assessed since 2016. FY2020 was a pandemic year with many repeat crossings under Title 42; judged at FY2019, the apprehension rate and the estimated total would show a more secure border than in FY2016, although got-aways were higher (150,090)."
           }
         }
       },
@@ -43043,11 +43225,18 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "partly",
-          "asOf": "2026-11-16",
-          "summary": "ICE removals of people with criminal convictions were about 139,000 in FY2016. They fell to about 128,000 in FY2017, rose above the FY2016 level in FY2018 (145,262) and FY2019 (about 150,000), and fell to about 104,000 in FY2020.",
+          "asOf": "2026-11-30",
+          "summary": "ICE removals of people with criminal convictions were 138,669 in FY2016. They fell to 127,699 in FY2017, rose above the FY2016 level in FY2018 (145,262) and FY2019 (150,141), and fell to 103,762 in FY2020.",
           "attempt": null,
-          "review": "ICE removals of people with criminal convictions FY2016-FY2020 (from memory).",
+          "review": null,
           "evidence": [
+            {
+              "what": "ICE, Fiscal Year 2016 ICE Enforcement and Removal Operations Report",
+              "url": "https://www.ice.gov/removal-statistics/2016",
+              "publisher": "U.S. Immigration and Customs Enforcement",
+              "date": "2016-12-30",
+              "secondary": false
+            },
             {
               "what": "ICE Enforcement and Removal Operations Report, Fiscal Year 2019",
               "url": "https://www.ice.gov/sites/default/files/documents/Document/2019/eroReportFY2019.pdf",
@@ -43057,7 +43246,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             },
             {
               "what": "ICE Enforcement and Removal Operations Report, Fiscal Year 2020",
-              "url": "https://www.ice.gov/doclib/news/library/reports/annual-report/iceReportFY2020.pdf",
+              "url": "https://www.ice.gov/doclib/news/library/reports/annual-report/eroReportFY2020.pdf",
               "publisher": "U.S. Immigration and Customs Enforcement",
               "date": "2020-12-23",
               "secondary": false
@@ -43065,7 +43254,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           ],
           "uncertainty": {
             "verdict": "contested",
-            "note": "Counts are from memory (ICE blocks scripts). The criterion names no year. A reader who takes the best year would call this kept; one who takes the last full year (FY2020, the pandemic year) would call it broken."
+            "note": "The criterion names no year. A reader who takes the best year would call this kept; one who takes the last full year (FY2020, the pandemic year) would call it broken."
           }
         }
       },
@@ -43119,22 +43308,22 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "broken",
-          "asOf": "2026-11-16",
-          "summary": "Processing got slower. USCIS's median time for naturalization applications rose from about 5.6 months in FY2016 to about 8.6 months in FY2020, and green-card applications also took longer.",
+          "asOf": "2026-11-30",
+          "summary": "Processing got slower. USCIS's median time for naturalization applications rose from 5.2 months in FY2016 to 9.1 months in FY2020, and for green-card applications from 6.1 to 9.3 months (family-based) and 5.5 to 8.8 months (employment-based). Non-premium temporary worker petitions were an exception, falling from 5.1 to 2.3 months.",
           "attempt": "none",
-          "review": "Naturalization (N-400) median processing time FY2016 about 5.6 vs FY2020 about 8.6 months (USCIS; from memory).",
+          "review": null,
           "evidence": [
             {
-              "what": "USCIS, Historical National Median Processing Time for all USCIS offices (FY2016-FY2020)",
-              "url": "https://egov.uscis.gov/processing-times/historic-pt",
+              "what": "USCIS, Historical Processing Times Trends FY2016-2024, Table 1 (median processing time by form)",
+              "url": "https://www.uscis.gov/sites/default/files/document/fact-sheets/historical_pt_factsheet_fy16_to_fy24.pdf",
               "publisher": "U.S. Citizenship and Immigration Services",
-              "date": "2021-01-31",
+              "date": "2024-03-05",
               "secondary": false
             }
           ],
           "uncertainty": {
-            "verdict": "probable",
-            "note": "The figures are from memory; the USCIS page needs JavaScript. The direction is not in doubt."
+            "verdict": "clear",
+            "note": null
           }
         }
       },
@@ -43206,11 +43395,18 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "publisher": "Federal Register",
               "date": "2017-03-06",
               "secondary": false
+            },
+            {
+              "what": "NPR, \"A man who killed 8 bicyclists in Manhattan is convicted and may face the death penalty\" (New York truck attack of 31 October 2017)",
+              "url": "https://www.npr.org/2023/01/27/1152043983/new-york-bike-path-terrorist-truck-attack-sayfullo-saipov-guilty",
+              "publisher": "NPR",
+              "date": "2023-01-27",
+              "secondary": true
             }
           ],
           "uncertainty": {
             "verdict": "clear",
-            "note": "The New York attack is cited from memory; the attacker was convicted of terrorism-related murder in 2023."
+            "note": null
           }
         }
       },
@@ -44043,29 +44239,29 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-16",
-          "summary": "Both caseloads were lower at the end of the term. SNAP served about 42.6 million people in January 2017 and about 41.4 million in November 2020, after a pandemic rise from 37 million. TANF recipients fell from about 2.7 million to about 2.1 million.",
+          "asOf": "2026-11-30",
+          "summary": "Both caseloads were lower at the end of the term. SNAP served 42.72 million people in January 2017 and 41.34 million in December 2020, after a pandemic rise from a low of 36.87 million in February 2020. Recipients of TANF and related state-funded cash aid averaged 3.52 million in 2017 and 2.76 million in 2020.",
           "attempt": null,
-          "review": "SNAP and TANF recipients, January 2017 vs December 2020 (USDA FNS, HHS ACF; partly from memory).",
+          "review": null,
           "evidence": [
             {
-              "what": "USDA FNS, SNAP Data Tables (national persons participating, monthly)",
-              "url": "https://www.fns.usda.gov/pd/supplemental-nutrition-assistance-program-snap",
+              "what": "USDA FNS, SNAP Data Tables, FY1969-current (US Summary sheets for FY2017, FY2020 and FY2021; persons participating, monthly)",
+              "url": "https://www.fns.usda.gov/sites/default/files/resource-files/snap-zip-fy69tocurrent-11.zip",
               "publisher": "USDA Food and Nutrition Service",
-              "date": "2021-04-09",
+              "date": "2024-03-08",
               "secondary": false
             },
             {
-              "what": "HHS ACF, TANF caseload data 2017 and 2020",
-              "url": "https://www.acf.hhs.gov/ofa/data/tanf-caseload-data-2020",
-              "publisher": "U.S. Department of Health and Human Services",
-              "date": "2021-06-01",
-              "secondary": false
+              "what": "CRS RL32760, The TANF Block Grant, Responses to Frequently Asked Questions, Table A-1 (TANF and SSP-MOE families and recipients, by year)",
+              "url": "https://www.everycrsreport.com/files/2023-11-29_RL32760_a97d9f39a60da70162cc6b8979ed4bed5e8690b9.html",
+              "publisher": "Congressional Research Service (via EveryCRSReport)",
+              "date": "2023-11-29",
+              "secondary": true
             }
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "The monthly figures are from memory and a news report (FNS and ACF pages block scripts). The SNAP margin is small; SNAP rose again in 2021."
+            "note": "The SNAP margin is small (about 1.4 million), and SNAP rose again in 2021. The cash-aid figures are yearly averages that include state-funded aid, not TANF alone for January 2017 and December 2020."
           }
         }
       },
@@ -45679,11 +45875,25 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "broken",
-          "asOf": "2026-11-16",
-          "summary": "No $20 billion programme for state sentencing reform was enacted, and no bill for one passed either chamber.",
-          "attempt": "none",
-          "review": "Any budget request FY2022-FY2025 for a state sentencing-reform fund (none, from memory).",
+          "asOf": "2026-11-30",
+          "summary": "No $20 billion programme for state sentencing reform was enacted, and no bill for one passed either chamber. The FY2024 and FY2025 budgets asked for a ten-year Accelerating Justice System Reform programme for states ($300 million in the first year and $14.7 billion over the following nine) to reduce unnecessary incarceration; Congress did not fund it.",
+          "attempt": "initiated",
+          "review": null,
           "evidence": [
+            {
+              "what": "Budget of the U.S. Government, Fiscal Year 2024 (Accelerating Justice System Reform, $300 million and $14.7 billion over nine years)",
+              "url": "https://www.govinfo.gov/content/pkg/BUDGET-2024-BUD/pdf/BUDGET-2024-BUD.pdf",
+              "publisher": "Office of Management and Budget (via govinfo)",
+              "date": "2023-03-09",
+              "secondary": false
+            },
+            {
+              "what": "Office of Justice Programs, FY2025 Budget Request Overview (Accelerating Justice System Reform)",
+              "url": "https://www.ojp.gov/sites/ojp/files/media/document/ojpfy25budgetrequestoverview.pdf",
+              "publisher": "U.S. Department of Justice, Office of Justice Programs",
+              "date": "2024-03-11",
+              "secondary": false
+            },
             {
               "what": "Consolidated Appropriations Act, 2024 (Public Law 118-42), Department of Justice state and local grants (no such programme)",
               "url": "https://www.govinfo.gov/app/details/PLAW-118publ42",
@@ -45693,8 +45903,8 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             }
           ],
           "uncertainty": {
-            "verdict": "probable",
-            "note": "The absence of a budget request for the programme is from memory."
+            "verdict": "clear",
+            "note": null
           }
         }
       },
@@ -46470,10 +46680,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-16",
+          "asOf": "2026-11-30",
           "summary": "Biden ordered national guidance for both. OSHA issued workplace guidance on 29 January 2021 and a binding standard for health care in June 2021; the CDC issued its operational strategy for reopening K-12 schools on 12 February 2021.",
           "attempt": null,
-          "review": "Dates of the OSHA workplace guidance (29 January 2021) and CDC school strategy (12 February 2021) (from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "Executive Order 13999, Protecting Worker Health and Safety (OSHA guidance within two weeks)",
@@ -46495,11 +46705,25 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "publisher": "Federal Register",
               "date": "2021-06-21",
               "secondary": false
+            },
+            {
+              "what": "OSHA national news release, \"US Department of Labor issues stronger workplace guidance on coronavirus\"",
+              "url": "https://www.osha.gov/news/newsreleases/osha-national-news-release/20210129",
+              "publisher": "U.S. Department of Labor",
+              "date": "2021-01-29",
+              "secondary": false
+            },
+            {
+              "what": "CDC press release on the updated K-12 Operational Strategy (\"Since release of the Operational Strategy on February 12, 2021\")",
+              "url": "https://archive.cdc.gov/www_cdc_gov/media/releases/2021/p0319-new-evidence-classroom-physical-distance.html",
+              "publisher": "Centers for Disease Control and Prevention",
+              "date": "2021-03-19",
+              "secondary": false
             }
           ],
           "uncertainty": {
-            "verdict": "probable",
-            "note": "The dates of the OSHA guidance and the CDC school strategy are from memory (the agency pages block scripts)."
+            "verdict": "clear",
+            "note": null
           }
         }
       },
@@ -47597,16 +47821,23 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "broken",
-          "asOf": "2026-11-16",
-          "summary": "No public insurance option was created. No bill for one passed either chamber, and the administration sent no legislative proposal for one.",
+          "asOf": "2026-11-30",
+          "summary": "No public insurance option was created, and no bill for one passed either chamber. The FY2022 budget said the President supported a public option on the ACA marketplaces, and a premium-free federal public option in states that had not expanded Medicaid, but set out no legislative proposal.",
           "attempt": "none",
-          "review": "The FY2022 budget text on the public option (from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "Inflation Reduction Act of 2022 (Public Law 117-169), the term's main health law (extends marketplace subsidies, no public option)",
               "url": "https://www.govinfo.gov/app/details/PLAW-117publ169",
               "publisher": "govinfo (U.S. Government Publishing Office)",
               "date": "2022-08-16",
+              "secondary": false
+            },
+            {
+              "what": "Budget of the U.S. Government, Fiscal Year 2022 (\"Creating Additional Public Coverage Options\")",
+              "url": "https://www.govinfo.gov/content/pkg/BUDGET-2022-BUD/pdf/BUDGET-2022-BUD.pdf",
+              "publisher": "Office of Management and Budget (via govinfo)",
+              "date": "2021-05-28",
               "secondary": false
             }
           ],
@@ -48242,10 +48473,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-16",
-          "summary": "The broad cancellation plan was struck down in June 2023, but by January 2025 the administration had cancelled about $180 billion of federal student debt for about 5 million borrowers, mostly through fixes to Public Service Loan Forgiveness, income-driven repayment and disability discharge.",
+          "asOf": "2026-11-30",
+          "summary": "The broad cancellation plan was struck down in June 2023, but by 16 January 2025 the administration had approved $188.8 billion of federal student debt relief for 5.3 million borrowers, mostly through Public Service Loan Forgiveness ($78.5 billion), income-driven repayment ($57.1 billion), borrower defense and closed schools ($34.5 billion) and disability discharge ($18.7 billion).",
           "attempt": null,
-          "review": "Total federal student debt discharged by January 2025 (about $180 billion, 5 million borrowers; from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "Biden v. Nebraska, 600 U.S. 477 (2023)",
@@ -48260,11 +48491,25 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "publisher": "Federal Register",
               "date": "2023-07-10",
               "secondary": false
+            },
+            {
+              "what": "Department of Education, \"Biden-Harris Administration Announces Final Student Loan Forgiveness and Borrower Assistance Actions\" (copy hosted by EdNC)",
+              "url": "https://www.ednc.org/wp-content/uploads/2025/04/January-16-PR-Cardona-MR.pdf",
+              "publisher": "U.S. Department of Education",
+              "date": "2025-01-16",
+              "secondary": false
+            },
+            {
+              "what": "Statement on Federal Student Loan Debt Relief Efforts (DCPD-202500049)",
+              "url": "https://www.govinfo.gov/content/pkg/DCPD-202500049/html/DCPD-202500049.htm",
+              "publisher": "govinfo (U.S. Government Publishing Office)",
+              "date": "2025-01-13",
+              "secondary": false
             }
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "The total and borrower count are from memory (ed.gov blocks scripts). The SAVE plan was blocked by courts from mid-2024."
+            "note": "The totals are the Department's own count of approved relief. The SAVE plan was blocked by courts from mid-2024."
           }
         }
       },
@@ -48589,10 +48834,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "partly",
-          "asOf": "2026-11-16",
-          "summary": "Biden ordered DACA preserved on day one, and a 2022 rule wrote it into regulation. Existing recipients kept renewing their status, but a federal court has barred approval of new applications since July 2021.",
+          "asOf": "2026-11-30",
+          "summary": "Biden ordered DACA preserved on day one, and a 2022 rule wrote it into regulation. Existing recipients kept renewing their status, but a federal court barred approval of new applications from July 2021, and the bar was still in force at the end of the term.",
           "attempt": null,
-          "review": "Whether the court bar on new DACA approvals was still in force in January 2025.",
+          "review": null,
           "evidence": [
             {
               "what": "Memorandum, Preserving and Fortifying Deferred Action for Childhood Arrivals (DACA), 86 FR 7053",
@@ -48607,11 +48852,18 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "publisher": "Federal Register",
               "date": "2022-08-30",
               "secondary": false
+            },
+            {
+              "what": "USCIS, Consideration of Deferred Action for Childhood Arrivals (DACA) (court-ordered bar on granting initial requests; 17 January 2025 update)",
+              "url": "https://www.uscis.gov/DACA",
+              "publisher": "U.S. Citizenship and Immigration Services",
+              "date": "2025-01-24",
+              "secondary": false
             }
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "The court order on new applications is from memory. A reader who counts only people already in DACA would call this kept."
+            "note": "A reader who counts only people already in DACA would call this kept."
           }
         }
       },
@@ -49540,10 +49792,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-16",
-          "summary": "The 2021 infrastructure law set aside $7.5 billion for public EV charging, $5 billion of it for chargers along highway corridors, enough by the administration's estimate for far more than 50,000. By the deadline only a few hundred chargers paid for by the highway programme were open.",
+          "asOf": "2026-11-30",
+          "summary": "The 2021 infrastructure law set aside $7.5 billion for public EV charging, $5 billion of it for chargers along highway corridors. Little of it was spent by the deadline. States had awarded or obligated $527 million of the highway money by 6 February 2025, and about 57 stations it paid for were open in 15 states by 10 February 2025.",
           "attempt": null,
-          "review": "NEVI-funded charging ports open by January 2025 (a few hundred, from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "Infrastructure Investment and Jobs Act (Public Law 117-58), Division J, Title VIII (National Electric Vehicle Infrastructure Formula Program) and sec. 11401 (Charging and Fueling Infrastructure grants)",
@@ -49551,11 +49803,18 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "publisher": "govinfo (U.S. Government Publishing Office)",
               "date": "2021-11-15",
               "secondary": false
+            },
+            {
+              "what": "CRS Insight IN12556, Status of Federal Implementation of EV Charging Infrastructure (NEVI awards and stations open, February 2025)",
+              "url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12556/IN12556.3.pdf",
+              "publisher": "Congressional Research Service",
+              "date": "2025-05-30",
+              "secondary": false
             }
           ],
           "uncertainty": {
             "verdict": "contested",
-            "note": "The criterion is funding, which was enacted. A reader who counts chargers actually built by the deadline would call this broken; the open-charger count is from memory."
+            "note": "The verdict reads \"funds\" as money enacted for highway chargers. Whether $5 billion is enough for 50,000 stations depends on station size and cost, and no official estimate ties it to that number. A reader who counts stations built or paid for by the deadline (about 57) would call this broken."
           }
         }
       },
@@ -49609,10 +49868,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "indeterminate",
-          "asOf": "2026-11-16",
-          "summary": "No record counts retrofitted buildings. The 2021 and 2022 laws funded efficiency upgrades through grants, tax deductions and rebates, but no federal count of buildings upgraded in the term exists.",
+          "asOf": "2026-11-30",
+          "summary": "No record counts retrofitted buildings. The 2021 and 2022 laws funded efficiency upgrades through grants, tax deductions and rebates, but no federal count of buildings upgraded in the term exists; the commercial-buildings deduction has no IRS form of its own, so even its use is not counted.",
           "attempt": null,
-          "review": "Buildings retrofitted 2021-2024 (IRS and DOE counts).",
+          "review": null,
           "evidence": [
             {
               "what": "Inflation Reduction Act of 2022 (Public Law 117-169), sec. 13303 (energy-efficient commercial buildings deduction) and sec. 50121-50122 (home energy rebates)",
@@ -49620,6 +49879,13 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "publisher": "govinfo (U.S. Government Publishing Office)",
               "date": "2022-08-16",
               "secondary": false
+            },
+            {
+              "what": "ACEEE Summer Study paper, Market Transformation Through Expanded Impact of 179D Tax Deduction (\"there are no specific 179D forms or IRS records tied to this deduction\")",
+              "url": "https://www.aceee.org/wp-content/uploads/2026/10/market-transformation-through-expanded-impact-of-179d.pdf",
+              "publisher": "American Council for an Energy-Efficient Economy",
+              "date": "2026-10-01",
+              "secondary": true
             }
           ],
           "uncertainty": {
@@ -49678,10 +49944,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "indeterminate",
-          "asOf": "2026-11-16",
-          "summary": "No record counts homes retrofitted to leak less energy. The Weatherization Assistance Program does a few tens of thousands of homes a year. Millions of households claimed the home-improvement tax credit for 2023, but the credit also covers equipment such as heat pumps, so the claims do not count weatherized homes.",
+          "asOf": "2026-11-30",
+          "summary": "No record counts homes retrofitted to leak less energy. The Weatherization Assistance Program weatherized 32,338 homes with DOE funds in FY2021, 29,733 in FY2022 and 23,630 in FY2023 (still being reported). For tax year 2023, 2,338,430 returns claimed the home-improvement credit, among them 669,440 for insulation, 694,450 for windows and skylights and 400,070 for doors; the categories overlap, so they give somewhere between about 0.7 and 1.8 million homes, and no figure for 2024 is published.",
           "attempt": null,
-          "review": "Homes retrofitted 2021-2024 (IRS 25C claims; DOE weatherization counts).",
+          "review": null,
           "evidence": [
             {
               "what": "Infrastructure Investment and Jobs Act (Public Law 117-58), sec. 40551 (Weatherization Assistance Program, $3.5 billion)",
@@ -49696,11 +49962,25 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "publisher": "govinfo (U.S. Government Publishing Office)",
               "date": "2022-08-16",
               "secondary": false
+            },
+            {
+              "what": "IRS, Treasury and IRS release Inflation Reduction Act clean energy statistics (tax year 2023 home improvement credit claims by type)",
+              "url": "https://www.irs.gov/newsroom/department-of-treasury-and-irs-release-inflation-reduction-act-clean-energy-statistics",
+              "publisher": "Internal Revenue Service",
+              "date": "2024-08-07",
+              "secondary": false
+            },
+            {
+              "what": "DOE, Weatherization Assistance Program Briefing Book, Table 1 (units weatherized with DOE funds by program year)",
+              "url": "https://www.energy.gov/sites/default/files/2024-11/wap-briefing-book_102024.pdf",
+              "publisher": "U.S. Department of Energy",
+              "date": "2024-10-01",
+              "secondary": false
             }
           ],
           "uncertainty": {
             "verdict": "contested",
-            "note": "Missing evidence. A reader who counts every credit claim as a retrofit could call this kept; one who counts only weatherization would call it broken."
+            "note": "Missing evidence. A reader who counts every insulation, window or door claim over 2022-2024 as a retrofit could reach 2 million and call this kept; one who counts only weatherization would call it broken."
           }
         }
       },
@@ -51408,8 +51688,8 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "pending",
-          "asOf": "2026-11-19",
-          "summary": "Orders on 20 January 2025 suspended entry at the southern border and ended routine release. Border Patrol apprehensions at the southwest border fell from about 47,000 in December 2024 to about 8,000 in February 2025, the lowest monthly count on record, and have stayed near that level. Judged on the last full month before the end of the term.",
+          "asOf": "2026-11-30",
+          "summary": "Orders on 20 January 2025 suspended entry at the southern border and ended routine release. Border Patrol apprehensions at the southwest border fell from 47,316 in December 2024 to 8,347 in February 2025, the lowest monthly count on record, and have stayed near that level (8,288 in October 2026). Judged on the last full month before the end of the term.",
           "attempt": null,
           "review": null,
           "evidence": [
@@ -51421,16 +51701,30 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "secondary": false
             },
             {
-              "what": "CBP, Southwest Land Border Encounters (monthly Border Patrol apprehensions)",
-              "url": "https://www.cbp.gov/newsroom/stats/southwest-land-border-encounters",
+              "what": "CBP, \"CBP Releases February 2025 Monthly Update\" (8,347 southwest border apprehensions between ports)",
+              "url": "https://www.cbp.gov/newsroom/national-media-release/cbp-releases-february-2025-monthly-update",
               "publisher": "U.S. Customs and Border Protection",
+              "date": "2025-03-12",
+              "secondary": false
+            },
+            {
+              "what": "House Homeland Security Committee, October FY26 Border Brief (December 2024 apprehensions)",
+              "url": "https://homeland.house.gov/wp-content/uploads/2025/12/Oct-FY26-Border-Brief.pdf",
+              "publisher": "House Committee on Homeland Security",
+              "date": "2025-12-01",
+              "secondary": true
+            },
+            {
+              "what": "DHS, \"Under President Trump and Secretary Mullin, CBP's Nationwide Encounters in October Were the Lowest Ever to Start a Fiscal Year\"",
+              "url": "https://www.dhs.gov/news/2026/11/16/under-president-trump-and-secretary-mullin-cbps-nationwide-encounters-october-were",
+              "publisher": "U.S. Department of Homeland Security",
               "date": "2026-11-16",
               "secondary": false
             }
           ],
           "uncertainty": {
-            "verdict": "probable",
-            "note": "The monthly figures are from memory (cbp.gov blocks scripts) and must be read from CBP when the verdict is settled."
+            "verdict": "clear",
+            "note": null
           }
         }
       },
@@ -52726,8 +53020,8 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "pending",
-          "asOf": "2026-11-16",
-          "summary": "The 2025 tax and spending law funded new border barrier construction, which is under way. No report yet shows the planned barrier finished.",
+          "asOf": "2026-11-30",
+          "summary": "The 2025 tax and spending law funded new border barrier construction. By 25 November 2026, CBP counted 97.5 miles of new primary wall completed, 383.0 under construction and 140.1 awarded, of 620 planned, plus 5.8 miles built by the military; with replacement, secondary and waterborne barrier, 386.9 miles had been completed since January 2025.",
           "attempt": null,
           "review": null,
           "evidence": [
@@ -52739,16 +53033,16 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "secondary": false
             },
             {
-              "what": "CBP, border wall status",
-              "url": "https://www.cbp.gov/border-security/along-us-borders/border-wall-system",
+              "what": "CBP, Smart Wall (status table by barrier type)",
+              "url": "https://www.cbp.gov/border-security/along-us-borders/smart-wall-map",
               "publisher": "U.S. Customs and Border Protection",
-              "date": "2026-11-16",
+              "date": "2026-11-25",
               "secondary": false
             }
           ],
           "uncertainty": {
-            "verdict": "probable",
-            "note": "CBP's status page could not be read by script."
+            "verdict": "clear",
+            "note": null
           }
         }
       },
@@ -54405,10 +54699,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-16",
-          "summary": "Executive Order 14165 directed DHS to resume the Migrant Protection Protocols, and DHS announced their reinstatement on 21 January 2025. It published an environmental assessment for the programme in April 2025.",
+          "asOf": "2026-11-30",
+          "summary": "Executive Order 14165 directed DHS to resume the Migrant Protection Protocols, and DHS announced their reinstatement on 21 January 2025. It published an environmental assessment for the programme in April 2025. DHS has published no count of people returned under it, and a policy tracker reported in August 2026 that few if any people were being enrolled.",
           "attempt": null,
-          "review": "DHS reinstatement announcement of 21 January 2025, and how many people were returned under it.",
+          "review": null,
           "evidence": [
             {
               "what": "Executive Order 14165, Securing Our Borders, sec. 7(a)",
@@ -54418,16 +54712,30 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "secondary": false
             },
             {
+              "what": "DHS, \"DHS Reinstates Migrant Protection Protocols, Allowing Officials to Return Applicants to Neighboring Countries\"",
+              "url": "https://www.dhs.gov/news/2025/01/21/dhs-reinstates-migrant-protection-protocols",
+              "publisher": "U.S. Department of Homeland Security",
+              "date": "2025-01-21",
+              "secondary": false
+            },
+            {
               "what": "DHS, Notice of Availability of a Draft Programmatic Environmental Assessment for actions related to the Migrant Protection Protocols",
               "url": "https://www.federalregister.gov/d/2025-06816",
               "publisher": "Federal Register",
               "date": "2025-04-25",
               "secondary": false
+            },
+            {
+              "what": "Immigration Policy Tracking Project, Border Restrictions and Court Orders",
+              "url": "https://immpolicytracking.org/analyses/border-restrictions-and-court-orders/",
+              "publisher": "Immigration Policy Tracking Project",
+              "date": "2026-08-24",
+              "secondary": true
             }
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "DHS's reinstatement announcement (dhs.gov) could not be read by script. How many people were actually returned to Mexico under it is not checked; the verdict counts the reinstatement."
+            "note": "The criterion counts the reinstatement, which is clear. The programme appears to be little used, and a court order bars it for some asylum seekers; a reader who expects people to be returned in numbers would call this partly."
           }
         }
       },
@@ -54521,11 +54829,18 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "pending",
-          "asOf": "2026-11-16",
-          "summary": "Removals have risen, but no official count shows millions of removals so far. The term runs to January 2029.",
+          "asOf": "2026-11-30",
+          "summary": "ICE reports 442,640 deportations in FY2025 and 483,200 in FY2026, each a record, about 0.93 million in two years. DHS says nearly 1.2 million people had been deported by October 2026. That is not yet millions; the term runs to January 2029.",
           "attempt": null,
           "review": null,
           "evidence": [
+            {
+              "what": "DHS, \"ICE Breaks Records in Fiscal Year 2026, With Most Arrests and Deportations in Agency's History\"",
+              "url": "https://www.dhs.gov/news/2026/11/12/ice-breaks-records-fiscal-year-2026-most-arrests-and-deportations-agencys-history",
+              "publisher": "U.S. Department of Homeland Security",
+              "date": "2026-11-12",
+              "secondary": false
+            },
             {
               "what": "DHS Office of Homeland Security Statistics, immigration enforcement and removals data",
               "url": "https://ohss.dhs.gov/topics/immigration/immigration-enforcement",
@@ -54536,7 +54851,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "The official removals tables could not be read by script."
+            "note": "The counts are from DHS announcements, not yet from the statistical yearbook, and \"deportations\" may include more than formal removals."
           }
         }
       },
@@ -54989,22 +55304,29 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "pending",
-          "asOf": "2026-11-16",
-          "summary": "Navy frigates have continued under construction at the Marinette, Wisconsin shipyard. In late 2025 the Navy cut the frigate programme back to the first ships.",
+          "asOf": "2026-11-30",
+          "summary": "Two Navy frigates remain under construction at the Marinette, Wisconsin shipyard. On 25 November 2025 the Navy cancelled the last four ships of the class, which had not been started, and put the first two under review. In April 2026 the yard received a $30 million contract toward four Medium Landing Ships, mostly to be worked on in Marinette and De Pere, Wisconsin. No ship has been delivered.",
           "attempt": null,
-          "review": "The November 2025 frigate cutback and the Marinette build status (Navy; from memory).",
+          "review": null,
           "evidence": [
             {
-              "what": "Naval Sea Systems Command, Constellation-class frigate programme",
-              "url": "https://www.navsea.navy.mil/Home/Team-Ships/PEO-Ships/Constellation-Class-Frigate/",
-              "publisher": "U.S. Navy",
-              "date": "2026-11-16",
-              "secondary": false
+              "what": "Military Times, \"US Navy nixes Constellation frigate program after two ships half-built\" (quoting the Navy's statement)",
+              "url": "https://www.militarytimes.com/naval/2025/11/26/us-navy-nixes-constellation-frigate-program-after-two-ships-half-built/",
+              "publisher": "Military Times",
+              "date": "2025-11-26",
+              "secondary": true
+            },
+            {
+              "what": "Seapower, \"Navy Awards Marinette Marine $30 million Contract toward Medium Landing Ships\" (quoting the Defense Department contract announcement)",
+              "url": "https://seapowermagazine.org/navy-awards-marinette-marine-30-million-contract-toward-medium-landing-ships/",
+              "publisher": "Seapower",
+              "date": "2026-04-15",
+              "secondary": true
             }
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "The cutback is from memory (Navy sites block scripts)."
+            "note": "The Navy's own statement and contract notice were read only as quoted in the trade press."
           }
         }
       },
@@ -56368,10 +56690,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-16",
-          "summary": "Executive Order 14165 ordered the end of catch-and-release on 20 January 2025. Border Patrol releases of apprehended crossers into the US fell to near zero in the months after.",
+          "asOf": "2026-11-30",
+          "summary": "Executive Order 14165 ordered the end of catch-and-release on 20 January 2025. Border Patrol released no apprehended crossers into the US in any month from May 2025 to October 2026, 18 months in a row.",
           "attempt": null,
-          "review": "Border Patrol releases into the US from February 2025 (CBP; near zero, from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "Executive Order 14165, Securing Our Borders, sec. 7",
@@ -56381,16 +56703,16 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "secondary": false
             },
             {
-              "what": "CBP monthly operational updates (Border Patrol releases)",
-              "url": "https://www.cbp.gov/newsroom/stats/southwest-land-border-encounters",
-              "publisher": "U.S. Customs and Border Protection",
+              "what": "DHS, \"Under President Trump and Secretary Mullin, CBP's Nationwide Encounters in October Were the Lowest Ever to Start a Fiscal Year\"",
+              "url": "https://www.dhs.gov/news/2026/11/16/under-president-trump-and-secretary-mullin-cbps-nationwide-encounters-october-were",
+              "publisher": "U.S. Department of Homeland Security",
               "date": "2026-11-16",
               "secondary": false
             }
           ],
           "uncertainty": {
             "verdict": "probable",
-            "note": "The release figures are from memory (cbp.gov blocks scripts)."
+            "note": "The monthly count is DHS's own, of Border Patrol releases; figures for February to April 2025 were not found."
           }
         }
       },
@@ -56444,10 +56766,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         },
         "verdict": {
           "verdict": "kept",
-          "asOf": "2026-11-16",
-          "summary": "Proclamation 10886 ordered the Secretary of Defense to deploy forces to the southern border. About 1,500 more active-duty troops were sent in the first week, and in April 2025 strips of the border were placed under military jurisdiction.",
+          "asOf": "2026-11-30",
+          "summary": "Proclamation 10886 ordered the Secretary of Defense to deploy forces to the southern border. On 22 January 2025 the Defense Department sent 1,500 more active-duty troops, on top of about 2,500 already there, and in April 2025 strips of the border were placed under military jurisdiction.",
           "attempt": null,
-          "review": "About 1,500 active-duty troops announced on 22 January 2025 (DoD; from memory).",
+          "review": null,
           "evidence": [
             {
               "what": "Proclamation 10886, sec. 3",
@@ -56457,16 +56779,16 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "secondary": false
             },
             {
-              "what": "Department of Defense announcement of additional active-duty troops to the southern border",
-              "url": "https://www.defense.gov/News/Releases/",
+              "what": "DoD News, \"DoD Orders 1,500 Troops, Additional Assets to Southern Border\" (copy on the Air Education and Training Command site)",
+              "url": "https://www.aetc.af.mil/News/Article-Display/Article/4039241/dod-orders-1500-troops-additional-assets-to-southern-border/",
               "publisher": "U.S. Department of Defense",
               "date": "2025-01-22",
               "secondary": false
             }
           ],
           "uncertainty": {
-            "verdict": "probable",
-            "note": "The troop numbers are from memory (defense.gov blocks scripts); the order itself is clear."
+            "verdict": "clear",
+            "note": null
           }
         }
       },

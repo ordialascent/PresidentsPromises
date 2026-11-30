@@ -106,8 +106,7 @@ verdicts:
 
   - promise: biden-2020-reopening-standards
     verdict: kept
-    review: 'Dates of the OSHA workplace guidance (29 January 2021) and CDC school strategy (12 February 2021) (from memory).'
-    as_of: 2026-11-16
+    as_of: 2026-11-30
     summary: Biden ordered national guidance for both. OSHA issued workplace guidance on 29 January 2021 and a binding standard for health care in June 2021; the CDC issued its operational strategy for reopening K-12 schools on 12 February 2021.
     evidence:
       - what: Executive Order 13999, Protecting Worker Health and Safety (OSHA guidance within two weeks)
@@ -122,9 +121,16 @@ verdicts:
         url: https://www.federalregister.gov/documents/2021/06/21/2021-12428/occupational-exposure-to-covid-19-emergency-temporary-standard
         publisher: Federal Register
         date: 2021-06-21
+      - what: OSHA national news release, "US Department of Labor issues stronger workplace guidance on coronavirus"
+        url: https://www.osha.gov/news/newsreleases/osha-national-news-release/20210129
+        publisher: U.S. Department of Labor
+        date: 2021-01-29
+      - what: CDC press release on the updated K-12 Operational Strategy ("Since release of the Operational Strategy on February 12, 2021")
+        url: https://archive.cdc.gov/www_cdc_gov/media/releases/2021/p0319-new-evidence-classroom-physical-distance.html
+        publisher: Centers for Disease Control and Prevention
+        date: 2021-03-19
     uncertainty:
-      verdict: probable
-      note: The dates of the OSHA guidance and the CDC school strategy are from memory (the agency pages block scripts).
+      verdict: clear
 
   - promise: biden-2020-schools-resources
     verdict: kept
@@ -305,15 +311,18 @@ verdicts:
 
   - promise: biden-2020-public-option
     verdict: broken
-    review: 'The FY2022 budget text on the public option (from memory).'
-    as_of: 2026-11-16
-    summary: No public insurance option was created. No bill for one passed either chamber, and the administration sent no legislative proposal for one.
+    as_of: 2026-11-30
+    summary: No public insurance option was created, and no bill for one passed either chamber. The FY2022 budget said the President supported a public option on the ACA marketplaces, and a premium-free federal public option in states that had not expanded Medicaid, but set out no legislative proposal.
     attempt: none
     evidence:
       - what: Inflation Reduction Act of 2022 (Public Law 117-169), the term's main health law (extends marketplace subsidies, no public option)
         url: https://www.govinfo.gov/app/details/PLAW-117publ169
         publisher: govinfo (U.S. Government Publishing Office)
         date: 2022-08-16
+      - what: Budget of the U.S. Government, Fiscal Year 2022 ("Creating Additional Public Coverage Options")
+        url: https://www.govinfo.gov/content/pkg/BUDGET-2022-BUD/pdf/BUDGET-2022-BUD.pdf
+        publisher: Office of Management and Budget (via govinfo)
+        date: 2021-05-28
     uncertainty:
       verdict: probable
       note: The FY2022 budget said the President supported a public option, without a legislative proposal. A reader who counts that statement would record the attempt as initiated.
@@ -428,9 +437,8 @@ verdicts:
 
   - promise: biden-2020-student-debt
     verdict: kept
-    review: 'Total federal student debt discharged by January 2025 (about $180 billion, 5 million borrowers; from memory).'
-    as_of: 2026-11-16
-    summary: The broad cancellation plan was struck down in June 2023, but by January 2025 the administration had cancelled about $180 billion of federal student debt for about 5 million borrowers, mostly through fixes to Public Service Loan Forgiveness, income-driven repayment and disability discharge.
+    as_of: 2026-11-30
+    summary: The broad cancellation plan was struck down in June 2023, but by 16 January 2025 the administration had approved $188.8 billion of federal student debt relief for 5.3 million borrowers, mostly through Public Service Loan Forgiveness ($78.5 billion), income-driven repayment ($57.1 billion), borrower defense and closed schools ($34.5 billion) and disability discharge ($18.7 billion).
     evidence:
       - what: Biden v. Nebraska, 600 U.S. 477 (2023)
         url: https://www.law.cornell.edu/supremecourt/text/22-506
@@ -440,9 +448,17 @@ verdicts:
         url: https://www.federalregister.gov/documents/2023/07/10/2023-14549/improving-income-driven-repayment-for-the-william-d-ford-federal-direct-loan-program-and-the-federal
         publisher: Federal Register
         date: 2023-07-10
+      - what: Department of Education, "Biden-Harris Administration Announces Final Student Loan Forgiveness and Borrower Assistance Actions" (copy hosted by EdNC)
+        url: https://www.ednc.org/wp-content/uploads/2025/04/January-16-PR-Cardona-MR.pdf
+        publisher: U.S. Department of Education
+        date: 2025-01-16
+      - what: Statement on Federal Student Loan Debt Relief Efforts (DCPD-202500049)
+        url: https://www.govinfo.gov/content/pkg/DCPD-202500049/html/DCPD-202500049.htm
+        publisher: govinfo (U.S. Government Publishing Office)
+        date: 2025-01-13
     uncertainty:
       verdict: probable
-      note: The total and borrower count are from memory (ed.gov blocks scripts). The SAVE plan was blocked by courts from mid-2024.
+      note: The totals are the Department's own count of approved relief. The SAVE plan was blocked by courts from mid-2024.
 
   - promise: biden-2020-child-care
     verdict: partly
@@ -493,9 +509,8 @@ verdicts:
 
   - promise: biden-2020-restore-daca
     verdict: partly
-    review: 'Whether the court bar on new DACA approvals was still in force in January 2025.'
-    as_of: 2026-11-16
-    summary: Biden ordered DACA preserved on day one, and a 2022 rule wrote it into regulation. Existing recipients kept renewing their status, but a federal court has barred approval of new applications since July 2021.
+    as_of: 2026-11-30
+    summary: Biden ordered DACA preserved on day one, and a 2022 rule wrote it into regulation. Existing recipients kept renewing their status, but a federal court barred approval of new applications from July 2021, and the bar was still in force at the end of the term.
     evidence:
       - what: Memorandum, Preserving and Fortifying Deferred Action for Childhood Arrivals (DACA), 86 FR 7053
         url: https://www.federalregister.gov/documents/2021/01/25/2021-01769/preserving-and-fortifying-deferred-action-for-childhood-arrivals-daca
@@ -505,9 +520,13 @@ verdicts:
         url: https://www.federalregister.gov/documents/2022/08/30/2022-18401/deferred-action-for-childhood-arrivals
         publisher: Federal Register
         date: 2022-08-30
+      - what: USCIS, Consideration of Deferred Action for Childhood Arrivals (DACA) (court-ordered bar on granting initial requests; 17 January 2025 update)
+        url: https://www.uscis.gov/DACA
+        publisher: U.S. Citizenship and Immigration Services
+        date: 2025-01-24
     uncertainty:
       verdict: probable
-      note: The court order on new applications is from memory. A reader who counts only people already in DACA would call this kept.
+      note: A reader who counts only people already in DACA would call this kept.
 
   - promise: biden-2020-dreamers-citizenship
     verdict: broken
@@ -567,37 +586,43 @@ verdicts:
 
   - promise: biden-2020-ev-charging-50k
     verdict: kept
-    review: 'NEVI-funded charging ports open by January 2025 (a few hundred, from memory).'
-    as_of: 2026-11-16
-    summary: The 2021 infrastructure law set aside $7.5 billion for public EV charging, $5 billion of it for chargers along highway corridors, enough by the administration's estimate for far more than 50,000. By the deadline only a few hundred chargers paid for by the highway programme were open.
+    as_of: 2026-11-30
+    summary: The 2021 infrastructure law set aside $7.5 billion for public EV charging, $5 billion of it for chargers along highway corridors. Little of it was spent by the deadline. States had awarded or obligated $527 million of the highway money by 6 February 2025, and about 57 stations it paid for were open in 15 states by 10 February 2025.
     evidence:
       - what: Infrastructure Investment and Jobs Act (Public Law 117-58), Division J, Title VIII (National Electric Vehicle Infrastructure Formula Program) and sec. 11401 (Charging and Fueling Infrastructure grants)
         url: https://www.govinfo.gov/app/details/PLAW-117publ58
         publisher: govinfo (U.S. Government Publishing Office)
         date: 2021-11-15
+      - what: CRS Insight IN12556, Status of Federal Implementation of EV Charging Infrastructure (NEVI awards and stations open, February 2025)
+        url: https://www.congress.gov/crs_external_products/IN/PDF/IN12556/IN12556.3.pdf
+        publisher: Congressional Research Service
+        date: 2025-05-30
     uncertainty:
       verdict: contested
-      note: The criterion is funding, which was enacted. A reader who counts chargers actually built by the deadline would call this broken; the open-charger count is from memory.
+      note: The verdict reads "funds" as money enacted for highway chargers. Whether $5 billion is enough for 50,000 stations depends on station size and cost, and no official estimate ties it to that number. A reader who counts stations built or paid for by the deadline (about 57) would call this broken.
 
   - promise: biden-2020-retrofit-buildings
     verdict: indeterminate
-    review: 'Buildings retrofitted 2021-2024 (IRS and DOE counts).'
-    as_of: 2026-11-16
-    summary: No record counts retrofitted buildings. The 2021 and 2022 laws funded efficiency upgrades through grants, tax deductions and rebates, but no federal count of buildings upgraded in the term exists.
+    as_of: 2026-11-30
+    summary: No record counts retrofitted buildings. The 2021 and 2022 laws funded efficiency upgrades through grants, tax deductions and rebates, but no federal count of buildings upgraded in the term exists; the commercial-buildings deduction has no IRS form of its own, so even its use is not counted.
     evidence:
       - what: Inflation Reduction Act of 2022 (Public Law 117-169), sec. 13303 (energy-efficient commercial buildings deduction) and sec. 50121-50122 (home energy rebates)
         url: https://www.govinfo.gov/app/details/PLAW-117publ169
         publisher: govinfo (U.S. Government Publishing Office)
         date: 2022-08-16
+      - what: ACEEE Summer Study paper, Market Transformation Through Expanded Impact of 179D Tax Deduction ("there are no specific 179D forms or IRS records tied to this deduction")
+        url: https://www.aceee.org/wp-content/uploads/2026/10/market-transformation-through-expanded-impact-of-179d.pdf
+        publisher: American Council for an Energy-Efficient Economy
+        date: 2026-10-01
+        secondary: true
     uncertainty:
       verdict: contested
       note: Missing evidence. A reader who expects the programmes to report counts, and takes their silence as failure, would call this broken.
 
   - promise: biden-2020-retrofit-homes
     verdict: indeterminate
-    review: 'Homes retrofitted 2021-2024 (IRS 25C claims; DOE weatherization counts).'
-    as_of: 2026-11-16
-    summary: No record counts homes retrofitted to leak less energy. The Weatherization Assistance Program does a few tens of thousands of homes a year. Millions of households claimed the home-improvement tax credit for 2023, but the credit also covers equipment such as heat pumps, so the claims do not count weatherized homes.
+    as_of: 2026-11-30
+    summary: No record counts homes retrofitted to leak less energy. The Weatherization Assistance Program weatherized 32,338 homes with DOE funds in FY2021, 29,733 in FY2022 and 23,630 in FY2023 (still being reported). For tax year 2023, 2,338,430 returns claimed the home-improvement credit, among them 669,440 for insulation, 694,450 for windows and skylights and 400,070 for doors; the categories overlap, so they give somewhere between about 0.7 and 1.8 million homes, and no figure for 2024 is published.
     evidence:
       - what: Infrastructure Investment and Jobs Act (Public Law 117-58), sec. 40551 (Weatherization Assistance Program, $3.5 billion)
         url: https://www.govinfo.gov/app/details/PLAW-117publ58
@@ -607,9 +632,17 @@ verdicts:
         url: https://www.govinfo.gov/app/details/PLAW-117publ169
         publisher: govinfo (U.S. Government Publishing Office)
         date: 2022-08-16
+      - what: IRS, Treasury and IRS release Inflation Reduction Act clean energy statistics (tax year 2023 home improvement credit claims by type)
+        url: https://www.irs.gov/newsroom/department-of-treasury-and-irs-release-inflation-reduction-act-clean-energy-statistics
+        publisher: Internal Revenue Service
+        date: 2024-08-07
+      - what: DOE, Weatherization Assistance Program Briefing Book, Table 1 (units weatherized with DOE funds by program year)
+        url: https://www.energy.gov/sites/default/files/2024-11/wap-briefing-book_102024.pdf
+        publisher: U.S. Department of Energy
+        date: 2024-10-01
     uncertainty:
       verdict: contested
-      note: Missing evidence. A reader who counts every credit claim as a retrofit could call this kept; one who counts only weatherization would call it broken.
+      note: Missing evidence. A reader who counts every insulation, window or door claim over 2022-2024 as a retrofit could reach 2 million and call this kept; one who counts only weatherization would call it broken.
 
   - promise: biden-2020-capture-fracking-emissions
     verdict: kept
@@ -642,18 +675,24 @@ verdicts:
 
   - promise: biden-2020-state-sentencing-fund
     verdict: broken
-    review: 'Any budget request FY2022-FY2025 for a state sentencing-reform fund (none, from memory).'
-    as_of: 2026-11-16
-    summary: No $20 billion programme for state sentencing reform was enacted, and no bill for one passed either chamber.
-    attempt: none
+    as_of: 2026-11-30
+    summary: No $20 billion programme for state sentencing reform was enacted, and no bill for one passed either chamber. The FY2024 and FY2025 budgets asked for a ten-year Accelerating Justice System Reform programme for states ($300 million in the first year and $14.7 billion over the following nine) to reduce unnecessary incarceration; Congress did not fund it.
+    attempt: initiated
     evidence:
+      - what: Budget of the U.S. Government, Fiscal Year 2024 (Accelerating Justice System Reform, $300 million and $14.7 billion over nine years)
+        url: https://www.govinfo.gov/content/pkg/BUDGET-2024-BUD/pdf/BUDGET-2024-BUD.pdf
+        publisher: Office of Management and Budget (via govinfo)
+        date: 2023-03-09
+      - what: Office of Justice Programs, FY2025 Budget Request Overview (Accelerating Justice System Reform)
+        url: https://www.ojp.gov/sites/ojp/files/media/document/ojpfy25budgetrequestoverview.pdf
+        publisher: U.S. Department of Justice, Office of Justice Programs
+        date: 2024-03-11
       - what: Consolidated Appropriations Act, 2024 (Public Law 118-42), Department of Justice state and local grants (no such programme)
         url: https://www.govinfo.gov/app/details/PLAW-118publ42
         publisher: govinfo (U.S. Government Publishing Office)
         date: 2024-03-09
     uncertainty:
-      verdict: probable
-      note: The absence of a budget request for the programme is from memory.
+      verdict: clear
 
   - promise: biden-2020-treatment-not-jail
     verdict: broken

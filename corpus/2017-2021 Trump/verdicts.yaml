@@ -11,13 +11,12 @@ verdicts:
 
   - promise: trump-2016-restore-law-and-order
     verdict: broken
-    review: 'Violent crime rate 2016 397.5 vs 2020 398.5 per 100,000 (FBI; from search snippets, margin 0.3%).'
-    as_of: 2026-11-16
+    as_of: 2026-11-30
     summary: The national violent crime rate was 397.5 per 100,000 in 2016 and 398.5 in 2020, the last full year of the term. It fell in 2017-2019 (to 380.8) and rose again in 2020.
     attempt: initiated
     evidence:
       - what: Congressional Research Service, "Violent Crime Trends, 1990-2021" (IF12281), FBI UCR rates for 2016, 2019 and 2020
-        url: https://crsreports.congress.gov/product/pdf/IF/IF12281
+        url: https://www.everycrsreport.com/files/2022-12-12_IF12281_0302cc1db057864c2dc0375a2952472644b4c63d.pdf
         publisher: Congressional Research Service
         date: 2022-12-12
         secondary: true
@@ -48,104 +47,123 @@ verdicts:
 
   - promise: trump-2016-end-catch-and-release
     verdict: partly
-    review: 'Family members released in FY2019; about 70,000 returned under MPP (DHS/CBP; from memory).'
-    as_of: 2026-11-16
-    summary: Release pending hearings was cut back but did not end. From 2019, about 70,000 asylum seekers were returned to Mexico to wait for their hearings, and from March 2020 most people caught at the border were expelled under a public-health order. In FY2019 several hundred thousand family members were still released into the country, and unaccompanied children kept being released to sponsors, as the law requires.
+    as_of: 2026-11-30
+    summary: Release pending hearings was cut back but did not end. From January 2019, about 68,000 asylum seekers were returned to Mexico to wait for their hearings, and from March 2020 most people caught at the border were expelled under a public-health order. In FY2019 ICE alone released about 200,000 family members from its custody, and Border Patrol released thousands more directly, and unaccompanied children kept being released to sponsors, as the law requires.
     evidence:
       - what: DHS, Migrant Protection Protocols (policy memorandum, 25 January 2019)
         url: https://www.dhs.gov/news/2019/01/24/migrant-protection-protocols
         publisher: U.S. Department of Homeland Security
         date: 2019-01-24
+      - what: DHS, Explanation of the Decision to Terminate the Migrant Protection Protocols (about 68,000 returned, January 2019 to January 2021)
+        url: https://www.dhs.gov/sites/default/files/2022-01/21_1029_mpp-termination-justification-memo-508_0.pdf
+        publisher: U.S. Department of Homeland Security
+        date: 2021-10-29
+      - what: ICE Enforcement and Removal Operations Report, Fiscal Year 2019 (about 200,000 family unit members released)
+        url: https://www.ice.gov/sites/default/files/documents/Document/2019/eroReportFY2019.pdf
+        publisher: U.S. Immigration and Customs Enforcement
+        date: 2019-12-11
       - what: CDC order suspending entry of certain persons (Title 42), 85 FR 17060
         url: https://www.federalregister.gov/documents/2020/03/26/2020-06327/notice-of-order-under-sections-362-and-365-of-the-public-health-service-act-suspending-introduction-of-certain-persons-from
         publisher: Federal Register
         date: 2020-03-26
     uncertainty:
       verdict: contested
-      note: The release counts are from memory (DHS and CBP pages block scripts). A reader who judges only the state at the deadline, when most crossers were expelled, could call this kept; one who counts the FY2019 releases could call it broken.
+      note: Border Patrol's own direct-release total for FY2019 is not published in the sources read. A reader who judges only the state at the deadline, when most crossers were expelled, could call this kept; one who counts the FY2019 releases could call it broken.
 
   - promise: trump-2016-illegal-crossings-down
     verdict: kept
-    review: 'Southwest Border Patrol apprehensions and expulsions FY2016 408,870 vs FY2020 400,651 (CBP; from memory).'
-    as_of: 2026-11-16
+    as_of: 2026-11-30
     summary: Border Patrol apprehensions and expulsions at the southwest border were 400,651 in FY2020, the last full fiscal year of the term, against 408,870 in FY2016. In between they peaked at 851,508 in FY2019.
     evidence:
-      - what: CBP, Southwest Land Border Encounters (U.S. Border Patrol, FY2016-FY2020)
-        url: https://www.cbp.gov/newsroom/stats/southwest-land-border-encounters
+      - what: CBP, U.S. Border Patrol Southwest Border Encounters FY2020 (total 400,651; Title 42 expulsions included from March 2020)
+        url: https://www.cbp.gov/newsroom/stats/sw-border-migration-fy2020
         publisher: U.S. Customs and Border Protection
         date: 2021-01-08
       - what: U.S. Border Patrol, Southwest Border Sectors, total apprehensions by fiscal year (FY1960-FY2020)
         url: https://www.cbp.gov/sites/default/files/assets/documents/2021-Aug/U.S.%20Border%20Patrol%20Fiscal%20Year%20Southwest%20Border%20Sector%20Apprehensions%20%28FY%201960%20-%20FY%202020%29_0.pdf
         publisher: U.S. Customs and Border Protection
         date: 2021-08-01
+      - what: DHS, 2020 Yearbook of Immigration Statistics, Table 35 (Border Patrol apprehensions by sector, FY2011-FY2020)
+        url: https://ohss.dhs.gov/topics/immigration/yearbook/2020/table35
+        publisher: U.S. Department of Homeland Security
+        date: 2022-02-22
     uncertainty:
       verdict: probable
-      note: The FY figures are from memory (CBP blocks scripts). The FY2020 fall is small and came with the pandemic; from March 2020 expulsions replaced arrests, and repeat crossings rose, so FY2020 counts events rather than people.
+      note: The FY2020 fall is small and came with the pandemic; from March 2020 expulsions replaced arrests, and repeat crossings rose, so FY2020 counts events rather than people.
 
   - promise: trump-2016-secure-border
-    verdict: indeterminate
-    review: 'Estimated unlawful entries FY2016 vs FY2020 (DHS Border Security Metrics Report).'
-    as_of: 2026-11-16
-    summary: DHS publishes an estimate of total unlawful entries (caught plus got-aways) in its Border Security Metrics Reports, but the FY2016 and FY2020 estimates could not be read for this verdict. Apprehensions alone fell slightly (see illegal-crossings-down).
+    verdict: broken
+    as_of: 2026-11-30
+    summary: DHS's model-based estimate of total successful unlawful entries between ports at the southwest border was about 200,000 in FY2020, above FY2016 (about 150,000, read from the report's chart). Detected got-aways rose from 106,030 to 135,593, and the estimated apprehension rate fell from 76.4% to 66.2%. In FY2019, before the pandemic, the apprehension rate had reached 89.5%.
+    attempt: initiated
     evidence:
-      - what: DHS Office of Immigration Statistics, Border Security Metrics Report (estimated unlawful entries between ports)
-        url: https://www.dhs.gov/immigration-statistics/border-security-metrics-report
+      - what: DHS Office of Immigration Statistics, Border Security Metrics Report FY2021 (2020 data), Table 1 (model-based apprehension rate), Table 2b (got-aways) and Figure 3 (estimated total successful unlawful entries, FY2000-2020)
+        url: https://ohss.dhs.gov/sites/default/files/2023-12/2022_0427_plcy_border_security_metrics_report_FY2021_%25282020_data%2529.pdf
         publisher: U.S. Department of Homeland Security
-        date: 2022-07-01
+        date: 2022-04-27
+      - what: Executive Order 13767, Border Security and Immigration Enforcement Improvements
+        url: https://www.federalregister.gov/executive-order/13767
+        publisher: Federal Register
+        date: 2017-01-25
     uncertainty:
       verdict: contested
-      note: Missing evidence, not conflict. To be settled once the DHS estimates for FY2016 and FY2020 are read.
+      note: The FY2016 total is read from a chart (the report gives no table), and the estimate rests on a model GAO says has not been re-assessed since 2016. FY2020 was a pandemic year with many repeat crossings under Title 42; judged at FY2019, the apprehension rate and the estimated total would show a more secure border than in FY2016, although got-aways were higher (150,090).
 
   - promise: trump-2016-visa-overstays
-    verdict: indeterminate
-    review: 'Suspected in-country overstay rate FY2016 vs FY2020, same visa classes (DHS Entry/Exit Overstay Reports).'
-    as_of: 2026-11-16
-    summary: DHS's overstay reports changed their coverage between FY2016 and FY2020, and in FY2020 travel collapsed with the pandemic. The FY2020 report gives a total overstay rate of 1.48%; a comparable FY2016 rate could not be read for this verdict.
+    verdict: broken
+    as_of: 2026-11-30
+    summary: The suspected in-country overstay rate for air and sea arrivals did not fall. At the end of FY2016 it was 1.25% (628,799 of 50,437,278 expected departures); at the end of FY2020 it was 1.27% (584,885 of 46,195,116). The total overstay rate was 1.47% and 1.48%. Both reports cover the same classes of admission.
+    attempt: initiated
     evidence:
-      - what: DHS, Fiscal Year 2020 Entry/Exit Overstay Report
-        url: https://www.dhs.gov/sites/default/files/2022-08/22_0802_plcy_fy20-entry-exit-overstay-report.pdf
-        publisher: U.S. Department of Homeland Security
-        date: 2021-09-30
-      - what: DHS, Fiscal Year 2016 Entry/Exit Overstay Report
+      - what: DHS, Entry/Exit Overstay Report, Fiscal Year 2016 (Executive Summary and section IV)
         url: https://www.dhs.gov/sites/default/files/publications/Entry%20and%20Exit%20Overstay%20Report%2C%20Fiscal%20Year%202016.pdf
         publisher: U.S. Department of Homeland Security
         date: 2017-05-22
+      - what: CBP, Fiscal Year 2020 Entry/Exit Overstay Report (Executive Summary and section IV; copy hosted by the Center for Immigration Studies)
+        url: https://www.cis.org/sites/default/files/2022-01/cbp_-_fy_2020_entry_exit_overstay_report.pdf
+        publisher: U.S. Customs and Border Protection
+        date: 2021-09-30
+      - what: Presidential Memorandum on Combating High Nonimmigrant Overstay Rates
+        url: https://trumpwhitehouse.archives.gov/presidential-actions/presidential-memorandum-combating-high-nonimmigrant-overstay-rates/
+        publisher: The White House (archived)
+        date: 2019-04-22
     uncertainty:
       verdict: contested
-      note: DHS pages block scripts; the FY2020 rate comes from search snippets. To be settled by comparing the suspected in-country rate for the same visa classes in both reports.
+      note: The change is 0.02 points, within what a method change could explain. The FY2020 report counts overstays by entry, the FY2016 report by individual. DHS calls FY2020 an anomaly because COVID-19 travel restrictions cut expected departures by 17%, which raises the rate. A reader who discounts FY2020 could call this indeterminate.
 
   - promise: trump-2016-deport-criminal-aliens
     verdict: partly
-    review: 'ICE removals of people with criminal convictions FY2016-FY2020 (from memory).'
-    as_of: 2026-11-16
-    summary: ICE removals of people with criminal convictions were about 139,000 in FY2016. They fell to about 128,000 in FY2017, rose above the FY2016 level in FY2018 (145,262) and FY2019 (about 150,000), and fell to about 104,000 in FY2020.
+    as_of: 2026-11-30
+    summary: ICE removals of people with criminal convictions were 138,669 in FY2016. They fell to 127,699 in FY2017, rose above the FY2016 level in FY2018 (145,262) and FY2019 (150,141), and fell to 103,762 in FY2020.
     evidence:
+      - what: ICE, Fiscal Year 2016 ICE Enforcement and Removal Operations Report
+        url: https://www.ice.gov/removal-statistics/2016
+        publisher: U.S. Immigration and Customs Enforcement
+        date: 2016-12-30
       - what: ICE Enforcement and Removal Operations Report, Fiscal Year 2019
         url: https://www.ice.gov/sites/default/files/documents/Document/2019/eroReportFY2019.pdf
         publisher: U.S. Immigration and Customs Enforcement
         date: 2019-12-11
       - what: ICE Enforcement and Removal Operations Report, Fiscal Year 2020
-        url: https://www.ice.gov/doclib/news/library/reports/annual-report/iceReportFY2020.pdf
+        url: https://www.ice.gov/doclib/news/library/reports/annual-report/eroReportFY2020.pdf
         publisher: U.S. Immigration and Customs Enforcement
         date: 2020-12-23
     uncertainty:
       verdict: contested
-      note: Counts are from memory (ICE blocks scripts). The criterion names no year. A reader who takes the best year would call this kept; one who takes the last full year (FY2020, the pandemic year) would call it broken.
+      note: The criterion names no year. A reader who takes the best year would call this kept; one who takes the last full year (FY2020, the pandemic year) would call it broken.
 
   - promise: trump-2016-speed-up-legal-immigration
     verdict: broken
-    review: 'Naturalization (N-400) median processing time FY2016 about 5.6 vs FY2020 about 8.6 months (USCIS; from memory).'
-    as_of: 2026-11-16
-    summary: Processing got slower. USCIS's median time for naturalization applications rose from about 5.6 months in FY2016 to about 8.6 months in FY2020, and green-card applications also took longer.
+    as_of: 2026-11-30
+    summary: Processing got slower. USCIS's median time for naturalization applications rose from 5.2 months in FY2016 to 9.1 months in FY2020, and for green-card applications from 6.1 to 9.3 months (family-based) and 5.5 to 8.8 months (employment-based). Non-premium temporary worker petitions were an exception, falling from 5.1 to 2.3 months.
     attempt: none
     evidence:
-      - what: USCIS, Historical National Median Processing Time for all USCIS offices (FY2016-FY2020)
-        url: https://egov.uscis.gov/processing-times/historic-pt
+      - what: USCIS, Historical Processing Times Trends FY2016-2024, Table 1 (median processing time by form)
+        url: https://www.uscis.gov/sites/default/files/document/fact-sheets/historical_pt_factsheet_fy16_to_fy24.pdf
         publisher: U.S. Citizenship and Immigration Services
-        date: 2021-01-31
+        date: 2024-03-05
     uncertainty:
-      verdict: probable
-      note: The figures are from memory; the USCIS page needs JavaScript. The direction is not in doubt.
+      verdict: clear
 
   - promise: trump-2016-stop-terrorism-at-home
     verdict: broken
@@ -161,9 +179,13 @@ verdicts:
         url: https://www.federalregister.gov/executive-order/13780
         publisher: Federal Register
         date: 2017-03-06
+      - what: NPR, "A man who killed 8 bicyclists in Manhattan is convicted and may face the death penalty" (New York truck attack of 31 October 2017)
+        url: https://www.npr.org/2023/01/27/1152043983/new-york-bike-path-terrorist-truck-attack-sayfullo-saipov-guilty
+        publisher: NPR
+        date: 2023-01-27
+        secondary: true
     uncertainty:
       verdict: clear
-      note: The New York attack is cited from memory; the attacker was convicted of terrorism-related murder in 2023.
 
   # ---- trade ------------------------------------------------------------------
 
@@ -420,12 +442,11 @@ verdicts:
 
   - promise: trump-2016-middle-income-tax-relief
     verdict: kept
-    review: 'Average 2018 tax cut for the middle quintile (TPC/JCT; about $900, from memory).'
-    as_of: 2026-11-16
-    summary: Under the Tax Cuts and Jobs Act, the middle fifth of households paid on average about $900 less federal tax in 2018, a cut of about 1.6% of after-tax income.
+    as_of: 2026-11-30
+    summary: Under the Tax Cuts and Jobs Act, the middle fifth of households paid on average $930 less federal tax in 2018 by the Tax Policy Center's estimate, a cut of 1.6% of after-tax income.
     evidence:
       - what: Tax Policy Center, Distributional Analysis of the Conference Agreement for the Tax Cuts and Jobs Act
-        url: https://www.taxpolicycenter.org/publications/distributional-analysis-conference-agreement-tax-cuts-and-jobs-act
+        url: https://www.taxpolicycenter.org/sites/default/files/publication/150816/2001641_distributional_analysis_of_the_conference_agreement_for_the_tax_cuts_and_jobs_act_0.pdf
         publisher: Urban-Brookings Tax Policy Center
         date: 2017-12-18
         secondary: true
@@ -435,13 +456,12 @@ verdicts:
         date: 2017-12-22
     uncertainty:
       verdict: probable
-      note: The criterion sets no size, so a modest average cut meets it. The JCT published comparable tables; the TPC figure is the most cited.
+      note: The criterion sets no size, so a modest average cut meets it. The JCT published comparable tables; the TPC figure is the most cited. It is a model estimate of the enacted law, made before it took effect.
 
   - promise: trump-2016-simplify-taxes
     verdict: kept
-    review: 'Share of returns itemizing, tax years 2017 and 2018 (IRS SOI; about 31% and 11%, from memory).'
-    as_of: 2026-11-16
-    summary: Both measures fell. With the larger standard deduction, the share of returns that itemize dropped from about 31% (2017) to about 11% (2018). The IRS's estimated average time to file a Form 1040 fell from 13 hours (2016 returns) to 12 hours (2020 returns); the estimated average cost rose from $210 to $230 in nominal terms, about flat after inflation.
+    as_of: 2026-11-30
+    summary: Both measures fell. With the larger standard deduction, the share of returns that itemize dropped from 30.6% (46.9 million of 152.9 million, 2017) to 11.4% (17.5 million of 153.8 million, 2018). The IRS's estimated average time to file a Form 1040 fell from 13 hours (2016 returns) to 12 hours (2020 returns); the estimated average cost rose from $210 to $230 in nominal terms, about flat after inflation.
     evidence:
       - what: IRS, 2016 Form 1040 Instructions, "Estimates of Taxpayer Burden"
         url: https://www.irs.gov/pub/irs-prior/i1040gi--2016.pdf
@@ -451,13 +471,17 @@ verdicts:
         url: https://www.irs.gov/pub/irs-prior/i1040gi--2020.pdf
         publisher: Internal Revenue Service
         date: 2021-01-01
-      - what: IRS Statistics of Income, individual returns by type of deduction (tax years 2017 and 2018)
-        url: https://www.irs.gov/statistics/soi-tax-stats-individual-statistical-tables-by-size-of-adjusted-gross-income
+      - what: IRS Statistics of Income, Table 1.2, tax year 2017 (all returns; returns with itemized deductions)
+        url: https://www.irs.gov/pub/irs-soi/17in12ms.xls
+        publisher: Internal Revenue Service
+        date: 2019-09-01
+      - what: IRS Statistics of Income, Table 1.2, tax year 2018 (all returns; returns with itemized deductions)
+        url: https://www.irs.gov/pub/irs-soi/18in12ms.xls
         publisher: Internal Revenue Service
         date: 2020-09-01
     uncertainty:
       verdict: probable
-      note: The itemizing shares are from memory. "Greatly simplified for everyone" asks more than the criterion; the time burden fell by one hour.
+      note: '"Greatly simplified for everyone" asks more than the criterion; the time burden fell by one hour.'
 
   - promise: trump-2016-end-regulation
     verdict: kept
@@ -474,21 +498,21 @@ verdicts:
 
   - promise: trump-2016-welfare-to-work
     verdict: kept
-    review: 'SNAP and TANF recipients, January 2017 vs December 2020 (USDA FNS, HHS ACF; partly from memory).'
-    as_of: 2026-11-16
-    summary: Both caseloads were lower at the end of the term. SNAP served about 42.6 million people in January 2017 and about 41.4 million in November 2020, after a pandemic rise from 37 million. TANF recipients fell from about 2.7 million to about 2.1 million.
+    as_of: 2026-11-30
+    summary: Both caseloads were lower at the end of the term. SNAP served 42.72 million people in January 2017 and 41.34 million in December 2020, after a pandemic rise from a low of 36.87 million in February 2020. Recipients of TANF and related state-funded cash aid averaged 3.52 million in 2017 and 2.76 million in 2020.
     evidence:
-      - what: USDA FNS, SNAP Data Tables (national persons participating, monthly)
-        url: https://www.fns.usda.gov/pd/supplemental-nutrition-assistance-program-snap
+      - what: USDA FNS, SNAP Data Tables, FY1969-current (US Summary sheets for FY2017, FY2020 and FY2021; persons participating, monthly)
+        url: https://www.fns.usda.gov/sites/default/files/resource-files/snap-zip-fy69tocurrent-11.zip
         publisher: USDA Food and Nutrition Service
-        date: 2021-04-09
-      - what: HHS ACF, TANF caseload data 2017 and 2020
-        url: https://www.acf.hhs.gov/ofa/data/tanf-caseload-data-2020
-        publisher: U.S. Department of Health and Human Services
-        date: 2021-06-01
+        date: 2024-03-08
+      - what: CRS RL32760, The TANF Block Grant, Responses to Frequently Asked Questions, Table A-1 (TANF and SSP-MOE families and recipients, by year)
+        url: https://www.everycrsreport.com/files/2023-11-29_RL32760_a97d9f39a60da70162cc6b8979ed4bed5e8690b9.html
+        publisher: Congressional Research Service (via EveryCRSReport)
+        date: 2023-11-29
+        secondary: true
     uncertainty:
       verdict: probable
-      note: The monthly figures are from memory and a news report (FNS and ACF pages block scripts). The SNAP margin is small; SNAP rose again in 2021.
+      note: The SNAP margin is small (about 1.4 million), and SNAP rose again in 2021. The cash-aid figures are yearly averages that include state-funded aid, not TANF alone for January 2017 and December 2020.
 
   - promise: trump-2016-repatriate-offshore
     verdict: broken
@@ -624,17 +648,20 @@ verdicts:
 
   - promise: trump-2016-allies-pay-fair-share
     verdict: kept
-    review: 'NATO Europe and Canada defence spending as % of GDP, 2016 vs 2020; Korea cost-sharing increase (from memory).'
-    as_of: 2026-11-16
-    summary: Defence spending by NATO's European members and Canada rose from about 1.4% of GDP in 2016 to about 1.8% in 2020. The cost-sharing agreement with South Korea renewed in 2019 raised its payment by 8.2%. The agreement with Japan was not renewed during the term.
+    as_of: 2026-11-30
+    summary: Defence spending by NATO's European members and Canada rose from 1.44% of GDP in 2016 to an estimated 1.73% in 2020, and rose 3.9% in real terms in 2020 alone. The cost-sharing agreement with South Korea renewed in 2019 raised its payment by 8.2%. The agreement with Japan was not renewed during the term.
     evidence:
       - what: NATO, Defence Expenditure of NATO Countries (2013-2020)
-        url: https://www.nato.int/cps/en/natohq/news_182242.htm
+        url: https://www.nato.int/content/dam/nato/legacy-wcm/media_pdf/2021/3/pdf/210316-pr-2020-30-en.pdf
         publisher: NATO
         date: 2021-03-16
+      - what: ROK Ministry of Foreign Affairs, press release on the 10th Special Measures Agreement (1.0389 trillion won for 2019, an 8.2 percent increase)
+        url: https://www.mofa.go.kr/eng/brd/m_5676/view.do?seq=320383
+        publisher: Ministry of Foreign Affairs, Republic of Korea
+        date: 2019-02-10
     uncertainty:
       verdict: probable
-      note: The 2020 share is partly due to the fall in GDP. The Korea figure is from memory. A reader who requires renewed agreements with every host country would call this partly.
+      note: The 2020 share is an estimate and partly due to the fall in GDP. A reader who requires renewed agreements with every host country would call this partly.
 
   - promise: trump-2016-eradicate-radical-islamic-terrorism
     verdict: broken
@@ -716,9 +743,13 @@ verdicts:
         url: https://www.supremecourt.gov/opinions/19pdf/18-280_ba7d.pdf
         publisher: Supreme Court of the United States
         date: 2020-04-27
+      - what: Rogers v. Grewal (18-824), order list of 15 June 2020 ("JUSTICE THOMAS, with whom JUSTICE KAVANAUGH joins as to all but Part II, dissenting from the denial of certiorari")
+        url: https://www.supremecourt.gov/orders/courtorders/061520zor_f2bh.pdf
+        publisher: Supreme Court of the United States
+        date: 2020-06-15
     uncertainty:
       verdict: probable
-      note: Barrett is judged only from later votes, which fall after the deadline. Kavanaugh also joined part of Justice Thomas's dissent from the June 2020 refusal to hear Rogers v. Grewal (from memory).
+      note: Barrett is judged only from later votes, which fall after the deadline. Kavanaugh also joined most of Justice Thomas's dissent from the June 2020 refusal to hear Rogers v. Grewal.
 
   - promise: trump-2016-buy-american-hire-american
     verdict: kept

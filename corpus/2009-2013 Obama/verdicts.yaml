@@ -124,16 +124,15 @@ verdicts:
 
   - promise: obama-2008-pay-for-every-dime
     verdict: partly
-    review: 'CBO scores: ARRA $787 billion added to deficits; ACA with reconciliation -$143 billion (from search snippets).'
-    as_of: 2026-11-16
+    as_of: 2026-11-30
     summary: The health law was offset (CBO estimated it, with the reconciliation act, would cut deficits by $143 billion over 2010-2019). The 2009 stimulus, which carried the tax cut, clean energy and school funding from the same speech, had no offsets and added an estimated $787 billion to deficits.
     evidence:
       - what: CBO cost estimate for the conference agreement on H.R. 1, the American Recovery and Reinvestment Act of 2009
-        url: https://www.cbo.gov/publication/41762
+        url: https://webarchive.library.unt.edu/web/20090423145453/http://www.cbo.gov/ftpdocs/99xx/doc9989/hr1conference.pdf
         publisher: Congressional Budget Office
         date: 2009-02-13
-      - what: CBO cost estimate for H.R. 3590 and the reconciliation proposal (net deficit reduction of $143 billion over 2010-2019)
-        url: https://www.cbo.gov/publication/25049
+      - what: CBO letter to Speaker Pelosi on H.R. 4872, the reconciliation act, with H.R. 3590 (net deficit reduction of $143 billion over 2010-2019)
+        url: https://www.cbo.gov/publication/21351
         publisher: Congressional Budget Office
         date: 2010-03-20
     uncertainty:
@@ -234,27 +233,29 @@ verdicts:
 
   - promise: obama-2008-renewables-150b
     verdict: indeterminate
-    review: 'Total federal renewable-energy support per year (EIA subsidy reports FY2010 and FY2013).'
-    as_of: 2026-11-16
-    summary: No official total of federal spending and tax expenditure on renewable energy for 2008-2018 exists. EIA measures it only in sample years (FY2010, FY2013, FY2016 onward); its figures, such as wind and solar support of $12 billion in FY2013 and total renewable support of $7.4 billion in FY2016, suggest a ten-year sum below $150 billion but cannot settle it.
+    as_of: 2026-11-30
+    summary: No official total of federal spending and tax expenditure on renewable energy for 2008-2018 exists. EIA measures it only in sample years. Total renewable support, including biofuels, was $15.6 billion in FY2010 and $15.0 billion in FY2013 (2013 dollars), then $7.4 billion in FY2016. These figures suggest a ten-year sum below $150 billion but cannot settle it.
     evidence:
       - what: EIA, Total energy subsidies decline since 2010, with changes in support across fuel types (FY2010 and FY2013)
         url: https://www.eia.gov/todayinenergy/detail.php?id=20352
         publisher: U.S. Energy Information Administration
         date: 2015-03-13
+      - what: EIA, Direct Federal Financial Interventions and Subsidies in Energy in Fiscal Year 2013, Table ES2 (renewables FY2010 and FY2013)
+        url: https://www.eia.gov/analysis/requests/subsidy/archive/2013/pdf/subsidy.pdf
+        publisher: U.S. Energy Information Administration
+        date: 2015-03-23
       - what: EIA, Federal Financial Interventions and Subsidies in Energy in Fiscal Years 2016-2022 (renewables $7.4 billion in FY2016)
         url: https://www.eia.gov/analysis/requests/subsidy/pdf/subsidy.pdf
         publisher: U.S. Energy Information Administration
         date: 2023-08-01
     uncertainty:
       verdict: contested
-      note: Interpolating between EIA's sample years gives roughly $100-130 billion, which would make this partly. EIA's categories also differ from "investment" in the speech.
+      note: Interpolating between EIA's sample years gives roughly $100-130 billion, which would make this partly. EIA's categories also differ from "investment" in the speech, and its totals include biofuel tax credits ($7.0 billion in FY2010), which the promise may not cover.
 
   - promise: obama-2008-green-jobs-5m
     verdict: broken
-    review: '3.4 million green goods and services jobs in 2011 (BLS; from memory).'
-    as_of: 2026-11-16
-    summary: The Energy Department's 2017 count found about 2.2 million jobs in energy efficiency, 374,000 in solar and 102,000 in wind. Total clean-energy employment was well under five million, so five million new jobs were not created. BLS stopped its green-jobs count after 2011.
+    as_of: 2026-11-30
+    summary: BLS counted 3,401,279 green goods and services jobs in 2011, all such jobs, not new ones. The Energy Department's 2017 count found about 2.2 million jobs in energy efficiency, 374,000 in solar and 102,000 in wind. Total clean-energy employment was well under five million, so five million new jobs were not created. BLS stopped its green-jobs count after 2011.
     attempt: initiated
     evidence:
       - what: U.S. Energy and Employment Report, January 2017 (employment by technology, 2016)
@@ -284,11 +285,14 @@ verdicts:
 
   - promise: obama-2008-lower-premiums
     verdict: broken
-    review: 'The 2008 MEPS-IC private-sector family premium (about $12,300, derived).'
-    as_of: 2026-11-16
-    summary: The average private-sector family premium rose from about $12,300 in 2008 to $15,473 in 2012.
+    as_of: 2026-11-30
+    summary: The average private-sector family premium rose from $12,298 in 2008 to $15,473 in 2012, 26% more.
     attempt: passed-chamber
     evidence:
+      - what: MEPS-IC Statistical Brief 251, premiums in 2008 (private-sector family coverage $12,298)
+        url: https://meps.ahrq.gov/data_files/publications/st251/stat251.shtml
+        publisher: Agency for Healthcare Research and Quality
+        date: 2009-07-01
       - what: MEPS-IC Statistical Brief 435, premiums in 2012 (private-sector family coverage $15,473)
         url: https://meps.ahrq.gov/mepsweb/data_files/publications/st435/stat435.shtml
         publisher: Agency for Healthcare Research and Quality
@@ -298,7 +302,7 @@ verdicts:
         date: 2012-03-01
     uncertainty:
       verdict: probable
-      note: The 2008 figure is derived from Brief 365's 2010 figure and growth rate. The health law was enacted, but premiums rose; a reader who takes "lower" to mean slower growth than otherwise would need a counterfactual no record gives.
+      note: The health law was enacted, but premiums rose; a reader who takes "lower" to mean slower growth than otherwise would need a counterfactual no record gives.
 
   - promise: obama-2008-congress-style-coverage
     verdict: kept
