@@ -131,17 +131,20 @@ verdicts:
 
   - promise: clinton-1996-hundred-thousand-police
     verdict: partly
-    as_of: 2026-11-21
-    summary: The COPS programme funded its 100,000th officer in 1999, ahead of schedule, but fewer officers than that were actually on the street by January 2001.
-    review: "DOJ COPS Office or DOJ Inspector General: number of COPS-funded officers actually deployed by end of 2000 (well under 100,000, from memory)."
+    as_of: 2026-11-30
+    summary: The COPS programme funded its 100,000th officer in 1999, ahead of schedule, but far fewer were on the street. In February 1999 it had funded more than 92,300 officers, of whom 50,139 had been hired and deployed; the COPS Office's own projection, cited by the Inspector General, was 59,765 deployed by the end of FY2000.
     evidence:
       - what: 1999 State of the Union ("This year, we will reach our goal of 100,000 community police officers ahead of schedule and under budget")
         url: https://www.presidency.ucsb.edu/documents/address-before-joint-session-the-congress-the-state-the-union-6
         publisher: The American Presidency Project
         date: 1999-01-19
+      - what: DOJ Office of the Inspector General, Audit Report 99-21, Management and Administration of the COPS Grant Program (Executive Summary)
+        url: https://oig.justice.gov/sites/default/files/legacy/reports/COPS/a9921/index.htm
+        publisher: U.S. Department of Justice, Office of the Inspector General
+        date: 1999-07-01
     uncertainty:
       verdict: contested
-      note: Counted by funded positions, which is how the administration counted, the goal was met and the verdict would be kept.
+      note: Counted by funded positions, which is how the administration counted, the goal was met and the verdict would be kept. The deployed figure for the end of FY2000 is a projection by the COPS Office, and COPS counted officers on the street by telephoning grantees, unverified according to the Inspector General.
 
   # ---- government -----------------------------------------------------------
 
