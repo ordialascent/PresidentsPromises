@@ -10861,11 +10861,11 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           "links": []
         },
         "verdict": {
-          "verdict": "indeterminate",
-          "asOf": "2026-11-21",
-          "summary": "The FAA bought and installed certified explosives detection machines at large airports from 1997 on, but whether every major airport had them by January 2001 could not be confirmed from a readable record.",
+          "verdict": "partly",
+          "asOf": "2026-11-30",
+          "summary": "The FAA bought and installed certified explosives detection machines from 1997 on, but not at all major airports. Even by 30 September 2001, eight months after the term ended, there were 142 certified bulk detection machines at only 47 airports, fewer than the number of major (Category X and I) airports.",
           "attempt": null,
-          "review": "DOT Inspector General or GAO (e.g. GAO/RCED-00-75): number of certified explosives detection systems installed by airport, and whether all Category X airports had one by end of 2000.",
+          "review": null,
           "evidence": [
             {
               "what": "Remarks announcing measures to improve aviation safety and security (field tests of explosive detection machines; plan to bring them to all airports)",
@@ -10875,16 +10875,16 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "secondary": false
             },
             {
-              "what": "GAO, Aviation Security, Long-Standing Problems Impair Airport Screeners' Performance (GAO/RCED-00-75)",
-              "url": "https://www.gao.gov/products/rced-00-75",
-              "publisher": "U.S. Government Accountability Office",
-              "date": "2000-06-28",
+              "what": "DOT Inspector General, Deployment and Use of Security Technology, statement before the House Aviation Subcommittee (CC-2002-007), deployment as of 30 September 2001 (archived copy)",
+              "url": "https://webarchive.library.unt.edu/web/20161103173709/https://www.oig.dot.gov/sites/default/files/cc2002007.pdf",
+              "publisher": "U.S. Department of Transportation, Office of Inspector General",
+              "date": "2001-10-11",
               "secondary": false
             }
           ],
           "uncertainty": {
-            "verdict": "contested",
-            "note": "Settled once the deployment count is read; kept if every major airport had a certified machine, partly if only some did."
+            "verdict": "probable",
+            "note": "The count is from after the deadline, so the January 2001 figure was at most this. The number of Category X and I airports is not given in the source; that it exceeds 47 rests on FAA's airport categories (about 80 airports), not on a cited count."
           }
         }
       },
