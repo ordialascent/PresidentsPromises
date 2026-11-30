@@ -83,18 +83,22 @@ verdicts:
       note: The FY figures are from memory (CBP blocks scripts). The FY2020 fall is small and came with the pandemic; from March 2020 expulsions replaced arrests, and repeat crossings rose, so FY2020 counts events rather than people.
 
   - promise: trump-2016-secure-border
-    verdict: indeterminate
-    review: 'Estimated unlawful entries FY2016 vs FY2020 (DHS Border Security Metrics Report).'
-    as_of: 2026-11-16
-    summary: DHS publishes an estimate of total unlawful entries (caught plus got-aways) in its Border Security Metrics Reports, but the FY2016 and FY2020 estimates could not be read for this verdict. Apprehensions alone fell slightly (see illegal-crossings-down).
+    verdict: broken
+    as_of: 2026-11-30
+    summary: DHS's model-based estimate of total successful unlawful entries between ports at the southwest border was about 200,000 in FY2020, above FY2016 (about 150,000, read from the report's chart). Detected got-aways rose from 106,030 to 135,593, and the estimated apprehension rate fell from 76.4% to 66.2%. In FY2019, before the pandemic, the apprehension rate had reached 89.5%.
+    attempt: initiated
     evidence:
-      - what: DHS Office of Immigration Statistics, Border Security Metrics Report (estimated unlawful entries between ports)
-        url: https://www.dhs.gov/immigration-statistics/border-security-metrics-report
+      - what: DHS Office of Immigration Statistics, Border Security Metrics Report FY2021 (2020 data), Table 1 (model-based apprehension rate), Table 2b (got-aways) and Figure 3 (estimated total successful unlawful entries, FY2000-2020)
+        url: https://ohss.dhs.gov/sites/default/files/2023-12/2022_0427_plcy_border_security_metrics_report_FY2021_%25282020_data%2529.pdf
         publisher: U.S. Department of Homeland Security
-        date: 2022-07-01
+        date: 2022-04-27
+      - what: Executive Order 13767, Border Security and Immigration Enforcement Improvements
+        url: https://www.federalregister.gov/executive-order/13767
+        publisher: Federal Register
+        date: 2017-01-25
     uncertainty:
       verdict: contested
-      note: Missing evidence, not conflict. To be settled once the DHS estimates for FY2016 and FY2020 are read.
+      note: The FY2016 total is read from a chart (the report gives no table), and the estimate rests on a model GAO says has not been re-assessed since 2016. FY2020 was a pandemic year with many repeat crossings under Title 42; judged at FY2019, the apprehension rate and the estimated total would show a more secure border than in FY2016, although got-aways were higher (150,090).
 
   - promise: trump-2016-visa-overstays
     verdict: indeterminate
