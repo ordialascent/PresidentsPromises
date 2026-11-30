@@ -264,7 +264,7 @@ verdicts:
 describe('the corpus', () => {
   it('passes the validator', () => {
     const r = validateCorpus(decodeURIComponent(new URL('../corpus', import.meta.url).pathname));
-    expect(r.terms).toBe(12);
+    expect(r.terms).toBe(13);
     expect(r.errors).toEqual([]);
   });
 });

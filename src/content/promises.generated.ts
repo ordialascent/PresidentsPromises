@@ -131,6 +131,1949 @@ export interface CorpusTerm {
 /** Every term with its aggregated promise set, oldest first. */
 export const CORPUS_TERMS: CorpusTerm[] = [
   {
+    "key": "1977-1981 Carter",
+    "name": "Jimmy Carter",
+    "surname": "Carter",
+    "from": 1977,
+    "to": 1981,
+    "termLabel": "1977–1981",
+    "speechYear": 1976,
+    "label": "Carter 1976",
+    "screening": {
+      "include": 29,
+      "others": 2,
+      "past": 1,
+      "describe": 16,
+      "conditional": 0,
+      "attack": 0,
+      "ceremony": 1
+    },
+    "screenedAdded": 13,
+    "promises": [
+      {
+        "id": "carter-1976-government-back-to-people",
+        "kind": "promise",
+        "theme": "government",
+        "restatement": "Give the government back to the people.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Jimmy Carter",
+              "event": "\"Our Nation''s Past and Future\": Address Accepting the Presidential Nomination at the Democratic National Convention in New York City",
+              "year": 1976,
+              "date": "1976-07-15",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/our-nations-past-and-future-address-accepting-the-presidential-nomination-the-democratic",
+              "label": "1976 acceptance speech"
+            },
+            "ref": "¶5.4",
+            "quote": "And I guarantee you that it will be the year when we give the government of this country back to the people of this country.",
+            "context": "And I guarantee you that it will be the year when we give the government of this country back to the people of this country.",
+            "mark": [
+              0,
+              124
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "outcome",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "No trigger; \"I guarantee you\" is read as firm. \"The year\" is 1976, so the commitment may refer to the election itself rather than to his term."
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "carter-1976-efficient-government",
+        "kind": "promise",
+        "theme": "government",
+        "restatement": "Make the federal government efficient, economical, purposeful and manageable.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Jimmy Carter",
+              "event": "\"Our Nation''s Past and Future\": Address Accepting the Presidential Nomination at the Democratic National Convention in New York City",
+              "year": 1976,
+              "date": "1976-07-15",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/our-nations-past-and-future-address-accepting-the-presidential-nomination-the-democratic",
+              "label": "1976 acceptance speech"
+            },
+            "ref": "¶36.2-36.3",
+            "quote": "As President, I want you to help me evolve an efficient, economical, purposeful, and manageable government for our nation. Now, I recognize the difficulty, but if I'm elected, it's going to be done.",
+            "context": "As President, I want you to help me evolve an efficient, economical, purposeful, and manageable government for our nation. Now, I recognize the difficulty, but if I'm elected, it's going to be done.",
+            "mark": [
+              0,
+              198
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "outcome",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "carter-1976-income-tax-overhaul",
+        "kind": "promise",
+        "theme": "taxes",
+        "restatement": "Completely overhaul the income tax system.",
+        "quality": "medium",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Jimmy Carter",
+              "event": "\"Our Nation''s Past and Future\": Address Accepting the Presidential Nomination at the Democratic National Convention in New York City",
+              "year": 1976,
+              "date": "1976-07-15",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/our-nations-past-and-future-address-accepting-the-presidential-nomination-the-democratic",
+              "label": "1976 acceptance speech"
+            },
+            "ref": "¶39.4",
+            "quote": "With your help, we are finally going to make it happen.",
+            "context": "With your help, we are finally going to make it happen.",
+            "mark": [
+              0,
+              55
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "medium",
+            "object": "the federal income tax system",
+            "record": "enacted legislation (Statutes at Large, govinfo); the President's own tax messages",
+            "criterion": "a law that overhauls the income tax system is enacted",
+            "ambiguity": "\"Complete overhaul\" names no measure; a law that carries the structural reform he proposed (not a rate cut alone) is read as meeting it."
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "\"It\" refers to the \"complete overhaul of our income tax system\" named in ¶39.1, which has no trigger of its own."
+          },
+          "links": []
+        },
+        "verdict": {
+          "verdict": "broken",
+          "asOf": "2026-11-30",
+          "summary": "He sent Congress a tax reform and reduction package in January 1978. The law Congress passed, the Revenue Act of 1978, is titled as an act \"to reduce income taxes\" and did not overhaul the income tax system; no other overhaul was enacted by the deadline.",
+          "attempt": "initiated",
+          "review": null,
+          "evidence": [
+            {
+              "what": "Tax Reduction and Reform Message to the Congress (\"Fundamental reform of our tax laws is essential and should begin now\")",
+              "url": "https://www.presidency.ucsb.edu/documents/tax-reduction-and-reform-message-the-congress",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1978-01-20",
+              "secondary": false
+            },
+            {
+              "what": "Revenue Act of 1978, Public Law 95-600, 92 Stat. 2763 (\"An Act to amend the Internal Revenue Code of 1954 to reduce income taxes\")",
+              "url": "https://www.govinfo.gov/content/pkg/STATUTE-92/pdf/STATUTE-92-Pg2763.pdf",
+              "publisher": "U.S. Government Publishing Office (govinfo)",
+              "date": "1978-11-06",
+              "secondary": false
+            }
+          ],
+          "uncertainty": {
+            "verdict": "contested",
+            "note": "The 1978 act changed more than rates. A reader who counts its structural changes as part of an overhaul would call it partly."
+          }
+        }
+      },
+      {
+        "id": "carter-1976-include-those-discriminated",
+        "kind": "promise",
+        "theme": "rights",
+        "restatement": "Appoint women and members of minorities to his government.",
+        "quality": "medium",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Jimmy Carter",
+              "event": "\"Our Nation''s Past and Future\": Address Accepting the Presidential Nomination at the Democratic National Convention in New York City",
+              "year": 1976,
+              "date": "1976-07-15",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/our-nations-past-and-future-address-accepting-the-presidential-nomination-the-democratic",
+              "label": "1976 acceptance speech"
+            },
+            "ref": "¶42.1-42.2",
+            "quote": "It is time to guarantee an end to discrimination because of race or sex by full involvement in the decision making process of government by those who know what it is to suffer from discrimination. And they'll be in the government if I am elected.",
+            "context": "It is time to guarantee an end to discrimination because of race or sex by full involvement in the decision making process of government by those who know what it is to suffer from discrimination. And they'll be in the government if I am elected.",
+            "mark": [
+              0,
+              246
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "medium",
+            "object": "appointments of women and minority Americans to senior federal posts",
+            "record": "the President's nominations and appointments (Public Papers)",
+            "criterion": "women and minority Americans are appointed to senior posts in his administration",
+            "ambiguity": "The words give no number; appointments to the Cabinet and the federal bench are read as \"in the government\"."
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "\"They\" refers to \"those who know what it is to suffer from discrimination\" (¶42.1). The \"end to discrimination\" itself is the purpose of the appointments, not a separate promise."
+          },
+          "links": []
+        },
+        "verdict": {
+          "verdict": "kept",
+          "asOf": "2026-11-30",
+          "summary": "He appointed Juanita Kreps (Commerce) and Patricia Harris (Housing and Urban Development) to his first Cabinet, and later a third woman, Shirley Hufstedler. In 1980 he said he had set out to name women and minority judges to the federal bench, where only 10 women had served before him.",
+          "attempt": null,
+          "review": null,
+          "evidence": [
+            {
+              "what": "Swearing-In Ceremony for Members of the Cabinet (Juanita Kreps; Patricia Harris as Secretary of Housing and Urban Development)",
+              "url": "https://www.presidency.ucsb.edu/documents/swearing-ceremony-for-members-the-cabinet-remarks-the-ceremony",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1977-01-23",
+              "secondary": false
+            },
+            {
+              "what": "National Association of Women Judges, remarks at a White House reception (\"only 10 women had ever been appointed to the Federal bench\"; Hufstedler \"one of only six women ... who have ever held a Cabinet post, and I appointed three of them\")",
+              "url": "https://www.presidency.ucsb.edu/documents/national-association-women-judges-remarks-white-house-reception",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1980-10-03",
+              "secondary": false
+            }
+          ],
+          "uncertainty": {
+            "verdict": "clear",
+            "note": null
+          }
+        }
+      },
+      {
+        "id": "carter-1976-work-for-peace",
+        "kind": "promise",
+        "theme": "foreign-policy",
+        "restatement": "Work for peace until the threat of nuclear destruction is removed.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Jimmy Carter",
+              "event": "\"Our Nation''s Past and Future\": Address Accepting the Presidential Nomination at the Democratic National Convention in New York City",
+              "year": 1976,
+              "date": "1976-07-15",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/our-nations-past-and-future-address-accepting-the-presidential-nomination-the-democratic",
+              "label": "1976 acceptance speech"
+            },
+            "ref": "¶52.2",
+            "quote": "We will pray for peace and we will work for peace, until we have removed from all nations for all time the threat of nuclear destruction.",
+            "context": "We will pray for peace and we will work for peace, until we have removed from all nations for all time the threat of nuclear destruction.",
+            "mark": [
+              0,
+              137
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": [
+            {
+              "kind": "shared",
+              "to": "reagan-1984-eliminate-nuclear"
+            }
+          ]
+        },
+        "verdict": null
+      },
+      {
+        "id": "carter-1976-america-we-will-have",
+        "kind": "promise",
+        "theme": "government",
+        "restatement": "Build the America he describes: a clean environment, excellent education, diversity and a government that respects privacy.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Jimmy Carter",
+              "event": "\"Our Nation''s Past and Future\": Address Accepting the Presidential Nomination at the Democratic National Convention in New York City",
+              "year": 1976,
+              "date": "1976-07-15",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/our-nations-past-and-future-address-accepting-the-presidential-nomination-the-democratic",
+              "label": "1976 acceptance speech"
+            },
+            "ref": "¶65.2",
+            "quote": "And we can have it, and we're going to have it!",
+            "context": "And we can have it, and we're going to have it!",
+            "mark": [
+              0,
+              47
+            ]
+          },
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Jimmy Carter",
+              "event": "\"Our Nation''s Past and Future\": Address Accepting the Presidential Nomination at the Democratic National Convention in New York City",
+              "year": 1976,
+              "date": "1976-07-15",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/our-nations-past-and-future-address-accepting-the-presidential-nomination-the-democratic",
+              "label": "1976 acceptance speech"
+            },
+            "ref": "¶68.1-68.2",
+            "quote": "This is the America we want. This is the America that we will have.",
+            "context": "This is the America we want. This is the America that we will have.",
+            "mark": [
+              0,
+              67
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "outcome",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "\"It\" and \"this\" refer to the list of \"We can have an America …\" sentences in ¶60-65.1 and ¶67.1."
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "carter-1976-no-war-internal-affairs",
+        "kind": "promise",
+        "theme": "defense",
+        "restatement": "Never commit US forces to another country's internal affairs unless US security is directly threatened.",
+        "quality": "medium",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Jimmy Carter",
+              "event": "Presidential Campaign Debate",
+              "year": 1976,
+              "date": "1976-10-22",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-campaign-debate-0",
+              "label": "1976 debate"
+            },
+            "ref": "¶57.1",
+            "quote": "I would never go to war, become militarily involved in the internal affairs of another country, unless our own security was directly threatened.",
+            "context": "I have maintained from the very beginning of my campaign--and this was a standard answer that I made in response to the Yugoslavian question--that I would never go to war, become militarily involved in the internal affairs of another country, unless our own security was directly threatened.",
+            "mark": [
+              147,
+              291
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "medium",
+            "object": "use of US armed forces abroad",
+            "record": "War Powers reports and the CRS record of US armed forces used abroad",
+            "criterion": "no US forces are committed to fight in another country's internal conflict unless US security is directly threatened",
+            "ambiguity": "Whether a given use of force touched \"internal affairs\", and whether security was \"directly threatened\", is a judgement; rescue and evacuation of US citizens is read as not involvement in internal affairs."
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "No trigger; a standing answer he says he has \"maintained from the very beginning\", stated as what he would do as President. Read as firm, as \"If I were President, I would …\" was in 1980."
+          },
+          "links": []
+        },
+        "verdict": {
+          "verdict": "kept",
+          "asOf": "2026-11-30",
+          "summary": "The CRS record lists two uses of US forces abroad in his term. In 1978 US transport aircraft gave logistical support to Belgian and French rescue operations in Zaire; in 1980 US forces tried to rescue the American hostages in Iran. Neither committed US troops to another country's internal conflict.",
+          "attempt": null,
+          "review": null,
+          "evidence": [
+            {
+              "what": "Instances of Use of United States Armed Forces Abroad, 1798-2023 (entries for 1978 Zaire and 1980 Iran; none for 1977 or 1979)",
+              "url": "https://www.everycrsreport.com/reports/R42738.html",
+              "publisher": "Congressional Research Service (copy hosted by EveryCRSReport)",
+              "date": "2023-06-07",
+              "secondary": true
+            },
+            {
+              "what": "Rescue Attempt for American Hostages in Iran, letter to the Speaker of the House and the President pro tempore of the Senate reporting on the operation",
+              "url": "https://www.presidency.ucsb.edu/documents/rescue-attempt-for-american-hostages-iran-letter-the-speaker-the-house-and-the-president",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1980-04-26",
+              "secondary": false
+            }
+          ],
+          "uncertainty": {
+            "verdict": "contested",
+            "note": "The 1978 Zaire airlift supported Belgian and French operations during fighting inside Zaire. A reader who counts that support as military involvement in Zaire's internal affairs, with no direct threat to US security, would call it broken."
+          }
+        }
+      },
+      {
+        "id": "carter-1976-environment-opposite",
+        "kind": "promise",
+        "theme": "environment",
+        "restatement": "Reverse the Ford administration's environmental record: enforce pollution standards, adopt an energy policy, protect natural areas and act against nuclear proliferation.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Jimmy Carter",
+              "event": "Presidential Campaign Debate",
+              "year": 1976,
+              "date": "1976-10-22",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-campaign-debate-0",
+              "label": "1976 debate"
+            },
+            "ref": "¶104.2",
+            "quote": "I would do the opposite in every respect.",
+            "context": "I would do the opposite in every respect.",
+            "mark": [
+              0,
+              41
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "contested",
+            "note": "No trigger; \"I would\" in answer to a question about what he would do as President is read as firm. \"The opposite\" refers to the failures he lists in ¶99-103."
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "carter-1976-minimize-abortions",
+        "kind": "promise",
+        "theme": "health",
+        "restatement": "Reduce the need for abortions through sex education, family planning and better adoption procedures.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Jimmy Carter",
+              "event": "Presidential Campaign Debate",
+              "year": 1976,
+              "date": "1976-10-22",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-campaign-debate-0",
+              "label": "1976 debate"
+            },
+            "ref": "¶137.8",
+            "quote": "But short of a constitutional amendment, and within the confines of a Supreme Court ruling, I will do everything I can to minimize the need for abortions with better sex education, family planning, with better adoptive procedures.",
+            "context": "But short of a constitutional amendment, and within the confines of a Supreme Court ruling, I will do everything I can to minimize the need for abortions with better sex education, family planning, with better adoptive procedures.",
+            "mark": [
+              0,
+              230
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "carter-1976-no-amendment-campaigns",
+        "kind": "promise",
+        "theme": "rights",
+        "restatement": "Not campaign for constitutional amendments on school busing, school prayer or abortion.",
+        "quality": "medium",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Jimmy Carter",
+              "event": "Presidential Campaign Debate",
+              "year": 1976,
+              "date": "1976-10-22",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-campaign-debate-0",
+              "label": "1976 debate"
+            },
+            "ref": "¶137.10",
+            "quote": "However, I honor the right of people to seek the constitutional amendments on school busing, on prayer in the schools, and on abortion, but among those you named, I won't actively work for the passage of any of them.",
+            "context": "However, I honor the right of people to seek the constitutional amendments on school busing, on prayer in the schools, and on abortion, but among those you named, I won't actively work for the passage of any of them.",
+            "mark": [
+              0,
+              216
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "medium",
+            "object": "presidential support for constitutional amendments on busing, school prayer and abortion",
+            "record": "the President's public papers (statements, messages to Congress)",
+            "criterion": "he does not propose or publicly back any of the three amendments during the term",
+            "ambiguity": "\"Actively work\" is read as proposing or publicly backing an amendment; a verdict on conduct rests on the absence of such steps in his papers."
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": {
+          "verdict": "kept",
+          "asOf": "2026-11-30",
+          "summary": "His papers show him declining to back each amendment. He said he was not in favor of an amendment to prohibit abortions, said the First Amendment's separation of church and state must be maintained when asked about school prayer, and threatened to veto a bill that barred the Justice Department from seeking busing orders.",
+          "attempt": null,
+          "review": null,
+          "evidence": [
+            {
+              "what": "Elk City, Oklahoma, town meeting (\"I'm not in favor of a constitutional amendment to prohibit abortions\")",
+              "url": "https://www.presidency.ucsb.edu/documents/elk-city-oklahoma-remarks-and-question-and-answer-session-town-meeting",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1979-03-24",
+              "secondary": false
+            },
+            {
+              "what": "Aliquippa, Pennsylvania, town meeting, question on prayer in public schools (\"the first amendment to the Constitution, separating the church and the state, must be maintained\")",
+              "url": "https://www.presidency.ucsb.edu/documents/aliquippa-pennsylvania-remarks-and-question-and-answer-session-town-meeting",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1978-09-23",
+              "secondary": false
+            },
+            {
+              "what": "Letter to Senate Majority Leader Byrd announcing a veto of H.R. 7584 over the Helms-Collins amendment restricting busing suits",
+              "url": "https://www.presidency.ucsb.edu/documents/appropriations-bill-for-the-departments-state-justice-and-commerce-the-judiciary-and",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1980-12-04",
+              "secondary": false
+            }
+          ],
+          "uncertainty": {
+            "verdict": "probable",
+            "note": "The verdict rests on the absence of any step in support of the three amendments; the cited statements show his position, not a complete search of his papers."
+          }
+        }
+      },
+      {
+        "id": "carter-1976-merit-judges",
+        "kind": "promise",
+        "theme": "crime-justice",
+        "restatement": "Select federal judges on merit, from candidates named by an objective panel.",
+        "quality": "medium",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Jimmy Carter",
+              "event": "Presidential Campaign Debate",
+              "year": 1976,
+              "date": "1976-10-22",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-campaign-debate-0",
+              "label": "1976 debate"
+            },
+            "ref": "¶155.3",
+            "quote": "And I would institute the same kind of procedure as President, not only in judicial appointments but also in diplomatic appointments.",
+            "context": "And I would institute the same kind of procedure as President, not only in judicial appointments but also in diplomatic appointments.",
+            "mark": [
+              0,
+              133
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": "carter-1976-merit-selection",
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "medium",
+            "object": "the procedure for selecting federal judges",
+            "record": "executive orders (Federal Register; Public Papers)",
+            "criterion": "a procedure is set up under which a panel names the best-qualified candidates for federal judgeships",
+            "ambiguity": "\"The same kind of procedure\" refers to his Georgia panels (¶155.1); a nominating panel that recommends candidates is read as the same kind, even if it covers only some judgeships."
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "No trigger; \"I would … as President\" is read as firm. \"The same kind of procedure\" is the merit selection he describes in ¶154-155."
+          },
+          "links": []
+        },
+        "verdict": {
+          "verdict": "kept",
+          "asOf": "2026-11-30",
+          "summary": "Executive Order 11972 set up the United States Circuit Judge Nominating Commission, whose panels recommend for nomination persons fully qualified to serve as circuit judges.",
+          "attempt": null,
+          "review": null,
+          "evidence": [
+            {
+              "what": "Executive Order 11972, United States Circuit Judge Nominating Commission (thirteen panels that \"recommend for nomination as circuit judges\" qualified persons)",
+              "url": "https://www.presidency.ucsb.edu/documents/executive-order-11972-united-states-circuit-judge-nominating-commission",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1977-02-14",
+              "secondary": false
+            }
+          ],
+          "uncertainty": {
+            "verdict": "probable",
+            "note": "The commission covers circuit judgeships only. A reader who requires the procedure for every federal judgeship, district judges included, would call it partly."
+          }
+        }
+      },
+      {
+        "id": "carter-1976-merit-diplomats",
+        "kind": "promise",
+        "theme": "foreign-policy",
+        "restatement": "Select ambassadors on merit, from candidates named by an objective panel.",
+        "quality": "medium",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Jimmy Carter",
+              "event": "Presidential Campaign Debate",
+              "year": 1976,
+              "date": "1976-10-22",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-campaign-debate-0",
+              "label": "1976 debate"
+            },
+            "ref": "¶155.3",
+            "quote": "but also in diplomatic appointments",
+            "context": "And I would institute the same kind of procedure as President, not only in judicial appointments but also in diplomatic appointments.",
+            "mark": [
+              97,
+              132
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": "carter-1976-merit-selection",
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "medium",
+            "object": "the procedure for selecting ambassadors",
+            "record": "executive orders (Federal Register; Public Papers)",
+            "criterion": "a procedure is set up under which a panel names the best-qualified candidates for ambassadorships",
+            "ambiguity": "\"The same kind of procedure\" refers to his Georgia panels (¶155.1); an advisory board that recommends candidates is read as the same kind."
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "No trigger; \"I would … as President\" is read as firm."
+          },
+          "links": []
+        },
+        "verdict": {
+          "verdict": "kept",
+          "asOf": "2026-11-30",
+          "summary": "Executive Order 11970 set up the Presidential Advisory Board on Ambassadorial Appointments, which examines candidates and advises the President in confidence so that only qualified people are nominated.",
+          "attempt": null,
+          "review": null,
+          "evidence": [
+            {
+              "what": "Executive Order 11970, Presidential Advisory Board on Ambassadorial Appointments",
+              "url": "https://www.presidency.ucsb.edu/documents/executive-order-11970-presidential-advisory-board-ambassadorial-appointments",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1977-02-05",
+              "secondary": false
+            },
+            {
+              "what": "Announcement of the Board's formation (\"to ensure that only qualified individuals are nominated\"; it considers posts for which noncareer individuals are considered)",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-advisory-board-ambassadorial-appointments-announcement-formation-and",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1977-02-03",
+              "secondary": false
+            }
+          ],
+          "uncertainty": {
+            "verdict": "probable",
+            "note": "The board reviews noncareer candidates only; career diplomats were chosen through the Foreign Service. A reader who requires the panel for every ambassadorship would call it partly."
+          }
+        }
+      },
+      {
+        "id": "carter-1976-supreme-court-from-list",
+        "kind": "promise",
+        "theme": "crime-justice",
+        "restatement": "Fill a Supreme Court vacancy from a list of the best-qualified candidates.",
+        "quality": "medium",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Jimmy Carter",
+              "event": "Presidential Campaign Debate",
+              "year": 1976,
+              "date": "1976-10-22",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-campaign-debate-0",
+              "label": "1976 debate"
+            },
+            "ref": "¶160.2",
+            "quote": "Once the search and analysis procedure had been completed, and once I am given a list of the 5 or 7 or 10 best qualified persons in the country, I would make a selection from among those persons.",
+            "context": "Once the search and analysis procedure had been completed, and once I am given a list of the 5 or 7 or 10 best qualified persons in the country, I would make a selection from among those persons.",
+            "mark": [
+              0,
+              195
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": "carter-1976-merit-selection",
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "medium",
+            "object": "Supreme Court appointments",
+            "record": "Supreme Court list of members (supremecourt.gov); the President's nominations",
+            "criterion": "any Supreme Court nominee is chosen from a list of best-qualified candidates drawn up by a search procedure",
+            "ambiguity": "Depends on a vacancy arising; what counts as the \"search and analysis procedure\" is not described."
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "No trigger; \"I would\" is read as firm. The promise holds only if a vacancy arises (§6, conditional promises)."
+          },
+          "links": []
+        },
+        "verdict": {
+          "verdict": "indeterminate",
+          "asOf": "2026-11-30",
+          "summary": "No Supreme Court vacancy arose during his term, so the condition never arose. The Court's list of members shows no justice appointed between John Paul Stevens (Ford, 1975) and Sandra Day O'Connor (Reagan, 1981).",
+          "attempt": null,
+          "review": null,
+          "evidence": [
+            {
+              "what": "Members of the Supreme Court of the United States (appointing President and oath dates)",
+              "url": "https://www.supremecourt.gov/about/members_text.aspx",
+              "publisher": "Supreme Court of the United States",
+              "date": null,
+              "secondary": false
+            }
+          ],
+          "uncertainty": {
+            "verdict": "clear",
+            "note": null
+          }
+        }
+      },
+      {
+        "id": "carter-1976-conduct-abroad",
+        "kind": "promise",
+        "theme": "foreign-policy",
+        "restatement": "Hold US conduct abroad to the rules and standards that apply at home.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "Jimmy Carter",
+              "event": "Inaugural Address",
+              "year": 1977,
+              "date": "1977-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-0",
+              "label": "1977 inaugural address"
+            },
+            "ref": "¶15.2",
+            "quote": "We will not behave in foreign places so as to violate our rules and standards here at home, for we know that the trust which our Nation earns is essential to our strength.",
+            "context": "We will not behave in foreign places so as to violate our rules and standards here at home, for we know that the trust which our Nation earns is essential to our strength.",
+            "mark": [
+              0,
+              171
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "carter-1976-maintain-strength",
+        "kind": "promise",
+        "theme": "defense",
+        "restatement": "Keep the armed forces strong enough to deter war.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "Jimmy Carter",
+              "event": "Inaugural Address",
+              "year": 1977,
+              "date": "1977-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-0",
+              "label": "1977 inaugural address"
+            },
+            "ref": "¶18.1",
+            "quote": "we will maintain strength so sufficient that it need not be proven in combat",
+            "context": "We are a strong nation, and we will maintain strength so sufficient that it need not be proven in combat--a quiet strength based not merely on the size of an arsenal but on the nobility of ideas.",
+            "mark": [
+              28,
+              104
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "carter-1976-vigilant",
+        "kind": "promise",
+        "theme": "defense",
+        "restatement": "Stay vigilant and never leave the country vulnerable.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "Jimmy Carter",
+              "event": "Inaugural Address",
+              "year": 1977,
+              "date": "1977-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-0",
+              "label": "1977 inaugural address"
+            },
+            "ref": "¶19.1",
+            "quote": "We will be ever vigilant and never vulnerable",
+            "context": "We will be ever vigilant and never vulnerable, and we will fight our wars against poverty, ignorance, and injustice, for those are the enemies against which our forces can be honorably marshaled.",
+            "mark": [
+              0,
+              45
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": "carter-1976-inaugural-wars",
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "carter-1976-fight-poverty",
+        "kind": "promise",
+        "theme": "welfare",
+        "restatement": "Fight poverty, ignorance and injustice.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "Jimmy Carter",
+              "event": "Inaugural Address",
+              "year": 1977,
+              "date": "1977-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-0",
+              "label": "1977 inaugural address"
+            },
+            "ref": "¶19.1",
+            "quote": "we will fight our wars against poverty, ignorance, and injustice",
+            "context": "We will be ever vigilant and never vulnerable, and we will fight our wars against poverty, ignorance, and injustice, for those are the enemies against which our forces can be honorably marshaled.",
+            "mark": [
+              51,
+              115
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": "carter-1976-inaugural-wars",
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "carter-1976-limit-armaments",
+        "kind": "promise",
+        "theme": "foreign-policy",
+        "restatement": "Persevere in efforts to limit the world's armaments.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "Jimmy Carter",
+              "event": "Inaugural Address",
+              "year": 1977,
+              "date": "1977-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-0",
+              "label": "1977 inaugural address"
+            },
+            "ref": "¶22.2",
+            "quote": "We pledge perseverance and wisdom in our efforts to limit the world's armaments to those necessary for each nation's own domestic safety.",
+            "context": "We pledge perseverance and wisdom in our efforts to limit the world's armaments to those necessary for each nation's own domestic safety.",
+            "mark": [
+              0,
+              137
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "\"We pledge\" is not in the lexicon (\"I pledge\" is); read as firm, as \"we pledge\" was in the 1993 inaugural."
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "carter-1976-nuclear-step-1977",
+        "kind": "promise",
+        "theme": "foreign-policy",
+        "restatement": "Take a step toward eliminating nuclear weapons in 1977.",
+        "quality": "medium",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "Jimmy Carter",
+              "event": "Inaugural Address",
+              "year": 1977,
+              "date": "1977-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-0",
+              "label": "1977 inaugural address"
+            },
+            "ref": "¶22.3",
+            "quote": "And we will move this year a step toward our ultimate goal--the elimination of all nuclear weapons from this Earth.",
+            "context": "And we will move this year a step toward our ultimate goal--the elimination of all nuclear weapons from this Earth.",
+            "mark": [
+              0,
+              115
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": null,
+          "deadline": {
+            "stated": "this year",
+            "applied": "1977-12-31"
+          },
+          "verifiability": {
+            "level": "medium",
+            "object": "nuclear arms control",
+            "record": "treaties and protocols signed (Public Papers; State Department treaty records)",
+            "criterion": "in 1977 the United States signs or concludes an agreement that limits or reduces nuclear weapons",
+            "ambiguity": "\"A step\" names no size; signing an agreement that limits nuclear weapons is read as a step, while talks or proposals alone are not."
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": {
+          "verdict": "kept",
+          "asOf": "2026-11-30",
+          "summary": "On 26 May 1977 he signed Protocol I of the Treaty of Tlatelolco, which commits the United States to keep the Latin American nuclear-weapon-free zone in its territories there.",
+          "attempt": null,
+          "review": null,
+          "evidence": [
+            {
+              "what": "Treaty of Tlatelolco, remarks on signing Protocol I of the Treaty",
+              "url": "https://www.presidency.ucsb.edu/documents/treaty-tlatelolco-remarks-signing-protocol-l-the-treaty",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1977-05-26",
+              "secondary": false
+            }
+          ],
+          "uncertainty": {
+            "verdict": "contested",
+            "note": "The step is a signature, and the protocol keeps nuclear weapons out of a region rather than reducing any arsenal. A reader who requires a cut in nuclear weapons would call it broken."
+          }
+        }
+      }
+    ],
+    "ambitions": [
+      {
+        "id": "carter-1976-strengthen-local-government",
+        "kind": "ambition",
+        "theme": "government",
+        "restatement": "Strengthen state and local government.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Jimmy Carter",
+              "event": "\"Our Nation''s Past and Future\": Address Accepting the Presidential Nomination at the Democratic National Convention in New York City",
+              "year": 1976,
+              "date": "1976-07-15",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/our-nations-past-and-future-address-accepting-the-presidential-nomination-the-democratic",
+              "label": "1976 acceptance speech"
+            },
+            "ref": "¶37.1",
+            "quote": "We must strengthen the government closest to the people.",
+            "context": "We must strengthen the government closest to the people.",
+            "mark": [
+              0,
+              56
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "outcome",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "carter-1976-invest-in-people",
+        "kind": "ambition",
+        "theme": "budget",
+        "restatement": "Invest in people rather than in buildings and weapons.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Jimmy Carter",
+              "event": "\"Our Nation''s Past and Future\": Address Accepting the Presidential Nomination at the Democratic National Convention in New York City",
+              "year": 1976,
+              "date": "1976-07-15",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/our-nations-past-and-future-address-accepting-the-presidential-nomination-the-democratic",
+              "label": "1976 acceptance speech"
+            },
+            "ref": "¶37.3",
+            "quote": "We should make major investments in people and not in buildings and weapons.",
+            "context": "We should make major investments in people and not in buildings and weapons.",
+            "mark": [
+              0,
+              76
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "carter-1976-consumers-free-enterprise",
+        "kind": "ambition",
+        "theme": "economy",
+        "restatement": "Combine strong consumer protection with minimal government intrusion in the economy.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Jimmy Carter",
+              "event": "\"Our Nation''s Past and Future\": Address Accepting the Presidential Nomination at the Democratic National Convention in New York City",
+              "year": 1976,
+              "date": "1976-07-15",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/our-nations-past-and-future-address-accepting-the-presidential-nomination-the-democratic",
+              "label": "1976 acceptance speech"
+            },
+            "ref": "¶48.2",
+            "quote": "we intend to combine strong safeguards for consumers with minimal intrusion of government in our free economic system",
+            "context": "We Democrats believe that competition is better than regulation, and we intend to combine strong safeguards for consumers with minimal intrusion of government in our free economic system.",
+            "mark": [
+              69,
+              186
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "\"We intend to\" is read like \"I intend to\" (soft), as in the 1980 and 1984 acceptance speeches."
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "carter-1976-balanced-budget",
+        "kind": "ambition",
+        "theme": "budget",
+        "restatement": "Balance the federal budget.",
+        "quality": "high",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Jimmy Carter",
+              "event": "\"Our Nation''s Past and Future\": Address Accepting the Presidential Nomination at the Democratic National Convention in New York City",
+              "year": 1976,
+              "date": "1976-07-15",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/our-nations-past-and-future-address-accepting-the-presidential-nomination-the-democratic",
+              "label": "1976 acceptance speech"
+            },
+            "ref": "¶49.2",
+            "quote": "a balanced budget—which I am determined to see",
+            "context": "We will never have an end to the inflationary spiral, we will never have a balanced budget—which I am determined to see--as long as we have eight or nine million Americans out of work who cannot find a job.",
+            "mark": [
+              73,
+              119
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "outcome",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "high",
+            "object": "the federal budget balance",
+            "record": "Treasury/OMB federal surplus or deficit by fiscal year (FYFSD)",
+            "criterion": "the federal budget is balanced in the last full fiscal year before the deadline",
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "contested",
+            "note": "\"I am determined to see\" states an intention (soft), and the sentence ties a balanced budget to ending high unemployment. A reader who takes \"determined\" as a pledge would count a promise."
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "carter-1976-international-framework",
+        "kind": "ambition",
+        "theme": "foreign-policy",
+        "restatement": "Take up America's role in shaping more just relations among nations.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Jimmy Carter",
+              "event": "\"Our Nation''s Past and Future\": Address Accepting the Presidential Nomination at the Democratic National Convention in New York City",
+              "year": 1976,
+              "date": "1976-07-15",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/our-nations-past-and-future-address-accepting-the-presidential-nomination-the-democratic",
+              "label": "1976 acceptance speech"
+            },
+            "ref": "¶55.1",
+            "quote": "we must address ourselves to that role, both in what we do at home and how we act abroad'among people everywhere",
+            "context": "Today, two hundred years later, we must address ourselves to that role, both in what we do at home and how we act abroad'among people everywhere who have become politically more alert, socially more congested, and increasingly impatient with global inequities, and who are now organized, as you know, into some one hundred and fifty different nations.",
+            "mark": [
+              32,
+              144
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "carter-1976-put-people-back-to-work",
+        "kind": "ambition",
+        "theme": "economy",
+        "restatement": "Put unemployed Americans back to work.",
+        "quality": "medium",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Jimmy Carter",
+              "event": "Presidential Campaign Debate",
+              "year": 1976,
+              "date": "1976-10-22",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-campaign-debate-0",
+              "label": "1976 debate"
+            },
+            "ref": "¶24.1",
+            "quote": "The major effort that we must put forward is to put our people back to work.",
+            "context": "The major effort that we must put forward is to put our people back to work.",
+            "mark": [
+              0,
+              76
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "outcome",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "medium",
+            "object": "unemployment",
+            "record": "BLS unemployment rate (LNS14000000)",
+            "criterion": "unemployment is lower at the deadline than when he took office",
+            "ambiguity": "\"Back to work\" gives a direction, not a level; a lower unemployment rate is read as meeting it."
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "carter-1976-criminal-justice-reform",
+        "kind": "ambition",
+        "theme": "crime-justice",
+        "restatement": "Revise the federal criminal justice system and reform the federal courts.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Jimmy Carter",
+              "event": "Presidential Campaign Debate",
+              "year": 1976,
+              "date": "1976-10-22",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-campaign-debate-0",
+              "label": "1976 debate"
+            },
+            "ref": "¶161.1-161.2",
+            "quote": "I would also like to completely revise our criminal justice system to do some of the things at the Federal level and court reform that I just described, as has been done in Georgia and other States. And I would like to appoint people who would be interested in helping with that.",
+            "context": "I would also like to completely revise our criminal justice system to do some of the things at the Federal level and court reform that I just described, as has been done in Georgia and other States. And I would like to appoint people who would be interested in helping with that.",
+            "mark": [
+              0,
+              279
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "carter-1976-human-rights-absolute",
+        "kind": "ambition",
+        "theme": "rights",
+        "restatement": "Hold to an absolute commitment to human rights, fair laws and a preserved natural heritage.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "Jimmy Carter",
+              "event": "Inaugural Address",
+              "year": 1977,
+              "date": "1977-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-0",
+              "label": "1977 inaugural address"
+            },
+            "ref": "¶12.2",
+            "quote": "Our commitment to human rights must be absolute, our laws fair, our national beauty preserved; the powerful must not persecute the weak, and human dignity must be enhanced.",
+            "context": "Our commitment to human rights must be absolute, our laws fair, our national beauty preserved; the powerful must not persecute the weak, and human dignity must be enhanced.",
+            "mark": [
+              0,
+              172
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "carter-1976-hope-humility-justice",
+        "kind": "ambition",
+        "theme": "government",
+        "restatement": "Renew the country's search for humility, mercy and justice.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "Jimmy Carter",
+              "event": "Inaugural Address",
+              "year": 1977,
+              "date": "1977-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-0",
+              "label": "1977 inaugural address"
+            },
+            "ref": "¶23.2",
+            "quote": "that we had remembered the words of Micah and renewed our search for humility, mercy, and justice",
+            "context": "And I join in the hope that when my time as your President has ended, people might say this about our Nation: --that we had remembered the words of Micah and renewed our search for humility, mercy, and justice; --that we had torn down the barriers that separated those of different race and region and religion, and where there had been mistrust, built unity, with a respect for diversity; --that we had found productive work for those able to perform it; --that we had strengthened the American family, which is the basis of our society;",
+            "mark": [
+              112,
+              209
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "outcome",
+          "group": "carter-1976-inaugural-hopes",
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "No trigger; \"I join in the hope that when my time as your President has ended, people might say …\" states what he wants his term to achieve, and ¶26.1 calls these \"my goals\". Read as soft."
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "carter-1976-hope-end-barriers",
+        "kind": "ambition",
+        "theme": "rights",
+        "restatement": "Tear down barriers of race, region and religion.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "Jimmy Carter",
+              "event": "Inaugural Address",
+              "year": 1977,
+              "date": "1977-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-0",
+              "label": "1977 inaugural address"
+            },
+            "ref": "¶23.2",
+            "quote": "that we had torn down the barriers that separated those of different race and region and religion, and where there had been mistrust, built unity, with a respect for diversity",
+            "context": "And I join in the hope that when my time as your President has ended, people might say this about our Nation: --that we had remembered the words of Micah and renewed our search for humility, mercy, and justice; --that we had torn down the barriers that separated those of different race and region and religion, and where there had been mistrust, built unity, with a respect for diversity; --that we had found productive work for those able to perform it; --that we had strengthened the American family, which is the basis of our society;",
+            "mark": [
+              213,
+              388
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "outcome",
+          "group": "carter-1976-inaugural-hopes",
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "No trigger; a hope for his term that ¶26.1 calls \"my goals\". Read as soft."
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "carter-1976-hope-productive-work",
+        "kind": "ambition",
+        "theme": "economy",
+        "restatement": "Find productive work for everyone able to work.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "Jimmy Carter",
+              "event": "Inaugural Address",
+              "year": 1977,
+              "date": "1977-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-0",
+              "label": "1977 inaugural address"
+            },
+            "ref": "¶23.2",
+            "quote": "that we had found productive work for those able to perform it",
+            "context": "And I join in the hope that when my time as your President has ended, people might say this about our Nation: --that we had remembered the words of Micah and renewed our search for humility, mercy, and justice; --that we had torn down the barriers that separated those of different race and region and religion, and where there had been mistrust, built unity, with a respect for diversity; --that we had found productive work for those able to perform it; --that we had strengthened the American family, which is the basis of our society;",
+            "mark": [
+              392,
+              454
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "outcome",
+          "group": "carter-1976-inaugural-hopes",
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "No trigger; a hope for his term that ¶26.1 calls \"my goals\". Read as soft."
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "carter-1976-hope-family",
+        "kind": "ambition",
+        "theme": "welfare",
+        "restatement": "Strengthen the American family.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "Jimmy Carter",
+              "event": "Inaugural Address",
+              "year": 1977,
+              "date": "1977-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-0",
+              "label": "1977 inaugural address"
+            },
+            "ref": "¶23.2",
+            "quote": "that we had strengthened the American family, which is the basis of our society",
+            "context": "And I join in the hope that when my time as your President has ended, people might say this about our Nation: --that we had remembered the words of Micah and renewed our search for humility, mercy, and justice; --that we had torn down the barriers that separated those of different race and region and religion, and where there had been mistrust, built unity, with a respect for diversity; --that we had found productive work for those able to perform it; --that we had strengthened the American family, which is the basis of our society;",
+            "mark": [
+              458,
+              537
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "outcome",
+          "group": "carter-1976-inaugural-hopes",
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "No trigger; a hope for his term that ¶26.1 calls \"my goals\". Read as soft."
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "carter-1976-hope-equal-law",
+        "kind": "ambition",
+        "theme": "crime-justice",
+        "restatement": "Ensure respect for the law and equal treatment under it.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "Jimmy Carter",
+              "event": "Inaugural Address",
+              "year": 1977,
+              "date": "1977-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-0",
+              "label": "1977 inaugural address"
+            },
+            "ref": "¶24.1",
+            "quote": "that we had ensured respect for the law and equal treatment under the law, for the weak and the powerful, for the rich and the poor",
+            "context": "--that we had ensured respect for the law and equal treatment under the law, for the weak and the powerful, for the rich and the poor; and --that we had enabled our people to be proud of their own Government once again.",
+            "mark": [
+              2,
+              133
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "outcome",
+          "group": "carter-1976-inaugural-hopes",
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "No trigger; a hope for his term that ¶26.1 calls \"my goals\". Read as soft."
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "carter-1976-hope-proud-government",
+        "kind": "ambition",
+        "theme": "government",
+        "restatement": "Make Americans proud of their government again.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "Jimmy Carter",
+              "event": "Inaugural Address",
+              "year": 1977,
+              "date": "1977-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-0",
+              "label": "1977 inaugural address"
+            },
+            "ref": "¶24.1",
+            "quote": "that we had enabled our people to be proud of their own Government once again",
+            "context": "--that we had ensured respect for the law and equal treatment under the law, for the weak and the powerful, for the rich and the poor; and --that we had enabled our people to be proud of their own Government once again.",
+            "mark": [
+              141,
+              218
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "outcome",
+          "group": "carter-1976-inaugural-hopes",
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "No trigger; a hope for his term that ¶26.1 calls \"my goals\". Read as soft."
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "carter-1976-hope-lasting-peace",
+        "kind": "ambition",
+        "theme": "foreign-policy",
+        "restatement": "Build a lasting peace based on policies that reflect American values.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "Jimmy Carter",
+              "event": "Inaugural Address",
+              "year": 1977,
+              "date": "1977-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-0",
+              "label": "1977 inaugural address"
+            },
+            "ref": "¶25.1",
+            "quote": "I would hope that the nations of the world might say that we had built a lasting peace, based not on weapons of war but on international policies which reflect our own most precious values.",
+            "context": "I would hope that the nations of the world might say that we had built a lasting peace, based not on weapons of war but on international policies which reflect our own most precious values.",
+            "mark": [
+              0,
+              189
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "outcome",
+          "group": "carter-1976-inaugural-hopes",
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "No trigger; \"I would hope\" is read like \"I hope to\" (soft)."
+          },
+          "links": []
+        },
+        "verdict": null
+      }
+    ]
+  },
+  {
     "key": "1981-1985 Reagan",
     "name": "Ronald Reagan",
     "surname": "Reagan",
@@ -61616,10 +63559,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
 ];
 
 /** Total distinct promises across the corpus (sanity anchor for tests). */
-export const CORPUS_PROMISE_COUNT = 652;
+export const CORPUS_PROMISE_COUNT = 671;
 
 /** Total ambitions across the corpus. */
-export const CORPUS_AMBITION_COUNT = 276;
+export const CORPUS_AMBITION_COUNT = 291;
 
 /** Total promise occurrences (utterances) across the corpus. */
-export const CORPUS_OCCURRENCE_COUNT = 924;
+export const CORPUS_OCCURRENCE_COUNT = 944;
