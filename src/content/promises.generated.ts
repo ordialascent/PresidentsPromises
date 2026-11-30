@@ -131,6 +131,3174 @@ export interface CorpusTerm {
 /** Every term with its aggregated promise set, oldest first. */
 export const CORPUS_TERMS: CorpusTerm[] = [
   {
+    "key": "1981-1985 Reagan",
+    "name": "Ronald Reagan",
+    "surname": "Reagan",
+    "from": 1981,
+    "to": 1985,
+    "termLabel": "1981–1985",
+    "speechYear": 1980,
+    "label": "Reagan 1980",
+    "screening": {
+      "include": 53,
+      "others": 2,
+      "past": 1,
+      "describe": 27,
+      "conditional": 0,
+      "attack": 5,
+      "ceremony": 2
+    },
+    "screenedAdded": 15,
+    "promises": [
+      {
+        "id": "reagan-1980-act-now",
+        "kind": "promise",
+        "theme": "budget",
+        "restatement": "Begin acting on the economy and the deficit from the first day.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Inaugural Address",
+              "year": 1981,
+              "date": "1981-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-11",
+              "label": "1981 inaugural address"
+            },
+            "ref": "¶7.4",
+            "quote": "We are going to begin to act, beginning today.",
+            "context": "And let there be no misunderstanding: We are going to begin to act, beginning today.",
+            "mark": [
+              38,
+              84
+            ]
+          },
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Inaugural Address",
+              "year": 1981,
+              "date": "1981-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-11",
+              "label": "1981 inaugural address"
+            },
+            "ref": "¶7.3",
+            "quote": "We must act today in order to preserve tomorrow.",
+            "context": "We must act today in order to preserve tomorrow.",
+            "mark": [
+              0,
+              48
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": null,
+          "deadline": {
+            "stated": "beginning today",
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-compassion",
+        "kind": "promise",
+        "theme": "welfare",
+        "restatement": "Govern with the people's compassion.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Inaugural Address",
+              "year": 1981,
+              "date": "1981-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-11",
+              "label": "1981 inaugural address"
+            },
+            "ref": "¶19.1",
+            "quote": "We shall reflect the compassion that is so much a part of your makeup.",
+            "context": "We shall reflect the compassion that is so much a part of your makeup.",
+            "mark": [
+              0,
+              70
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-propose-recovery",
+        "kind": "promise",
+        "theme": "economy",
+        "restatement": "Propose removing the obstacles that slow the economy.",
+        "quality": "medium",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Inaugural Address",
+              "year": 1981,
+              "date": "1981-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-11",
+              "label": "1981 inaugural address"
+            },
+            "ref": "¶21.1",
+            "quote": "In the days ahead I will propose removing the roadblocks that have slowed our economy and reduced productivity.",
+            "context": "In the days ahead I will propose removing the roadblocks that have slowed our economy and reduced productivity.",
+            "mark": [
+              0,
+              111
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": null,
+          "deadline": {
+            "stated": "in the days ahead",
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "medium",
+            "object": "his proposals to Congress on the economy",
+            "record": "the President's public papers (messages and addresses to Congress)",
+            "criterion": "he sends Congress proposals to remove obstacles to economic growth",
+            "ambiguity": "The \"roadblocks\" are not named; proposals to cut taxes, spending or regulation count."
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": {
+          "verdict": "kept",
+          "asOf": "2026-11-30",
+          "summary": "On 18 February 1981 he presented his Program for Economic Recovery to Congress, proposing cuts in tax rates, spending and regulation.",
+          "attempt": null,
+          "review": null,
+          "evidence": [
+            {
+              "what": "Address Before a Joint Session of the Congress on the Program for Economic Recovery",
+              "url": "https://www.presidency.ucsb.edu/documents/address-before-joint-session-the-congress-the-program-for-economic-recovery-0",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1981-02-18",
+              "secondary": false
+            },
+            {
+              "what": "Message to the Congress Transmitting the Proposed Package on the Program for Economic Recovery",
+              "url": "https://www.presidency.ucsb.edu/documents/message-the-congress-transmitting-the-proposed-package-the-program-for-economic-recovery",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1981-02-18",
+              "secondary": false
+            }
+          ],
+          "uncertainty": {
+            "verdict": "clear",
+            "note": null
+          }
+        }
+      },
+      {
+        "id": "reagan-1980-balance-levels",
+        "kind": "promise",
+        "theme": "government",
+        "restatement": "Take steps to restore the balance between federal, state and local government.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Inaugural Address",
+              "year": 1981,
+              "date": "1981-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-11",
+              "label": "1981 inaugural address"
+            },
+            "ref": "¶21.2",
+            "quote": "Steps will be taken aimed at restoring the balance between the various levels of government.",
+            "context": "Steps will be taken aimed at restoring the balance between the various levels of government.",
+            "mark": [
+              0,
+              92
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "Passive voice; the steps are read as his administration's."
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-reawaken-industry",
+        "kind": "promise",
+        "theme": "economy",
+        "restatement": "Revive American industry, as a first priority.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Inaugural Address",
+              "year": 1981,
+              "date": "1981-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-11",
+              "label": "1981 inaugural address"
+            },
+            "ref": "¶21.4-21.5",
+            "quote": "to reawaken this industrial giant",
+            "context": "It is time to reawaken this industrial giant, to get government back within its means, and to lighten our punitive tax burden. And these will be our first priorities, and on these principles there will be no compromise.",
+            "mark": [
+              11,
+              44
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "outcome",
+          "group": "reagan-1980-first-priorities",
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "\"It is time to\" is soft, but ¶21.5 makes these \"our first priorities\" with \"no compromise\"; read as firm."
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-government-within-means",
+        "kind": "promise",
+        "theme": "budget",
+        "restatement": "Bring federal spending back within revenues, as a first priority.",
+        "quality": "medium",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Inaugural Address",
+              "year": 1981,
+              "date": "1981-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-11",
+              "label": "1981 inaugural address"
+            },
+            "ref": "¶21.4-21.5",
+            "quote": "to get government back within its means",
+            "context": "It is time to reawaken this industrial giant, to get government back within its means, and to lighten our punitive tax burden. And these will be our first priorities, and on these principles there will be no compromise.",
+            "mark": [
+              46,
+              85
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "outcome",
+          "group": "reagan-1980-first-priorities",
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "medium",
+            "object": "the federal budget balance",
+            "record": "Treasury/OMB federal surplus or deficit by fiscal year (FYFSD)",
+            "criterion": "the federal budget is balanced in the last full fiscal year before the deadline (FY1984)",
+            "ambiguity": "\"Within its means\" is read as a balanced budget; a deficit smaller than in FY1980 would be partly."
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "\"It is time to\" is soft, but ¶21.5 makes these \"our first priorities\" with \"no compromise\"; read as firm."
+          },
+          "links": []
+        },
+        "verdict": {
+          "verdict": "broken",
+          "asOf": "2026-11-30",
+          "summary": "The budget was not balanced. The deficit grew from $73.8 billion in FY1980 to $185.4 billion in FY1984, after peaking at $207.8 billion in FY1983.",
+          "attempt": "initiated",
+          "review": null,
+          "evidence": [
+            {
+              "what": "Federal surplus or deficit (FYFSD), fiscal years 1980-1984 (-73,830; -185,367; FY1983 -207,802, millions of dollars)",
+              "url": "https://fred.stlouisfed.org/series/FYFSD",
+              "publisher": "Federal Reserve Bank of St. Louis (FRED), from OMB and Treasury data",
+              "date": "2026-11-30",
+              "secondary": false
+            },
+            {
+              "what": "Message to the Congress Transmitting the Proposed Package on the Program for Economic Recovery (spending cuts proposed)",
+              "url": "https://www.presidency.ucsb.edu/documents/message-the-congress-transmitting-the-proposed-package-the-program-for-economic-recovery",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1981-02-18",
+              "secondary": false
+            }
+          ],
+          "uncertainty": {
+            "verdict": "clear",
+            "note": null
+          }
+        }
+      },
+      {
+        "id": "reagan-1980-lighten-taxes",
+        "kind": "promise",
+        "theme": "taxes",
+        "restatement": "Lighten the tax burden, as a first priority.",
+        "quality": "medium",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Inaugural Address",
+              "year": 1981,
+              "date": "1981-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-11",
+              "label": "1981 inaugural address"
+            },
+            "ref": "¶21.4-21.5",
+            "quote": "to lighten our punitive tax burden",
+            "context": "It is time to reawaken this industrial giant, to get government back within its means, and to lighten our punitive tax burden. And these will be our first priorities, and on these principles there will be no compromise.",
+            "mark": [
+              91,
+              125
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "outcome",
+          "group": "reagan-1980-first-priorities",
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "medium",
+            "object": "the federal tax burden",
+            "record": "OMB federal receipts as a share of GDP, by fiscal year",
+            "criterion": "federal receipts are a smaller share of GDP in FY1984 than in FY1980",
+            "ambiguity": "\"Tax burden\" names no measure; federal receipts as a share of GDP are read as the measure."
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "\"It is time to\" is soft, but ¶21.5 makes these \"our first priorities\" with \"no compromise\"; read as firm."
+          },
+          "links": []
+        },
+        "verdict": {
+          "verdict": "kept",
+          "asOf": "2026-11-30",
+          "summary": "The Economic Recovery Tax Act of 1981 cut income tax rates across the board. Federal receipts fell from 18.1% of GDP in FY1980 to 16.5% in FY1984, despite later tax increases.",
+          "attempt": null,
+          "review": null,
+          "evidence": [
+            {
+              "what": "Economic Recovery Tax Act of 1981 (Public Law 97-34)",
+              "url": "https://www.congress.gov/bill/97th-congress/house-bill/4242",
+              "publisher": "Congress.gov",
+              "date": "1981-08-13",
+              "secondary": false
+            },
+            {
+              "what": "Federal receipts as percent of GDP (FYFRGDA188S), FY1980 18.10, FY1984 16.51",
+              "url": "https://fred.stlouisfed.org/series/FYFRGDA188S",
+              "publisher": "Federal Reserve Bank of St. Louis (FRED), from OMB data",
+              "date": "2026-11-30",
+              "secondary": false
+            }
+          ],
+          "uncertainty": {
+            "verdict": "probable",
+            "note": "The tax laws of 1982 and 1984 took back part of the 1981 cut; on the receipts measure the burden was still lighter at the deadline."
+          }
+        }
+      },
+      {
+        "id": "reagan-1980-stand-by-allies",
+        "kind": "promise",
+        "theme": "foreign-policy",
+        "restatement": "Strengthen ties with allies and never cast them aside.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Inaugural Address",
+              "year": 1981,
+              "date": "1981-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-11",
+              "label": "1981 inaugural address"
+            },
+            "ref": "¶24.1-24.4",
+            "quote": "we will strengthen our historic ties and assure them of our support and firm commitment.",
+            "context": "To those neighbors and allies who share our freedom, we will strengthen our historic ties and assure them of our support and firm commitment. We will match loyalty with loyalty. We will strive for mutually beneficial relations. We will not use our friendship to impose on their sovereignty, for our own sovereignty is not for sale.",
+            "mark": [
+              53,
+              141
+            ]
+          },
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶80.1",
+            "quote": "we shall not do so by breaking our word or casting aside old friends and allies.",
+            "context": "The time is now to say that while we shall seek new friendships and expand and improve others, we shall not do so by breaking our word or casting aside old friends and allies.",
+            "mark": [
+              95,
+              175
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-peace-no-surrender",
+        "kind": "promise",
+        "theme": "foreign-policy",
+        "restatement": "Negotiate and sacrifice for peace, but never surrender for it.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Inaugural Address",
+              "year": 1981,
+              "date": "1981-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-11",
+              "label": "1981 inaugural address"
+            },
+            "ref": "¶25.2",
+            "quote": "We will negotiate for it, sacrifice for it; we will not surrender for it, now or ever.",
+            "context": "We will negotiate for it, sacrifice for it; we will not surrender for it, now or ever.",
+            "mark": [
+              0,
+              86
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-act-for-security",
+        "kind": "promise",
+        "theme": "defense",
+        "restatement": "Act when national security requires it.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Inaugural Address",
+              "year": 1981,
+              "date": "1981-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-11",
+              "label": "1981 inaugural address"
+            },
+            "ref": "¶26.3",
+            "quote": "When action is required to preserve our national security, we will act.",
+            "context": "When action is required to preserve our national security, we will act.",
+            "mark": [
+              0,
+              71
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-sufficient-strength",
+        "kind": "promise",
+        "theme": "defense",
+        "restatement": "Keep enough military strength to prevail if needed.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Inaugural Address",
+              "year": 1981,
+              "date": "1981-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-11",
+              "label": "1981 inaugural address"
+            },
+            "ref": "¶26.4",
+            "quote": "We will maintain sufficient strength to prevail if need be",
+            "context": "We will maintain sufficient strength to prevail if need be, knowing that if we do so we have the best chance of never having to use that strength.",
+            "mark": [
+              0,
+              58
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-governors-liaison",
+        "kind": "promise",
+        "theme": "rights",
+        "restatement": "Set up a liaison with the 50 governors to remove discrimination against women from state law.",
+        "quality": "high",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶4.3",
+            "quote": "As president, I will establish a liaison with the 50 governors to encourage them to eliminate, where it exists, discrimination against women.",
+            "context": "As president, I will establish a liaison with the 50 governors to encourage them to eliminate, where it exists, discrimination against women.",
+            "mark": [
+              0,
+              141
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": "reagan-1980-women-equity",
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "high",
+            "object": "a liaison between the President and the 50 governors on discrimination against women",
+            "record": "the President's public papers",
+            "criterion": "the liaison is established",
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": {
+          "verdict": "kept",
+          "asOf": "2026-11-30",
+          "summary": "In October 1981 he launched the Fifty States Project, with representatives named by the governors, to find and remove state laws that discriminate against women, citing this pledge.",
+          "attempt": null,
+          "review": null,
+          "evidence": [
+            {
+              "what": "Remarks at a White House Luncheon for the Governors' Representatives to the Fifty States Project for Women (\"I pledged that, as President, I would establish a liaison with the 50 Governors ... You are the result of that.\")",
+              "url": "https://www.presidency.ucsb.edu/documents/remarks-white-house-luncheon-for-the-governors-representatives-the-fifty-states-project",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1981-10-07",
+              "secondary": false
+            }
+          ],
+          "uncertainty": {
+            "verdict": "clear",
+            "note": null
+          }
+        }
+      },
+      {
+        "id": "reagan-1980-monitor-laws-women",
+        "kind": "promise",
+        "theme": "rights",
+        "restatement": "Monitor federal laws on discrimination against women, and propose new statutes where needed.",
+        "quality": "medium",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶4.4",
+            "quote": "I will monitor federal laws to insure their implementation and to add statutes if they are needed.",
+            "context": "I will monitor federal laws to insure their implementation and to add statutes if they are needed.",
+            "mark": [
+              0,
+              98
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": "reagan-1980-women-equity",
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "medium",
+            "object": "federal laws on discrimination against women",
+            "record": "executive orders; the President's public papers",
+            "criterion": "a standing federal review of these laws is set up, and corrective statutes are proposed where it finds them needed",
+            "ambiguity": "\"Monitor\" is not defined; a formal review body with a mandate over federal law counts."
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "\"Federal laws\" is read in the context of ¶4.3: laws on discrimination against women."
+          },
+          "links": []
+        },
+        "verdict": {
+          "verdict": "kept",
+          "asOf": "2026-11-30",
+          "summary": "Executive Order 12336 (December 1981) set up the Task Force on Legal Equity for Women, and the Justice Department reviewed federal statutes. By April 1984 it had found 140 that treat men and women differently, and the administration had proposed legislation to correct 122 of them.",
+          "attempt": null,
+          "review": null,
+          "evidence": [
+            {
+              "what": "Remarks on Signing Executive Order 12336, Establishing the Task Force on Legal Equity for Women",
+              "url": "https://www.presidency.ucsb.edu/documents/remarks-signing-executive-order-12336-establishing-the-task-force-legal-equity-for-women",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1981-12-21",
+              "secondary": false
+            },
+            {
+              "what": "Remarks at the Conference Luncheon of the Women Business Owners of New York (\"found 140 ... We have already proposed legislation to correct 122 of them\")",
+              "url": "https://www.presidency.ucsb.edu/documents/remarks-the-conference-luncheon-the-women-business-owners-new-york",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1984-04-05",
+              "secondary": false
+            }
+          ],
+          "uncertainty": {
+            "verdict": "clear",
+            "note": null
+          }
+        }
+      },
+      {
+        "id": "reagan-1980-restore-capacity",
+        "kind": "promise",
+        "theme": "government",
+        "restatement": "Restore a federal government that works without dominating people's lives.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶19.1",
+            "quote": "I pledge to restore to the federal government the capacity to do the people's work without dominating their lives.",
+            "context": "As your nominee, I pledge to restore to the federal government the capacity to do the people's work without dominating their lives.",
+            "mark": [
+              17,
+              131
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-work-wisely",
+        "kind": "promise",
+        "theme": "government",
+        "restatement": "Run a government that works well and wisely.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶19.2",
+            "quote": "I pledge to you a government that will not only work well, but wisely",
+            "context": "I pledge to you a government that will not only work well, but wisely; its ability to act tempered by prudence and its willingness to do good balanced by the knowledge that government is never more dangerous than when our desire to have it help us blinds us to its great power to harm us.",
+            "mark": [
+              0,
+              69
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-protect-safety-environment",
+        "kind": "promise",
+        "theme": "environment",
+        "restatement": "Not let energy production endanger people's safety or the environment.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶30.2",
+            "quote": "We will not permit the safety of our people or our environment heritage to be jeopardized",
+            "context": "We will not permit the safety of our people or our environment heritage to be jeopardized, but we are going to reaffirm that the economic prosperity of our people is a fundamental part of our environment.",
+            "mark": [
+              0,
+              89
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": "reagan-1980-energy-and-environment",
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-prosperity-environment",
+        "kind": "promise",
+        "theme": "economy",
+        "restatement": "Treat economic prosperity as part of environmental policy.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶30.2",
+            "quote": "we are going to reaffirm that the economic prosperity of our people is a fundamental part of our environment.",
+            "context": "We will not permit the safety of our people or our environment heritage to be jeopardized, but we are going to reaffirm that the economic prosperity of our people is a fundamental part of our environment.",
+            "mark": [
+              95,
+              204
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": "reagan-1980-energy-and-environment",
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-government-under-control",
+        "kind": "promise",
+        "theme": "government",
+        "restatement": "Bring the federal government back under control.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶38.1",
+            "quote": "I will not accept the excuse that the federal government has grown so big and powerful that it is beyond the control of any president, any administration or Congress.",
+            "context": "I will not accept the excuse that the federal government has grown so big and powerful that it is beyond the control of any president, any administration or Congress.",
+            "mark": [
+              0,
+              166
+            ]
+          },
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶34.1",
+            "quote": "the courage to bring our government back under control",
+            "context": "We must have the clarity of vision to see the difference between what is essential and what is merely desirable, and then the courage to bring our government back under control and make it acceptable to the people.",
+            "mark": [
+              122,
+              176
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-hiring-freeze",
+        "kind": "promise",
+        "theme": "government",
+        "restatement": "Make a federal hiring freeze his first act as president.",
+        "quality": "high",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶36.3",
+            "quote": "my first act as chief executive will be to impose an immediate and thorough freeze on federal hiring.",
+            "context": "Therefore, my first act as chief executive will be to impose an immediate and thorough freeze on federal hiring.",
+            "mark": [
+              11,
+              112
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": "reagan-1980-federal-diet",
+          "deadline": {
+            "stated": "my first act as chief executive",
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "high",
+            "object": "a freeze on federal civilian hiring",
+            "record": "the President's public papers (memoranda)",
+            "criterion": "a hiring freeze is ordered as his first official act",
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": {
+          "verdict": "kept",
+          "asOf": "2026-11-30",
+          "summary": "Right after the inaugural he signed a memorandum ordering a strict freeze on federal civilian hiring, calling it his first official act.",
+          "attempt": null,
+          "review": null,
+          "evidence": [
+            {
+              "what": "Memorandum Directing a Federal Employee Hiring Freeze (\"I am ordering today a strict freeze on the hiring of Federal civilian employees\")",
+              "url": "https://www.presidency.ucsb.edu/documents/memorandum-directing-federal-employee-hiring-freeze",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1981-01-20",
+              "secondary": false
+            },
+            {
+              "what": "Remarks on Signing the Federal Employee Hiring Freeze Memorandum and the Cabinet Member Nominations (\"which is my first official act\")",
+              "url": "https://www.presidency.ucsb.edu/documents/remarks-signing-the-federal-employee-hiring-freeze-memorandum-and-the-cabinet-member",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1981-01-20",
+              "secondary": false
+            }
+          ],
+          "uncertainty": {
+            "verdict": "clear",
+            "note": null
+          }
+        }
+      },
+      {
+        "id": "reagan-1980-review-agencies",
+        "kind": "promise",
+        "theme": "government",
+        "restatement": "Have outside experts review every federal department and agency.",
+        "quality": "medium",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶36.4",
+            "quote": "we are going to enlist the very best minds from business, labor and whatever quarter to conduct a detailed review of every department, bureau and agency that lives by federal appropriations.",
+            "context": "Then, we are going to enlist the very best minds from business, labor and whatever quarter to conduct a detailed review of every department, bureau and agency that lives by federal appropriations.",
+            "mark": [
+              6,
+              196
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": "reagan-1980-federal-diet",
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "medium",
+            "object": "a review of federal departments and agencies by people from outside government",
+            "record": "executive orders; the review's reports",
+            "criterion": "a review of the federal departments and agencies by members drawn from outside government is set up and carried out",
+            "ambiguity": "\"Every\" agency and members from \"labor\" are not checked one by one; a government-wide review by private-sector members counts."
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": {
+          "verdict": "kept",
+          "asOf": "2026-11-30",
+          "summary": "In June 1982 he set up the President's Private Sector Survey on Cost Control (the Grace Commission), up to 150 members from private life, to study cost control across the government. Its final report was presented in January 1984.",
+          "attempt": null,
+          "review": null,
+          "evidence": [
+            {
+              "what": "Executive Order 12369, President's Private Sector Survey on Cost Control in the Federal Government",
+              "url": "https://www.presidency.ucsb.edu/documents/executive-order-12369-presidents-private-sector-survey-cost-control-the-federal-government",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1982-06-30",
+              "secondary": false
+            },
+            {
+              "what": "Remarks on Receiving the Final Report of the President's Private Sector Survey on Cost Control in the Federal Government",
+              "url": "https://www.presidency.ucsb.edu/documents/remarks-receiving-the-final-report-the-presidents-private-sector-survey-cost-control-the",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1984-01-16",
+              "secondary": false
+            }
+          ],
+          "uncertainty": {
+            "verdict": "probable",
+            "note": "The order names members \"from among citizens in private life\", not labor specifically, and coverage of every single agency is not checked."
+          }
+        }
+      },
+      {
+        "id": "reagan-1980-enlist-employees",
+        "kind": "promise",
+        "theme": "government",
+        "restatement": "Ask federal employees for ideas on a more efficient government.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶36.5",
+            "quote": "We are also going to enlist the help and ideas of many dedicated and hard working government employees at all levels",
+            "context": "We are also going to enlist the help and ideas of many dedicated and hard working government employees at all levels who want a more efficient government as much as the rest of us do.",
+            "mark": [
+              0,
+              116
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": "reagan-1980-federal-diet",
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-turn-over-to-states",
+        "kind": "promise",
+        "theme": "government",
+        "restatement": "Hand federal programs that states run better to the states, with the money to pay for them.",
+        "quality": "medium",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶37.4",
+            "quote": "Everything that can be run more effectively by state and local government we shall turn over to state and local government, along with the funding sources to pay for it.",
+            "context": "Everything that can be run more effectively by state and local government we shall turn over to state and local government, along with the funding sources to pay for it.",
+            "mark": [
+              0,
+              169
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": "reagan-1980-federalism",
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "medium",
+            "object": "federal programs and their funding",
+            "record": "enacted legislation (Statutes at Large); the President's public papers",
+            "criterion": "a law transfers federal programs to state and local government together with funding sources to pay for them",
+            "ambiguity": "Which programs \"can be run more effectively\" locally is not said; any transfer of program control to the states counts, and \"funding sources\" is read as revenue the states keep, not only grants."
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": {
+          "verdict": "partly",
+          "asOf": "2026-11-30",
+          "summary": "The 1981 budget law merged many categorical grant programmes into block grants that states run. The 1982 plan to hand programmes to the states with a trust fund from federal excise taxes was not enacted, so no revenue sources were turned over.",
+          "attempt": null,
+          "review": null,
+          "evidence": [
+            {
+              "what": "Omnibus Budget Reconciliation Act of 1981 (Public Law 97-35), e.g. Title VI Subtitle B (Community Services Block Grant) and Title IX Subtitle A (health block grants)",
+              "url": "https://www.govinfo.gov/app/details/STATUTE-95/STATUTE-95-Pg357",
+              "publisher": "govinfo (U.S. Government Publishing Office)",
+              "date": "1981-08-13",
+              "secondary": false
+            },
+            {
+              "what": "Address Before a Joint Session of the Congress Reporting on the State of the Union, 1982 (federalism plan; excise taxes to a \"grass roots trust fund\" for the states from 1984)",
+              "url": "https://www.presidency.ucsb.edu/documents/address-before-joint-session-the-congress-reporting-the-state-the-union-2",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1982-01-26",
+              "secondary": false
+            }
+          ],
+          "uncertainty": {
+            "verdict": "clear",
+            "note": null
+          }
+        }
+      },
+      {
+        "id": "reagan-1980-end-merry-go-round",
+        "kind": "promise",
+        "theme": "government",
+        "restatement": "End federal strings on money spent by states and cities.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶37.5",
+            "quote": "We are going to put an end to the money merry-go-round where our money becomes Washington's money, to be spent by the states and cities exactly the way the federal bureaucrats tell them to.",
+            "context": "We are going to put an end to the money merry-go-round where our money becomes Washington's money, to be spent by the states and cities exactly the way the federal bureaucrats tell them to.",
+            "mark": [
+              0,
+              189
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": "reagan-1980-federalism",
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-taxpayer-truth",
+        "kind": "promise",
+        "theme": "government",
+        "restatement": "From the first day, establish that government exists to serve, not to be funded.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶38.2-38.4",
+            "quote": "We are going to put an end to the notion that the American taxpayer exists to fund the federal government.",
+            "context": "We are going to put an end to the notion that the American taxpayer exists to fund the federal government. The federal government exists to serve the American people. On January 20th, we are going to re-establish that truth.",
+            "mark": [
+              0,
+              106
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": "reagan-1980-january-20",
+          "deadline": {
+            "stated": "On January 20th",
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-tax-relief-action",
+        "kind": "promise",
+        "theme": "taxes",
+        "restatement": "Start action on substantial tax relief on 20 January 1981.",
+        "quality": "medium",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶39.1",
+            "quote": "Also on that date we are going to initiate action to get substantial relief for our taxpaying citizens",
+            "context": "Also on that date we are going to initiate action to get substantial relief for our taxpaying citizens and action to put people back to work.",
+            "mark": [
+              0,
+              102
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": "reagan-1980-january-20",
+          "deadline": {
+            "stated": "on that date (January 20th)",
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "medium",
+            "object": "action toward a tax cut",
+            "record": "the President's public papers for 20 January 1981",
+            "criterion": "a formal step toward tax relief (a proposal, order or directive) is taken on 20 January 1981",
+            "ambiguity": "\"Initiate action\" is read as a formal executive step; announcing proposals to come does not count."
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "\"That date\" refers back to \"January 20th\" in ¶38.4."
+          },
+          "links": []
+        },
+        "verdict": {
+          "verdict": "broken",
+          "asOf": "2026-11-30",
+          "summary": "His recorded acts on 20 January 1981 were the hiring freeze and his Cabinet nominations; none concerned taxes. The inaugural said he would propose measures \"in the days ahead\", and the tax-cut proposal went to Congress on 18 February 1981.",
+          "attempt": "initiated",
+          "review": null,
+          "evidence": [
+            {
+              "what": "Remarks on Signing the Federal Employee Hiring Freeze Memorandum and the Cabinet Member Nominations (the acts signed that day)",
+              "url": "https://www.presidency.ucsb.edu/documents/remarks-signing-the-federal-employee-hiring-freeze-memorandum-and-the-cabinet-member",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1981-01-20",
+              "secondary": false
+            },
+            {
+              "what": "Digest of Other White House Announcements, 20 January 1981",
+              "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-9070",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1981-01-20",
+              "secondary": false
+            },
+            {
+              "what": "Message to the Congress Transmitting the Proposed Package on the Program for Economic Recovery (the tax-cut proposal)",
+              "url": "https://www.presidency.ucsb.edu/documents/message-the-congress-transmitting-the-proposed-package-the-program-for-economic-recovery",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1981-02-18",
+              "secondary": false
+            }
+          ],
+          "uncertainty": {
+            "verdict": "contested",
+            "note": "The step came four weeks late, and a day's slip is not rounded up (§4). A reader who counts the inaugural's announcement on that day as initiating action would call it kept."
+          }
+        }
+      },
+      {
+        "id": "reagan-1980-jobs-action",
+        "kind": "promise",
+        "theme": "economy",
+        "restatement": "Start action to put people back to work on 20 January 1981.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶39.1",
+            "quote": "action to put people back to work.",
+            "context": "Also on that date we are going to initiate action to get substantial relief for our taxpaying citizens and action to put people back to work.",
+            "mark": [
+              107,
+              141
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": "reagan-1980-january-20",
+          "deadline": {
+            "stated": "on that date (January 20th)",
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "\"That date\" refers back to \"January 20th\" in ¶38.4."
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-common-sense",
+        "kind": "promise",
+        "theme": "government",
+        "restatement": "Run government with everyday common sense.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶39.3",
+            "quote": "We will simply apply to government the common sense we all use in our daily lives.",
+            "context": "We will simply apply to government the common sense we all use in our daily lives.",
+            "mark": [
+              0,
+              82
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-reduce-government-share",
+        "kind": "promise",
+        "theme": "budget",
+        "restatement": "Reduce federal spending as a share of the economy.",
+        "quality": "medium",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶46.3",
+            "quote": "We will also work to reduce the cost of government as a percentage of our gross national product.",
+            "context": "We will also work to reduce the cost of government as a percentage of our gross national product.",
+            "mark": [
+              0,
+              97
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "outcome",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "medium",
+            "object": "federal outlays as a share of national output",
+            "record": "OMB federal outlays as a share of GDP, by fiscal year",
+            "criterion": "federal outlays are a smaller share of output in FY1984 (the last full fiscal year before the deadline) than in FY1980",
+            "ambiguity": "The official series now uses GDP, not GNP; GDP is read as the measure, and FY1980, the last year before he took office, as the baseline."
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": {
+          "verdict": "broken",
+          "asOf": "2026-11-30",
+          "summary": "Federal outlays were 20.7% of GDP in FY1980 and 21.1% in FY1984, after peaking at 22.3% in FY1982. Spending as a share of the economy rose.",
+          "attempt": "initiated",
+          "review": null,
+          "evidence": [
+            {
+              "what": "Federal outlays as percent of GDP (FYONGDA188S), FY1980 20.68, FY1982 22.30, FY1984 21.10",
+              "url": "https://fred.stlouisfed.org/series/FYONGDA188S",
+              "publisher": "Federal Reserve Bank of St. Louis (FRED), from OMB data",
+              "date": "2026-11-30",
+              "secondary": false
+            },
+            {
+              "what": "Address Before a Joint Session of the Congress on the Program for Economic Recovery (proposed spending cuts)",
+              "url": "https://www.presidency.ucsb.edu/documents/address-before-joint-session-the-congress-the-program-for-economic-recovery-0",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1981-02-18",
+              "secondary": false
+            }
+          ],
+          "uncertainty": {
+            "verdict": "probable",
+            "note": "Measured from FY1981 (21.1%), the year he took office mid-way, the share was about the same at the deadline (21.15% against 21.10%); the verdict uses FY1980 as stated in the criterion."
+          }
+        }
+      },
+      {
+        "id": "reagan-1980-honest-priorities",
+        "kind": "promise",
+        "theme": "budget",
+        "restatement": "Set honest and realistic priorities in policy and the budget.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶47.1",
+            "quote": "The first task of national leadership is to set honest and realistic priorities in our policies and our budget and I pledge that my administration will do that.",
+            "context": "The first task of national leadership is to set honest and realistic priorities in our policies and our budget and I pledge that my administration will do that.",
+            "mark": [
+              0,
+              160
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-leave-no-one-behind",
+        "kind": "promise",
+        "theme": "welfare",
+        "restatement": "Leave no one behind, especially minorities.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶49.6",
+            "quote": "we're not going to leave anyone behind.",
+            "context": "Our message will be: we have to move ahead, but we're not going to leave anyone behind.",
+            "mark": [
+              48,
+              87
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-job-skills",
+        "kind": "promise",
+        "theme": "economy",
+        "restatement": "Help people without skills get them.",
+        "quality": "medium",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶51.1",
+            "quote": "For those without skills, we'll find a way to help them get skills.",
+            "context": "For those without skills, we'll find a way to help them get skills.",
+            "mark": [
+              0,
+              67
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "medium",
+            "object": "federal job training",
+            "record": "enacted legislation (Statutes at Large)",
+            "criterion": "a federal job-training programme is enacted or set up",
+            "ambiguity": "\"Find a way\" names no means; a new job-training law counts."
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": {
+          "verdict": "kept",
+          "asOf": "2026-11-30",
+          "summary": "He signed the Job Training Partnership Act in October 1982, which set up federal job training run with states and private industry councils.",
+          "attempt": null,
+          "review": null,
+          "evidence": [
+            {
+              "what": "Job Training Partnership Act (Public Law 97-300)",
+              "url": "https://www.congress.gov/bill/97th-congress/senate-bill/2036",
+              "publisher": "Congress.gov",
+              "date": "1982-10-13",
+              "secondary": false
+            },
+            {
+              "what": "Remarks on Signing the Job Training Partnership Act",
+              "url": "https://www.presidency.ucsb.edu/documents/remarks-signing-the-job-training-partnership-act",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1982-10-13",
+              "secondary": false
+            }
+          ],
+          "uncertainty": {
+            "verdict": "clear",
+            "note": null
+          }
+        }
+      },
+      {
+        "id": "reagan-1980-inner-city-opportunities",
+        "kind": "promise",
+        "theme": "economy",
+        "restatement": "Create job opportunities, especially in the inner cities.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶52.1",
+            "quote": "For those without job opportunities, we'll stimulate new opportunities, particularly in the inner cities where they live.",
+            "context": "For those without job opportunities, we'll stimulate new opportunities, particularly in the inner cities where they live.",
+            "mark": [
+              0,
+              121
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "outcome",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-restore-hope",
+        "kind": "promise",
+        "theme": "welfare",
+        "restatement": "Restore hope to those who have lost it.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶53.1",
+            "quote": "For those who have abandoned hope, we'll restore hope and we'll welcome them into a great national crusade to make America great again!",
+            "context": "For those who have abandoned hope, we'll restore hope and we'll welcome them into a great national crusade to make America great again!",
+            "mark": [
+              0,
+              135
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-safety-first-priority",
+        "kind": "promise",
+        "theme": "defense",
+        "restatement": "Make protecting Americans from hostile powers his first priority.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶70.2",
+            "quote": "As president, fulfilling that responsibility will be my number one priority.",
+            "context": "As president, fulfilling that responsibility will be my number one priority.",
+            "mark": [
+              0,
+              76
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "\"That responsibility\" is to ensure that a hostile foreign power cannot successfully threaten Americans' safety (¶70.1)."
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-equal-opportunity",
+        "kind": "promise",
+        "theme": "rights",
+        "restatement": "Do everything in his power to bring about equal opportunity for all.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Ronald Reagan",
+              "event": "Presidential Debate in Cleveland",
+              "year": 1980,
+              "date": "1980-10-28",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-cleveland",
+              "label": "1980 debate"
+            },
+            "ref": "¶86.4-86.5",
+            "quote": "And I would do everything I could in my power to bring that about.",
+            "context": "But I believe that all of us together — and I believe the Presidency is what Teddy Roosevelt said it was; it's a bully pulpit — and I think that something can be done from there, because the goal for all of us should be that one day, things will be done neither because of nor in spite of any of the differences between us — ethnic differences or racial differences, whatever they may be — that we will have total equal opportunity for all people. And I would do everything I could in my power to bring that about.",
+            "mark": [
+              448,
+              514
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "\"That\" is \"total equal opportunity for all people\" (¶86.4); \"I would\" is read as conditioned on his election."
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-no-negotiation-terrorists",
+        "kind": "promise",
+        "theme": "foreign-policy",
+        "restatement": "Never negotiate with terrorists.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Ronald Reagan",
+              "event": "Presidential Debate in Cleveland",
+              "year": 1980,
+              "date": "1980-10-28",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-cleveland",
+              "label": "1980 debate"
+            },
+            "ref": "¶134.2",
+            "quote": "there will be no negotiation with terrorists of any kind.",
+            "context": "I have no quarrel whatsoever with the things that have been done, because I believe it is high time that the civilized countries of the world made it plain that there is no room worldwide for terrorism; there will be no negotiation with terrorists of any kind.",
+            "mark": [
+              203,
+              260
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "contested",
+            "note": "The sentence says it is time the civilized countries made this plain, so the committer may be those countries, not his administration. Included under the protocol's rule for unclear tests. Rated low because secret contacts leave no public record that could show the stance held."
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-halt-proliferation",
+        "kind": "promise",
+        "theme": "foreign-policy",
+        "restatement": "Make halting nuclear proliferation a major part of his foreign policy.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Ronald Reagan",
+              "event": "Presidential Debate in Cleveland",
+              "year": 1980,
+              "date": "1980-10-28",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-cleveland",
+              "label": "1980 debate"
+            },
+            "ref": "¶134.4",
+            "quote": "nuclear proliferation, or the trying to halt it, would be a major part of a foreign policy of mine.",
+            "context": "I have never made the statement that he suggested about nuclear proliferation, and nuclear proliferation, or the trying to halt it, would be a major part of a foreign policy of mine.",
+            "mark": [
+              83,
+              182
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "No trigger; \"would be ... a foreign policy of mine\" is read as conditioned on his election."
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-negotiate-arms-reductions",
+        "kind": "promise",
+        "theme": "foreign-policy",
+        "restatement": "Negotiate with the Soviet Union, as long as it takes, to reduce nuclear weapons.",
+        "quality": "medium",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Ronald Reagan",
+              "event": "Presidential Debate in Cleveland",
+              "year": 1980,
+              "date": "1980-10-28",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-cleveland",
+              "label": "1980 debate"
+            },
+            "ref": "¶156.2",
+            "quote": "we will sit and negotiate with you as long as it takes, to have not only legitimate arms limitation but to have a reduction of these nuclear weapons to the point that neither one of us represents a threat to the other.",
+            "context": "And I would say to the Soviet Union, we will sit and negotiate with you as long as it takes, to have not only legitimate arms limitation but to have a reduction of these nuclear weapons to the point that neither one of us represents a threat to the other.",
+            "mark": [
+              37,
+              255
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "medium",
+            "object": "US-Soviet negotiations on reducing nuclear weapons",
+            "record": "the President's public papers; joint US-Soviet announcements",
+            "criterion": "the United States opens negotiations with the Soviet Union on reducing (not only limiting) nuclear weapons and stays ready to continue them through the term",
+            "ambiguity": "\"As long as it takes\" has no end point; it is read as the United States not walking away from such talks, not as reaching an agreement."
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": {
+          "verdict": "kept",
+          "asOf": "2026-11-30",
+          "summary": "Strategic Arms Reduction Talks (START), aimed at reductions rather than limits, opened in Geneva on 29 June 1982. In January 1985, Shultz and Gromyko agreed in Geneva on new negotiations on nuclear and space arms.",
+          "attempt": null,
+          "review": null,
+          "evidence": [
+            {
+              "what": "Statement on the Strategic Arms Reduction Talks (negotiations to begin in Geneva on June 29)",
+              "url": "https://www.presidency.ucsb.edu/documents/statement-the-strategic-arms-reduction-talks",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1982-06-25",
+              "secondary": false
+            },
+            {
+              "what": "Statement Announcing the United States Negotiators and Special Advisers for the Nuclear and Space Arms Negotiations With the Soviet Union (agreement reached at Geneva on 8 January 1985)",
+              "url": "https://www.presidency.ucsb.edu/documents/statement-announcing-the-united-states-negotiators-and-special-advisers-for-the-nuclear",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1985-01-18",
+              "secondary": false
+            }
+          ],
+          "uncertainty": {
+            "verdict": "clear",
+            "note": null
+          }
+        }
+      },
+      {
+        "id": "reagan-1980-current-beneficiaries",
+        "kind": "promise",
+        "theme": "retirement",
+        "restatement": "No one now depending on Social Security will lose their check.",
+        "quality": "medium",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Ronald Reagan",
+              "event": "Presidential Debate in Cleveland",
+              "year": 1980,
+              "date": "1980-10-28",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-cleveland",
+              "label": "1980 debate"
+            },
+            "ref": "¶204.1",
+            "quote": "no one presently dependent on social security is going to have the rug pulled out from under them and not get their check.",
+            "context": "What is needed is a study that I have proposed by a task force of experts to look into this entire problem as to how it can be reformed and made actuarially sound, but with the premise that no one presently dependent on social security is going to have the rug pulled out from under them and not get their check.",
+            "mark": [
+              190,
+              312
+            ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Ronald Reagan",
+              "event": "Presidential Debate in Cleveland",
+              "year": 1980,
+              "date": "1980-10-28",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-cleveland",
+              "label": "1980 debate"
+            },
+            "ref": "¶211.5",
+            "quote": "I, too, am pledged to a social security program that will reassure these senior citizens of ours they're going to continue to get their money.",
+            "context": "I, too, am pledged to a social security program that will reassure these senior citizens of ours they're going to continue to get their money.",
+            "mark": [
+              0,
+              142
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "medium",
+            "object": "Social Security benefits of people receiving them in 1980",
+            "record": "enacted legislation (Statutes at Large); SSA programme records",
+            "criterion": "no one receiving Social Security benefits in 1980 has them ended by a change of law or policy during the term",
+            "ambiguity": "\"Presently dependent\" is read as everyone then receiving Social Security benefits (retired, survivor, dependent and disabled); ¶211.5 speaks only of senior citizens."
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "¶204.1 sets the premise of his proposed study (\"with the premise that ...\"), and ¶211.5 says \"I, too, am pledged\"; neither has a trigger, both are read as firm."
+          },
+          "links": []
+        },
+        "verdict": {
+          "verdict": "broken",
+          "asOf": "2026-11-30",
+          "summary": "The 1981 budget law he signed ended Social Security benefits for students aged 18-22 in college, including those already receiving them. Students on the rolls in August 1981 lost their summer-month benefits and had them cut by a quarter each year until they ended in 1985.",
+          "attempt": "none",
+          "review": null,
+          "evidence": [
+            {
+              "what": "Omnibus Budget Reconciliation Act of 1981 (Public Law 97-35), sec. 2210, elimination of child's insurance benefits for students aged 18 through 22 at postsecondary schools, with the phase-down for students entitled for August 1981",
+              "url": "https://www.govinfo.gov/app/details/STATUTE-95/STATUTE-95-Pg357",
+              "publisher": "govinfo (U.S. Government Publishing Office)",
+              "date": "1981-08-13",
+              "secondary": false
+            },
+            {
+              "what": "Remarks on Signing the Economic Recovery Tax Act of 1981 and the Omnibus Budget Reconciliation Act of 1981",
+              "url": "https://www.presidency.ucsb.edu/documents/remarks-signing-the-economic-recovery-tax-act-1981-and-the-omnibus-budget-reconciliation",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1981-08-13",
+              "secondary": false
+            }
+          ],
+          "uncertainty": {
+            "verdict": "contested",
+            "note": "The criterion counts everyone then receiving benefits. A reader who limits the pledge to senior citizens, as ¶204.2 and ¶211.5 do, would call it kept, since retirement checks continued."
+          }
+        }
+      },
+      {
+        "id": "reagan-1980-women-regulations",
+        "kind": "promise",
+        "theme": "rights",
+        "restatement": "Review federal regulations that discriminate against women and start eliminating them.",
+        "quality": "medium",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Ronald Reagan",
+              "event": "Presidential Debate in Cleveland",
+              "year": 1980,
+              "date": "1980-10-28",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-cleveland",
+              "label": "1980 debate"
+            },
+            "ref": "¶244.1-244.2",
+            "quote": "I would have someone ride herd on those regulations, and we'd start eliminating those discriminations in the Federal Government against women.",
+            "context": "If I were President, I would also now take a look at the hundreds of Federal regulations which discriminate against women and which go right on while everyone is looking for an amendment. I would have someone ride herd on those regulations, and we'd start eliminating those discriminations in the Federal Government against women.",
+            "mark": [
+              188,
+              330
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": "reagan-1980-women-equity",
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "medium",
+            "object": "federal regulations that treat women unequally",
+            "record": "executive orders; the Federal Register; the President's public papers",
+            "criterion": "someone is charged with reviewing these regulations, and at least some of them are changed or removed by the deadline",
+            "ambiguity": "\"Start eliminating\" names no number; any discriminatory federal regulation changed or removed counts."
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "No trigger; \"If I were President, I would\" (¶244.1) is read as conditioned on his election."
+          },
+          "links": []
+        },
+        "verdict": {
+          "verdict": "indeterminate",
+          "asOf": "2026-11-30",
+          "summary": "The review part was done. The Task Force on Legal Equity for Women was charged with it, and by April 1984 it was reviewing federal rules and practices and working with agencies on changes. No record found names a discriminatory federal regulation that was changed or removed by the deadline.",
+          "attempt": null,
+          "review": null,
+          "evidence": [
+            {
+              "what": "Remarks on Signing Executive Order 12336 (\"the Attorney General is systematically reviewing laws and regulations with an eye to identifying gender-based discrimination\")",
+              "url": "https://www.presidency.ucsb.edu/documents/remarks-signing-executive-order-12336-establishing-the-task-force-legal-equity-for-women",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1981-12-21",
+              "secondary": false
+            },
+            {
+              "what": "Remarks at the Conference Luncheon of the Women Business Owners of New York (\"has begun a thorough review of nonstatutory rules, practices, and procedures ... works with the agencies or departments to ensure changes will be made\")",
+              "url": "https://www.presidency.ucsb.edu/documents/remarks-the-conference-luncheon-the-women-business-owners-new-york",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "date": "1984-04-05",
+              "secondary": false
+            }
+          ],
+          "uncertainty": {
+            "verdict": "probable",
+            "note": "The task force's own reports, which would list changed regulations, were not found online. If they show a regulation changed before 20 January 1985, the verdict is kept."
+          }
+        }
+      }
+    ],
+    "ambitions": [
+      {
+        "id": "reagan-1980-healthy-economy",
+        "kind": "ambition",
+        "theme": "economy",
+        "restatement": "Aim for a healthy, growing economy with equal opportunity for all.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Inaugural Address",
+              "year": 1981,
+              "date": "1981-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-11",
+              "label": "1981 inaugural address"
+            },
+            "ref": "¶11.1",
+            "quote": "this administration's objective will be a healthy, vigorous, growing economy that provides equal opportunities for all Americans, with no barriers born of bigotry or discrimination.",
+            "context": "Well, this administration's objective will be a healthy, vigorous, growing economy that provides equal opportunities for all Americans, with no barriers born of bigotry or discrimination.",
+            "mark": [
+              6,
+              187
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "outcome",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "No trigger; \"objective\" states an aim, so it is read as an ambition."
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-curb-federal-size",
+        "kind": "ambition",
+        "theme": "government",
+        "restatement": "Curb the size and influence of the federal government.",
+        "quality": "medium",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Inaugural Address",
+              "year": 1981,
+              "date": "1981-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-11",
+              "label": "1981 inaugural address"
+            },
+            "ref": "¶13.1",
+            "quote": "It is my intention to curb the size and influence of the Federal establishment",
+            "context": "It is my intention to curb the size and influence of the Federal establishment and to demand recognition of the distinction between the powers granted to the Federal Government and those reserved to the States or to the people.",
+            "mark": [
+              0,
+              78
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "outcome",
+          "group": "reagan-1980-federal-establishment",
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "medium",
+            "object": "the size of the federal government",
+            "record": "OMB historical tables (outlays as a share of GDP; federal civilian employment)",
+            "criterion": "the federal government is smaller at the deadline than when he took office",
+            "ambiguity": "\"Size\" names no measure; outlays as a share of GDP are read as the measure, civilian employment would be another."
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "\"It is my intention\" is read like \"I intend to\" (soft)."
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-states-powers",
+        "kind": "ambition",
+        "theme": "government",
+        "restatement": "Insist on the line between federal powers and those reserved to the states.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Inaugural Address",
+              "year": 1981,
+              "date": "1981-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-11",
+              "label": "1981 inaugural address"
+            },
+            "ref": "¶13.1",
+            "quote": "to demand recognition of the distinction between the powers granted to the Federal Government and those reserved to the States or to the people.",
+            "context": "It is my intention to curb the size and influence of the Federal establishment and to demand recognition of the distinction between the powers granted to the Federal Government and those reserved to the States or to the people.",
+            "mark": [
+              83,
+              227
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": "reagan-1980-federal-establishment",
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "\"It is my intention\" is read like \"I intend to\" (soft)."
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-overcome-stagflation",
+        "kind": "ambition",
+        "theme": "economy",
+        "restatement": "Overcome inflation, unemployment, recession and high taxes together.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶22.1",
+            "quote": "we must overcome something the present administration has cooked up: a new and altogether indigestible economic stew, one part inflation, one part high unemployment, one part recession, one part runaway taxes",
+            "context": "First, we must overcome something the present administration has cooked up: a new and altogether indigestible economic stew, one part inflation, one part high unemployment, one part recession, one part runaway taxes, one party deficit spending and seasoned by an energy crisis.",
+            "mark": [
+              7,
+              215
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "outcome",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-halt-fiscal-self-destruction",
+        "kind": "ambition",
+        "theme": "budget",
+        "restatement": "Stop the rising tax burden and restore sound economics.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶43.2",
+            "quote": "We must halt this fiscal self-destruction and restore sanity to our economic system.",
+            "context": "We must halt this fiscal self-destruction and restore sanity to our economic system.",
+            "mark": [
+              0,
+              84
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "outcome",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-further-tax-cuts",
+        "kind": "ambition",
+        "theme": "taxes",
+        "restatement": "Strive for tax cuts beyond the phased 30 percent rate cut.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶45.2-46.1",
+            "quote": "I would strive to go further.",
+            "context": "But, we should not stop here. Within the context of economic conditions and appropriate budget priorities during each fiscal year of my presidency, I would strive to go further.",
+            "mark": [
+              148,
+              177
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": "reagan-1980-beyond-rate-cuts",
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-depreciation",
+        "kind": "ambition",
+        "theme": "taxes",
+        "restatement": "Improve tax depreciation for business investment.",
+        "quality": "high",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶46.2",
+            "quote": "This would include improvement in business depreciation taxes so we can stimulate investment",
+            "context": "This would include improvement in business depreciation taxes so we can stimulate investment in order to get plants and equipment replaced, put more Americans back to work and put our nation back on the road to being competitive in world commerce.",
+            "mark": [
+              0,
+              92
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": "reagan-1980-beyond-rate-cuts",
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "high",
+            "object": "federal tax depreciation rules for business assets",
+            "record": "enacted legislation (Statutes at Large)",
+            "criterion": "a law that speeds up depreciation write-offs for business assets is enacted",
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "No trigger; it spells out what the striving in ¶46.1 \"would include\", so it takes that sentence's soft kind."
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-negotiate-in-good-faith",
+        "kind": "ambition",
+        "theme": "foreign-policy",
+        "restatement": "Always be ready to negotiate in good faith for peace.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶73.2",
+            "quote": "We must always stand ready to negotiate in good faith, ready to pursue any reasonable avenue that holds forth the promise of lessening tensions and furthering the prospects of peace.",
+            "context": "We must always stand ready to negotiate in good faith, ready to pursue any reasonable avenue that holds forth the promise of lessening tensions and furthering the prospects of peace.",
+            "mark": [
+              0,
+              182
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-carry-out-1932-promises",
+        "kind": "ambition",
+        "theme": "government",
+        "restatement": "Carry out the 1932 promise of a cheaper, solvent government.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "Ronald Reagan",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Detroit",
+              "year": 1980,
+              "date": "1980-07-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-detroit",
+              "label": "1980 acceptance speech"
+            },
+            "ref": "¶85.2",
+            "quote": "we intend to do just that.",
+            "context": "Let us pledge to each other and to all America on this July day 48 years later, we intend to do just that.",
+            "mark": [
+              80,
+              106
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "\"That\" is carrying out the promises he quotes from Roosevelt's 1932 acceptance speech (¶81.2-82.1): abolish useless offices, cut government's cost, make it solvent."
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-balanced-budget-1983",
+        "kind": "ambition",
+        "theme": "budget",
+        "restatement": "Balance the federal budget by 1983 while rebuilding defense.",
+        "quality": "high",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Ronald Reagan",
+              "event": "Presidential Debate in Cleveland",
+              "year": 1980,
+              "date": "1980-10-28",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-cleveland",
+              "label": "1980 debate"
+            },
+            "ref": "¶18.1",
+            "quote": "this plan can permit the extra spending for needed refurbishing of our defensive posture, that it can provide for a balanced budget by 1983, if not earlier",
+            "context": "Mr. Stone, I have submitted an economic plan that I've worked out in concert with a number of fine economists in this country, all of whom approve it, and believe that over a 5-year projection, this plan can permit the extra spending for needed refurbishing of our defensive posture, that it can provide for a balanced budget by 1983, if not earlier, and that we can afford--along with the cuts that I have proposed in Government spending—we can afford the tax cuts I have proposed—and probably, mainly because Mr. Carter's economic policy has built into the next 5 years, and on beyond that, a tax increase that will be taking $86 billion more next year out of the people's pockets than was taken this year.",
+            "mark": [
+              194,
+              349
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "outcome",
+          "group": null,
+          "deadline": {
+            "stated": "by 1983, if not earlier",
+            "applied": "1983-12-31"
+          },
+          "verifiability": {
+            "level": "high",
+            "object": "the federal budget balance",
+            "record": "Treasury/OMB federal surplus or deficit by fiscal year (FYFSD)",
+            "criterion": "the federal budget is balanced in fiscal year 1983",
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "contested",
+            "note": "No trigger, and \"can\" claims what his plan is able to do rather than committing to it; read as an ambition. A reader who takes it as \"my plan will\" would count a promise (and a broken one)."
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-strong-america",
+        "kind": "ambition",
+        "theme": "foreign-policy",
+        "restatement": "Have a consistent foreign policy, a strong country and a strong economy.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Ronald Reagan",
+              "event": "Presidential Debate in Cleveland",
+              "year": 1980,
+              "date": "1980-10-28",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-cleveland",
+              "label": "1980 debate"
+            },
+            "ref": "¶143.2",
+            "quote": "we must have a consistent foreign policy, a strong America, and a strong economy.",
+            "context": "I think I'm right, because I believe that we must have a consistent foreign policy, a strong America, and a strong economy.",
+            "mark": [
+              42,
+              123
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-less-regulation",
+        "kind": "ambition",
+        "theme": "economy",
+        "restatement": "Free people and business from unnecessary regulation.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Ronald Reagan",
+              "event": "Presidential Debate in Cleveland",
+              "year": 1980,
+              "date": "1980-10-28",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-cleveland",
+              "label": "1980 debate"
+            },
+            "ref": "¶190.3",
+            "quote": "And I would like to see us a little more free, as we once were.",
+            "context": "And I would like to see us a little more free, as we once were.",
+            "mark": [
+              0,
+              63
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "outcome",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "\"More free\" is read in the context of ¶190.2: free of unnecessary regulations."
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-working-wives-benefits",
+        "kind": "ambition",
+        "theme": "retirement",
+        "restatement": "Credit working wives for the Social Security taxes they paid.",
+        "quality": "medium",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Ronald Reagan",
+              "event": "Presidential Debate in Cleveland",
+              "year": 1980,
+              "date": "1980-10-28",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-cleveland",
+              "label": "1980 debate"
+            },
+            "ref": "¶212.1-212.3",
+            "quote": "I would like to make a change that discriminates in the regulations against a wife who works",
+            "context": "Them are some changes I'd like to make. I would like to make a change that discriminates in the regulations against a wife who works and finds that she then is faced with a choice between her husband's benefits, if he dies first, or what she has paid in; but it does not recognize that she has also been paying in herself, and she is entitled to more than she presently can get. I'd like to change that.",
+            "mark": [
+              40,
+              132
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "medium",
+            "object": "Social Security rules for married women who also paid in from their own work",
+            "record": "enacted legislation (Statutes at Large)",
+            "criterion": "a law raises the benefit of a working wife above the higher of her own or her husband's benefit",
+            "ambiguity": "He does not say how much more she should get; any law that credits her own contributions on top of the dual-entitlement rule counts."
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "\"A change that discriminates\" is read as the change of a rule that discriminates, as ¶212.3 (\"I'd like to change that\") says."
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "reagan-1980-crusade",
+        "kind": "ambition",
+        "theme": "government",
+        "restatement": "Lead a crusade to take government off people's backs.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Ronald Reagan",
+              "event": "Presidential Debate in Cleveland",
+              "year": 1980,
+              "date": "1980-10-28",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-cleveland",
+              "label": "1980 debate"
+            },
+            "ref": "¶265.1-265.2",
+            "quote": "it would be one to take government off the backs of the great people of this country",
+            "context": "I would like to have a crusade today, and I would like to lead that crusade with your help. And it would be one to take government off the backs of the great people of this country and turn you loose again to do those things that I know you can do so well, because you did them and made this country great.",
+            "mark": [
+              96,
+              180
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1985-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      }
+    ]
+  },
+  {
     "key": "1985-1989 Reagan",
     "name": "Ronald Reagan",
     "surname": "Reagan",
@@ -58448,10 +61616,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
 ];
 
 /** Total distinct promises across the corpus (sanity anchor for tests). */
-export const CORPUS_PROMISE_COUNT = 612;
+export const CORPUS_PROMISE_COUNT = 652;
 
 /** Total ambitions across the corpus. */
-export const CORPUS_AMBITION_COUNT = 262;
+export const CORPUS_AMBITION_COUNT = 276;
 
 /** Total promise occurrences (utterances) across the corpus. */
-export const CORPUS_OCCURRENCE_COUNT = 880;
+export const CORPUS_OCCURRENCE_COUNT = 924;

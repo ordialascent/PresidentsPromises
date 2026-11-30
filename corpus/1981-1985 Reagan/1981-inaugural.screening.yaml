@@ -1,0 +1,41 @@
+# Screening ledger for 1981-inaugural.md (protocol v1).
+# Every trigger-matched sentence has a row. Ids shared with the other two
+# ledgers are further occurrences of the same promise; a soft restatement
+# of a firm promise is an occurrence of it.
+#
+# Added: ¶11.1 ("this administration's objective will be ..."), ¶13.1 ("It is
+# my intention to ...", read like "I intend to"), ¶21.2 ("Steps will be
+# taken ...") and ¶21.4-21.5 ("these will be our first priorities, and on
+# these principles there will be no compromise").
+#
+# Not candidates: ¶8.2 ("they will go away") predicts the end of the
+# economy's ills; ¶18.3 ("Your dreams ... are going to be the dreams ... of
+# this administration") is a dedication with no act; ¶28.3 wishes for a
+# day of prayer on future Inaugural Days. "Let us ..." sentences (¶16.6-16.8)
+# ask the whole country to act and match no trigger.
+source: 1981-inaugural
+protocol: 1
+rows:
+  - { ref: "¶3.1", decision: ceremony, note: "Thanks President Carter for the transition." }
+  - { ref: "¶7.3", decision: include, promises: [reagan-1980-act-now] }
+  - { ref: "¶7.4", decision: include, promises: [reagan-1980-act-now] }
+  - { ref: "¶11.1", decision: include, added: true, promises: [reagan-1980-healthy-economy] }
+  - { ref: "¶13.1", decision: include, added: true, promises: [reagan-1980-curb-federal-size, reagan-1980-states-powers] }
+  - { ref: "¶19.1", decision: include, promises: [reagan-1980-compassion] }
+  - { ref: "¶21.1", decision: include, promises: [reagan-1980-propose-recovery] }
+  - { ref: "¶21.2", decision: include, added: true, promises: [reagan-1980-balance-levels] }
+  - { ref: "¶21.3", decision: describe, note: "Predicts progress; names no object." }
+  - ref: "¶21.4-21.5"
+    decision: include
+    added: true
+    promises: [reagan-1980-reawaken-industry, reagan-1980-government-within-means, reagan-1980-lighten-taxes]
+    note: "Three priorities named in ¶21.4 and made firm by ¶21.5."
+  - { ref: "¶23.2", decision: describe, note: "Predicts how the world will see the country." }
+  - { ref: "¶23.3", decision: describe, note: "Predicts what the country will be for others; no act." }
+  - { ref: "¶24.1-24.4", decision: include, promises: [reagan-1980-stand-by-allies], note: "Four manner commitments toward allies, all low; kept as one promise." }
+  - { ref: "¶25.2", decision: include, promises: [reagan-1980-peace-no-surrender] }
+  - { ref: "¶26.3", decision: include, promises: [reagan-1980-act-for-security] }
+  - { ref: "¶26.4", decision: include, promises: [reagan-1980-sufficient-strength] }
+  - { ref: "¶27.1", decision: describe, note: "States a belief about moral courage; no act." }
+  - { ref: "¶34.2", decision: describe, note: "Quotes Martin Treptow's diary; not the speaker's own commitment." }
+  - { ref: "¶34.3", decision: describe, note: "Quotes Martin Treptow's diary; not the speaker's own commitment." }

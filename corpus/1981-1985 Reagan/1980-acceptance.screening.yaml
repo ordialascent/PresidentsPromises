@@ -1,0 +1,65 @@
+# Screening ledger for 1980-acceptance.md (protocol v1).
+# Every trigger-matched sentence has a row. Ids shared with the other two
+# ledgers are further occurrences of the same promise; a soft restatement
+# of a firm promise is an occurrence of it.
+#
+# Added: ¶36.3 ("my first act as chief executive will be ..."), ¶36.5
+# ("We are also going to", the trigger split by an adverb), ¶46.2 (spells
+# out ¶46.1), ¶70.2 ("As president, fulfilling that responsibility will be
+# my number one priority") and ¶85.2 ("we intend to do just that", read as
+# the 1984 acceptance read "We intend to").
+#
+# Not candidates: ¶44.1-44.2 (the 30 percent tax cut) state a position he
+# has "long advocated" and the design of a proposal already made (§1);
+# ¶65.2 states positions ("I do not favor", "I do favor"); ¶37.3 ("must
+# have that waste eliminated") and ¶27.1 ("America must ...") are soft
+# without a trigger; ¶73.5 ("This nation will once again be strong enough")
+# predicts the nation's strength. "Let us ..." sentences (¶17.1, ¶18.1,
+# ¶78.1) ask the whole country to act.
+source: 1980-acceptance
+protocol: 1
+rows:
+  - { ref: "¶4.3", decision: include, promises: [reagan-1980-governors-liaison] }
+  - { ref: "¶4.4", decision: include, promises: [reagan-1980-monitor-laws-women] }
+  - { ref: "¶5.1", decision: describe, note: "About his candidacy, not his term." }
+  - { ref: "¶5.2", decision: describe, note: "About carrying the campaign's message." }
+  - { ref: "¶9.1", decision: describe, note: "Explains why he runs." }
+  - { ref: "¶15.1", decision: past, note: "Recalls Lincoln." }
+  - { ref: "¶17.2", decision: others, note: "\"Let us make a commitment\" asks the whole country." }
+  - { ref: "¶19.1", decision: include, promises: [reagan-1980-restore-capacity] }
+  - { ref: "¶19.2", decision: include, promises: [reagan-1980-work-wisely] }
+  - { ref: "¶22.1", decision: include, promises: [reagan-1980-overcome-stagflation] }
+  - { ref: "¶26.1", decision: attack, note: "Describes the Carter administration's advice." }
+  - { ref: "¶26.2", decision: describe, note: "A concession that conservation is desirable; no programme." }
+  - { ref: "¶30.2", decision: include, promises: [reagan-1980-protect-safety-environment, reagan-1980-prosperity-environment] }
+  - { ref: "¶34.1", decision: include, promises: [reagan-1980-government-under-control] }
+  - { ref: "¶36.3", decision: include, added: true, promises: [reagan-1980-hiring-freeze] }
+  - { ref: "¶36.4", decision: include, promises: [reagan-1980-review-agencies] }
+  - { ref: "¶36.5", decision: include, added: true, promises: [reagan-1980-enlist-employees] }
+  - { ref: "¶37.2", decision: describe, note: "States the instructions for the review in ¶36.4; no separate act." }
+  - { ref: "¶37.4", decision: include, promises: [reagan-1980-turn-over-to-states] }
+  - { ref: "¶37.5", decision: include, promises: [reagan-1980-end-merry-go-round] }
+  - { ref: "¶38.1", decision: include, promises: [reagan-1980-government-under-control] }
+  - { ref: "¶38.2-38.4", decision: include, promises: [reagan-1980-taxpayer-truth], note: "¶38.4 dates the commitment of ¶38.2 to January 20th." }
+  - { ref: "¶39.1", decision: include, promises: [reagan-1980-tax-relief-action, reagan-1980-jobs-action] }
+  - { ref: "¶39.3", decision: include, promises: [reagan-1980-common-sense] }
+  - { ref: "¶43.2", decision: include, promises: [reagan-1980-halt-fiscal-self-destruction] }
+  - { ref: "¶45.2-46.1", decision: include, promises: [reagan-1980-further-tax-cuts], note: "\"We should not stop here\" and \"I would strive to go further\" state one intention." }
+  - { ref: "¶46.2", decision: include, added: true, promises: [reagan-1980-depreciation] }
+  - { ref: "¶46.3", decision: include, promises: [reagan-1980-reduce-government-share] }
+  - { ref: "¶47.1", decision: include, promises: [reagan-1980-honest-priorities] }
+  - { ref: "¶49.2", decision: attack, note: "About the incumbents' tax cut." }
+  - { ref: "¶49.3", decision: attack, note: "Rhetorical question about the incumbents." }
+  - { ref: "¶49.6", decision: include, promises: [reagan-1980-leave-no-one-behind] }
+  - { ref: "¶51.1", decision: include, promises: [reagan-1980-job-skills] }
+  - { ref: "¶52.1", decision: include, promises: [reagan-1980-inner-city-opportunities] }
+  - { ref: "¶53.1", decision: include, promises: [reagan-1980-restore-hope] }
+  - { ref: "¶65.1", decision: describe, note: "Introduces his stated positions in ¶65.2." }
+  - { ref: "¶70.2", decision: include, added: true, promises: [reagan-1980-safety-first-priority] }
+  - { ref: "¶73.2", decision: include, promises: [reagan-1980-negotiate-in-good-faith] }
+  - { ref: "¶80.1", decision: include, promises: [reagan-1980-stand-by-allies] }
+  - { ref: "¶81.3", decision: describe, note: "Quotes Roosevelt's 1932 acceptance speech." }
+  - { ref: "¶81.4", decision: describe, note: "Quotes Roosevelt's 1932 acceptance speech." }
+  - { ref: "¶81.5", decision: describe, note: "Quotes Roosevelt's 1932 acceptance speech." }
+  - { ref: "¶85.2", decision: include, added: true, promises: [reagan-1980-carry-out-1932-promises] }
+  - { ref: "¶88.1", decision: describe, note: "Asks for a moment of silent prayer." }

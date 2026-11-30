@@ -1,0 +1,246 @@
+# Verdicts for Ronald Reagan's 1981-1985 term, judged under corpus/PROTOCOL.md §6.
+# One record per high or medium promise in promises.yaml. Deadline: 1985-01-20
+# unless the promise states another.
+#
+# Complete: high 2/2, medium 12/12.
+
+protocol: 1
+verdicts:
+
+  # ---- the first day ------------------------------------------------------
+
+  - promise: reagan-1980-hiring-freeze
+    verdict: kept
+    as_of: 2026-11-30
+    summary: Right after the inaugural he signed a memorandum ordering a strict freeze on federal civilian hiring, calling it his first official act.
+    evidence:
+      - what: Memorandum Directing a Federal Employee Hiring Freeze ("I am ordering today a strict freeze on the hiring of Federal civilian employees")
+        url: https://www.presidency.ucsb.edu/documents/memorandum-directing-federal-employee-hiring-freeze
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1981-01-20
+      - what: Remarks on Signing the Federal Employee Hiring Freeze Memorandum and the Cabinet Member Nominations ("which is my first official act")
+        url: https://www.presidency.ucsb.edu/documents/remarks-signing-the-federal-employee-hiring-freeze-memorandum-and-the-cabinet-member
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1981-01-20
+    uncertainty: { verdict: clear }
+
+  - promise: reagan-1980-tax-relief-action
+    verdict: broken
+    as_of: 2026-11-30
+    summary: His recorded acts on 20 January 1981 were the hiring freeze and his Cabinet nominations; none concerned taxes. The inaugural said he would propose measures "in the days ahead", and the tax-cut proposal went to Congress on 18 February 1981.
+    attempt: initiated
+    evidence:
+      - what: Remarks on Signing the Federal Employee Hiring Freeze Memorandum and the Cabinet Member Nominations (the acts signed that day)
+        url: https://www.presidency.ucsb.edu/documents/remarks-signing-the-federal-employee-hiring-freeze-memorandum-and-the-cabinet-member
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1981-01-20
+      - what: Digest of Other White House Announcements, 20 January 1981
+        url: https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-9070
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1981-01-20
+      - what: Message to the Congress Transmitting the Proposed Package on the Program for Economic Recovery (the tax-cut proposal)
+        url: https://www.presidency.ucsb.edu/documents/message-the-congress-transmitting-the-proposed-package-the-program-for-economic-recovery
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1981-02-18
+    uncertainty:
+      verdict: contested
+      note: The step came four weeks late, and a day's slip is not rounded up (§4). A reader who counts the inaugural's announcement on that day as initiating action would call it kept.
+
+  # ---- budget, taxes and economy ------------------------------------------
+
+  - promise: reagan-1980-propose-recovery
+    verdict: kept
+    as_of: 2026-11-30
+    summary: On 18 February 1981 he presented his Program for Economic Recovery to Congress, proposing cuts in tax rates, spending and regulation.
+    evidence:
+      - what: Address Before a Joint Session of the Congress on the Program for Economic Recovery
+        url: https://www.presidency.ucsb.edu/documents/address-before-joint-session-the-congress-the-program-for-economic-recovery-0
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1981-02-18
+      - what: Message to the Congress Transmitting the Proposed Package on the Program for Economic Recovery
+        url: https://www.presidency.ucsb.edu/documents/message-the-congress-transmitting-the-proposed-package-the-program-for-economic-recovery
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1981-02-18
+    uncertainty: { verdict: clear }
+
+  - promise: reagan-1980-government-within-means
+    verdict: broken
+    as_of: 2026-11-30
+    summary: The budget was not balanced. The deficit grew from $73.8 billion in FY1980 to $185.4 billion in FY1984, after peaking at $207.8 billion in FY1983.
+    attempt: initiated
+    evidence:
+      - what: Federal surplus or deficit (FYFSD), fiscal years 1980-1984 (-73,830; -185,367; FY1983 -207,802, millions of dollars)
+        url: https://fred.stlouisfed.org/series/FYFSD
+        publisher: Federal Reserve Bank of St. Louis (FRED), from OMB and Treasury data
+        date: 2026-11-30
+      - what: Message to the Congress Transmitting the Proposed Package on the Program for Economic Recovery (spending cuts proposed)
+        url: https://www.presidency.ucsb.edu/documents/message-the-congress-transmitting-the-proposed-package-the-program-for-economic-recovery
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1981-02-18
+    uncertainty: { verdict: clear }
+
+  - promise: reagan-1980-lighten-taxes
+    verdict: kept
+    as_of: 2026-11-30
+    summary: The Economic Recovery Tax Act of 1981 cut income tax rates across the board. Federal receipts fell from 18.1% of GDP in FY1980 to 16.5% in FY1984, despite later tax increases.
+    evidence:
+      - what: Economic Recovery Tax Act of 1981 (Public Law 97-34)
+        url: https://www.congress.gov/bill/97th-congress/house-bill/4242
+        publisher: Congress.gov
+        date: 1981-08-13
+      - what: Federal receipts as percent of GDP (FYFRGDA188S), FY1980 18.10, FY1984 16.51
+        url: https://fred.stlouisfed.org/series/FYFRGDA188S
+        publisher: Federal Reserve Bank of St. Louis (FRED), from OMB data
+        date: 2026-11-30
+    uncertainty:
+      verdict: probable
+      note: The tax laws of 1982 and 1984 took back part of the 1981 cut; on the receipts measure the burden was still lighter at the deadline.
+
+  - promise: reagan-1980-reduce-government-share
+    verdict: broken
+    as_of: 2026-11-30
+    summary: Federal outlays were 20.7% of GDP in FY1980 and 21.1% in FY1984, after peaking at 22.3% in FY1982. Spending as a share of the economy rose.
+    attempt: initiated
+    evidence:
+      - what: Federal outlays as percent of GDP (FYONGDA188S), FY1980 20.68, FY1982 22.30, FY1984 21.10
+        url: https://fred.stlouisfed.org/series/FYONGDA188S
+        publisher: Federal Reserve Bank of St. Louis (FRED), from OMB data
+        date: 2026-11-30
+      - what: Address Before a Joint Session of the Congress on the Program for Economic Recovery (proposed spending cuts)
+        url: https://www.presidency.ucsb.edu/documents/address-before-joint-session-the-congress-the-program-for-economic-recovery-0
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1981-02-18
+    uncertainty:
+      verdict: probable
+      note: Measured from FY1981 (21.1%), the year he took office mid-way, the share was about the same at the deadline (21.15% against 21.10%); the verdict uses FY1980 as stated in the criterion.
+
+  - promise: reagan-1980-job-skills
+    verdict: kept
+    as_of: 2026-11-30
+    summary: He signed the Job Training Partnership Act in October 1982, which set up federal job training run with states and private industry councils.
+    evidence:
+      - what: Job Training Partnership Act (Public Law 97-300)
+        url: https://www.congress.gov/bill/97th-congress/senate-bill/2036
+        publisher: Congress.gov
+        date: 1982-10-13
+      - what: Remarks on Signing the Job Training Partnership Act
+        url: https://www.presidency.ucsb.edu/documents/remarks-signing-the-job-training-partnership-act
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1982-10-13
+    uncertainty: { verdict: clear }
+
+  # ---- government ---------------------------------------------------------
+
+  - promise: reagan-1980-review-agencies
+    verdict: kept
+    as_of: 2026-11-30
+    summary: In June 1982 he set up the President's Private Sector Survey on Cost Control (the Grace Commission), up to 150 members from private life, to study cost control across the government. Its final report was presented in January 1984.
+    evidence:
+      - what: Executive Order 12369, President's Private Sector Survey on Cost Control in the Federal Government
+        url: https://www.presidency.ucsb.edu/documents/executive-order-12369-presidents-private-sector-survey-cost-control-the-federal-government
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1982-06-30
+      - what: Remarks on Receiving the Final Report of the President's Private Sector Survey on Cost Control in the Federal Government
+        url: https://www.presidency.ucsb.edu/documents/remarks-receiving-the-final-report-the-presidents-private-sector-survey-cost-control-the
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1984-01-16
+    uncertainty:
+      verdict: probable
+      note: The order names members "from among citizens in private life", not labor specifically, and coverage of every single agency is not checked.
+
+  - promise: reagan-1980-turn-over-to-states
+    verdict: partly
+    as_of: 2026-11-30
+    summary: The 1981 budget law merged many categorical grant programmes into block grants that states run. The 1982 plan to hand programmes to the states with a trust fund from federal excise taxes was not enacted, so no revenue sources were turned over.
+    evidence:
+      - what: Omnibus Budget Reconciliation Act of 1981 (Public Law 97-35), e.g. Title VI Subtitle B (Community Services Block Grant) and Title IX Subtitle A (health block grants)
+        url: https://www.govinfo.gov/app/details/STATUTE-95/STATUTE-95-Pg357
+        publisher: govinfo (U.S. Government Publishing Office)
+        date: 1981-08-13
+      - what: Address Before a Joint Session of the Congress Reporting on the State of the Union, 1982 (federalism plan; excise taxes to a "grass roots trust fund" for the states from 1984)
+        url: https://www.presidency.ucsb.edu/documents/address-before-joint-session-the-congress-reporting-the-state-the-union-2
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1982-01-26
+    uncertainty: { verdict: clear }
+
+  # ---- women's legal equity -----------------------------------------------
+
+  - promise: reagan-1980-governors-liaison
+    verdict: kept
+    as_of: 2026-11-30
+    summary: In October 1981 he launched the Fifty States Project, with representatives named by the governors, to find and remove state laws that discriminate against women, citing this pledge.
+    evidence:
+      - what: Remarks at a White House Luncheon for the Governors' Representatives to the Fifty States Project for Women ("I pledged that, as President, I would establish a liaison with the 50 Governors ... You are the result of that.")
+        url: https://www.presidency.ucsb.edu/documents/remarks-white-house-luncheon-for-the-governors-representatives-the-fifty-states-project
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1981-10-07
+    uncertainty: { verdict: clear }
+
+  - promise: reagan-1980-monitor-laws-women
+    verdict: kept
+    as_of: 2026-11-30
+    summary: Executive Order 12336 (December 1981) set up the Task Force on Legal Equity for Women, and the Justice Department reviewed federal statutes. By April 1984 it had found 140 that treat men and women differently, and the administration had proposed legislation to correct 122 of them.
+    evidence:
+      - what: Remarks on Signing Executive Order 12336, Establishing the Task Force on Legal Equity for Women
+        url: https://www.presidency.ucsb.edu/documents/remarks-signing-executive-order-12336-establishing-the-task-force-legal-equity-for-women
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1981-12-21
+      - what: Remarks at the Conference Luncheon of the Women Business Owners of New York ("found 140 ... We have already proposed legislation to correct 122 of them")
+        url: https://www.presidency.ucsb.edu/documents/remarks-the-conference-luncheon-the-women-business-owners-new-york
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1984-04-05
+    uncertainty: { verdict: clear }
+
+  - promise: reagan-1980-women-regulations
+    verdict: indeterminate
+    as_of: 2026-11-30
+    summary: The review part was done. The Task Force on Legal Equity for Women was charged with it, and by April 1984 it was reviewing federal rules and practices and working with agencies on changes. No record found names a discriminatory federal regulation that was changed or removed by the deadline.
+    evidence:
+      - what: Remarks on Signing Executive Order 12336 ("the Attorney General is systematically reviewing laws and regulations with an eye to identifying gender-based discrimination")
+        url: https://www.presidency.ucsb.edu/documents/remarks-signing-executive-order-12336-establishing-the-task-force-legal-equity-for-women
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1981-12-21
+      - what: Remarks at the Conference Luncheon of the Women Business Owners of New York ("has begun a thorough review of nonstatutory rules, practices, and procedures ... works with the agencies or departments to ensure changes will be made")
+        url: https://www.presidency.ucsb.edu/documents/remarks-the-conference-luncheon-the-women-business-owners-new-york
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1984-04-05
+    uncertainty:
+      verdict: probable
+      note: The task force's own reports, which would list changed regulations, were not found online. If they show a regulation changed before 20 January 1985, the verdict is kept.
+
+  # ---- Social Security ----------------------------------------------------
+
+  - promise: reagan-1980-current-beneficiaries
+    verdict: broken
+    as_of: 2026-11-30
+    summary: The 1981 budget law he signed ended Social Security benefits for students aged 18-22 in college, including those already receiving them. Students on the rolls in August 1981 lost their summer-month benefits and had them cut by a quarter each year until they ended in 1985.
+    attempt: none
+    evidence:
+      - what: Omnibus Budget Reconciliation Act of 1981 (Public Law 97-35), sec. 2210, elimination of child's insurance benefits for students aged 18 through 22 at postsecondary schools, with the phase-down for students entitled for August 1981
+        url: https://www.govinfo.gov/app/details/STATUTE-95/STATUTE-95-Pg357
+        publisher: govinfo (U.S. Government Publishing Office)
+        date: 1981-08-13
+      - what: Remarks on Signing the Economic Recovery Tax Act of 1981 and the Omnibus Budget Reconciliation Act of 1981
+        url: https://www.presidency.ucsb.edu/documents/remarks-signing-the-economic-recovery-tax-act-1981-and-the-omnibus-budget-reconciliation
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1981-08-13
+    uncertainty:
+      verdict: contested
+      note: The criterion counts everyone then receiving benefits. A reader who limits the pledge to senior citizens, as ¶204.2 and ¶211.5 do, would call it kept, since retirement checks continued.
+
+  # ---- arms control -------------------------------------------------------
+
+  - promise: reagan-1980-negotiate-arms-reductions
+    verdict: kept
+    as_of: 2026-11-30
+    summary: Strategic Arms Reduction Talks (START), aimed at reductions rather than limits, opened in Geneva on 29 June 1982. In January 1985, Shultz and Gromyko agreed in Geneva on new negotiations on nuclear and space arms.
+    evidence:
+      - what: Statement on the Strategic Arms Reduction Talks (negotiations to begin in Geneva on June 29)
+        url: https://www.presidency.ucsb.edu/documents/statement-the-strategic-arms-reduction-talks
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1982-06-25
+      - what: Statement Announcing the United States Negotiators and Special Advisers for the Nuclear and Space Arms Negotiations With the Soviet Union (agreement reached at Geneva on 8 January 1985)
+        url: https://www.presidency.ucsb.edu/documents/statement-announcing-the-united-states-negotiators-and-special-advisers-for-the-nuclear
+        publisher: Gerhard Peters and John T. Woolley, The American Presidency Project
+        date: 1985-01-18
+    uncertainty: { verdict: clear }
