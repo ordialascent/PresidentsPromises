@@ -2,6 +2,11 @@ import { CHECKS, CHECK_META, OTHER_STATUSES, VERDICT_META, type Check, type Verd
 
 type Status = VerdictValue | 'review';
 
+/** "a", "a and b", "a, b and c". */
+function listNames(names: string[]): string {
+  return names.length < 2 ? names.join('') : `${names.slice(0, -1).join(', ')} and ${names[names.length - 1]}`;
+}
+
 function hint(name: string, picked: boolean, others: number): string {
   if (!picked) return others === 0 ? `Show only ${name}` : `Add ${name}`;
   return others === 0 ? 'Show every promise again' : `Remove ${name}`;
@@ -13,7 +18,8 @@ function hint(name: string, picked: boolean, others: number): string {
  * other (partly kept, indeterminate, under review, pending) say how the
  * verifiable ones turned out. Every chip also filters the list; "Other" picks
  * or clears its four together. Ambitions never get verdicts, so they show only
- * the first two.
+ * the first two. A chip whose count is zero in the current scope is left out,
+ * unless it is picked, so it can still be cleared.
  */
 export function BoardLegend({
   withVerdicts,
@@ -36,6 +42,7 @@ export function BoardLegend({
 }) {
   const verdictChip = (s: Status, swatch: string = s) => {
     const on = pickedVerdicts.has(s);
+    if (verdictCounts[s] === 0 && !on) return null;
     const name = VERDICT_META[s].label.toLowerCase();
     return (
       <button
@@ -56,6 +63,9 @@ export function BoardLegend({
 
   const otherOn = OTHER_STATUSES.every((s) => pickedVerdicts.has(s));
   const otherN = OTHER_STATUSES.reduce((n, s) => n + verdictCounts[s], 0);
+  const otherShown = OTHER_STATUSES.filter((s) => verdictCounts[s] > 0 || pickedVerdicts.has(s));
+  const otherNames = listNames(otherShown.map((s) => VERDICT_META[s].label.toLowerCase()));
+  const otherAll = otherShown.length === 1 ? 'it' : otherShown.length === 2 ? 'both' : `all ${otherShown.length}`;
   const toggleOther = () => {
     const next = new Set(pickedVerdicts);
     for (const s of OTHER_STATUSES) {
@@ -70,6 +80,7 @@ export function BoardLegend({
       <div className="pc-legend">
         {CHECKS.map((c) => {
           const on = pickedChecks.has(c);
+          if (checkCounts[c] === 0 && !on) return null;
           return (
             <button
               key={c}
@@ -89,7 +100,7 @@ export function BoardLegend({
         {withVerdicts && verdictChip('kept')}
         {withVerdicts && verdictChip('broken')}
       </div>
-      {withVerdicts && (
+      {withVerdicts && otherShown.length > 0 && (
         <div className="pc-legend">
           <div className="bl-group" data-picked={otherOn} role="group" aria-label="Other: everything not kept or broken">
             <button
@@ -98,7 +109,7 @@ export function BoardLegend({
               data-picked={otherOn}
               aria-pressed={otherOn}
               onClick={toggleOther}
-              title={`Other: partly kept, indeterminate, under review and pending. ${otherOn ? 'Remove all four' : 'Show all four'}.`}
+              title={`Other: ${otherNames}. ${otherOn ? `Remove ${otherAll}` : `Show ${otherAll}`}.`}
             >
               <span className="pc-swatch" data-v="other" />
               Other
