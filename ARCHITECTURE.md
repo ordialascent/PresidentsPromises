@@ -83,8 +83,10 @@ is shown and changed.
   they narrow together (`filterRows`). Nothing picked means the facet is off.
 - Each option shows how many rows it would leave given the *other* facets
   (`facetCounts`). A facet never counts against itself, so picking one option
-  still shows what another would add. Options at zero are greyed but stay in
-  place: menus never reshuffle under the cursor.
+  still shows what another would add. Options at zero are left out unless
+  picked; since a menu's own picks don't change its counts, it never
+  reshuffles under the cursor. The legend likewise leaves out chips whose
+  count is zero in the current scope.
 - The charts above always draw the whole corpus of the current kind. They are
   shortcuts into the filter bar: a bar block sets term + verifiability to that
   cell, a track-record section sets term + verdict, the tier and verdict

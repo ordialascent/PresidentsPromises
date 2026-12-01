@@ -680,7 +680,6 @@ main {
   color: var(--dim);
   font-variant-numeric: tabular-nums;
 }
-.fb-option[data-empty="true"] { color: var(--dim); opacity: 0.55; cursor: default; }
 .fb-menu-clear {
   display: block;
   width: 100%;

@@ -29,8 +29,9 @@ function summary(c: FacetControl): string {
  * One row of multi-select dropdowns that narrow the list, and a "Show all"
  * that clears them. Within a dropdown the picks are alternatives; across
  * dropdowns they narrow together. Each option shows how many rows it would
- * leave given the other dropdowns, and an option at zero is greyed out but
- * stays where it is, so the menu never reshuffles under the cursor.
+ * leave given the other dropdowns. An option at zero is left out unless it is
+ * picked. Picks within a menu don't change that menu's own counts, so the menu
+ * never reshuffles under the cursor.
  */
 export function FilterBar({
   controls,
@@ -87,14 +88,13 @@ export function FilterBar({
                 <ul>
                   {c.options.map((o) => {
                     const checked = c.picked.has(o.value);
-                    const empty = o.count === 0 && !checked;
+                    if (o.count === 0 && !checked) return null;
                     return (
                       <li key={o.value}>
-                        <label className="fb-option" data-empty={empty}>
+                        <label className="fb-option">
                           <input
                             type="checkbox"
                             checked={checked}
-                            disabled={empty}
                             onChange={() => c.onToggle(o.value)}
                           />
                           <span className="fb-option-label">{o.label}</span>
