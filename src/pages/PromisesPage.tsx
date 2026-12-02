@@ -19,8 +19,6 @@ import {
   filterRows,
   flattenPromises,
   isFiltered,
-  scopeFromParam,
-  scopeToParam,
   termsOfKind,
   topicCounts,
   checkOf,
@@ -51,10 +49,6 @@ const ROWS: Record<Kind, ReturnType<typeof flattenPromises>> = {
 };
 
 const SURNAME_OF = new Map(CORPUS_TERMS.map((t) => [t.key, t.surname]));
-
-/** The term scope as it stands in the address bar (`?terms=`). */
-const scopeFromUrl = () =>
-  scopeFromParam(new URLSearchParams(window.location.search).get('terms'), CORPUS_TERMS);
 
 /** Each facet's options, in a fixed order, so the menus never reshuffle. */
 function optionsFor(kind: Kind, facet: Facet, scope: ReadonlySet<string>): { value: string; label: string }[] {
@@ -116,35 +110,32 @@ const only = (set: ReadonlySet<string>, v: string) => set.size === 1 && set.has(
  * clears it. Blocks the filters leave out are dimmed, so the chart shows what
  * the list is showing.
  */
-export function PromisesPage() {
+export function PromisesPage({
+  scope,
+  onScope,
+}: {
+  /** The term scope, shared with the Charts page and kept in the URL by App. */
+  scope: ReadonlySet<string>;
+  onScope: (next: Set<string>) => void;
+}) {
   const [kind, setKind] = useState<Kind>('promise');
-  const [scope, setScope] = useState<ReadonlySet<string>>(scopeFromUrl);
   const [scale, setScale] = useState<Scale>('count');
   const corpus = useMemo(() => BY_KIND[kind].filter((t) => scope.has(t.key)), [kind, scope]);
   const rows = useMemo(() => ROWS[kind].filter((r) => scope.has(r.termKey)), [kind, scope]);
   const [filters, setFilters] = useState<Filters>(NO_FILTERS);
   const [query, setQuery] = useState('');
 
-  // Keep the scope in the address bar, so a link opens the same view.
+  // Picks for terms or presidents outside the scope would hide every row. The
+  // scope can also change on the Charts page, so prune whenever it changes.
   useEffect(() => {
-    const url = new URL(window.location.href);
-    const param = scopeToParam(scope, CORPUS_TERMS);
-    if (param === null) url.searchParams.delete('terms');
-    else url.searchParams.set('terms', param);
-    url.search = url.searchParams.toString().replace(/%2C/g, ','); // keep "2001,2017" readable
-    if (url.href !== window.location.href) window.history.replaceState(window.history.state, '', url);
+    const presidents = new Set(CORPUS_TERMS.filter((t) => scope.has(t.key)).map((t) => t.surname));
+    setFilters((f) => {
+      const term = [...f.term].filter((k) => scope.has(k));
+      const president = [...f.president].filter((p) => presidents.has(p));
+      if (term.length === f.term.size && president.length === f.president.size) return f;
+      return { ...f, term: new Set(term), president: new Set(president) };
+    });
   }, [scope]);
-
-  // Picks for terms or presidents outside the new scope would hide every row.
-  const changeScope = (next: Set<string>) => {
-    setScope(next);
-    const presidents = new Set(CORPUS_TERMS.filter((t) => next.has(t.key)).map((t) => t.surname));
-    setFilters((f) => ({
-      ...f,
-      term: new Set([...f.term].filter((k) => next.has(k))),
-      president: new Set([...f.president].filter((p) => presidents.has(p))),
-    }));
-  };
 
   const filtered = useMemo(() => filterRows(rows, filters), [rows, filters]);
   const hits = useMemo(() => searchPromises(filtered, query), [filtered, query]);
@@ -249,7 +240,8 @@ export function PromisesPage() {
         <h1>The Promises Presidents Make</h1>
         <p className="subtitle">
           A collection of promises from comparable and authoritative sources, starting in {FIRST_ELECTION},
-          categorized by verifiability. <a href="#method">How promises are chosen, rated and judged</a>
+          categorized by verifiability. <a href="#method">How promises are chosen, rated and judged</a>{' '}
+          · <a href="#charts">Charts</a>
         </p>
       </header>
 
@@ -258,7 +250,7 @@ export function PromisesPage() {
           <BoardSettings
             terms={CORPUS_TERMS}
             scope={scope}
-            onScope={changeScope}
+            onScope={onScope}
             kind={kind}
             kindLabel={(k) => KIND_META[k].plural}
             kindHint={(k) => KIND_HINT[k]}
