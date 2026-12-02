@@ -25,12 +25,14 @@ export function BoardSettings({
   terms: CorpusTerm[];
   scope: ReadonlySet<string>;
   onScope: (next: Set<string>) => void;
-  kind: Kind;
-  kindLabel: (k: Kind) => string;
-  kindHint: (k: Kind) => string;
-  onKind: (k: Kind) => void;
-  scale: Scale;
-  onScale: (s: Scale) => void;
+  /** The kind switch; left out when a page shows both kinds (the Charts page). */
+  kind?: Kind;
+  kindLabel?: (k: Kind) => string;
+  kindHint?: (k: Kind) => string;
+  onKind?: (k: Kind) => void;
+  /** The scale switch; left out when a page has no bars to scale. */
+  scale?: Scale;
+  onScale?: (s: Scale) => void;
 }) {
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement | null>(null);
@@ -85,12 +87,15 @@ export function BoardSettings({
             ▾
           </span>
         </button>
-        <button type="button" title={`Switch to ${kindLabel(otherKind).toLowerCase()}. ${kindHint(otherKind)}`} onClick={() => onKind(otherKind)}>
-          {kindLabel(kind)}
-          <span className="settings-flip" aria-hidden="true">
-            ⇄
-          </span>
-        </button>
+        {kind && kindLabel && kindHint && onKind && (
+          <button type="button" title={`Switch to ${kindLabel(otherKind).toLowerCase()}. ${kindHint(otherKind)}`} onClick={() => onKind(otherKind)}>
+            {kindLabel(kind)}
+            <span className="settings-flip" aria-hidden="true">
+              ⇄
+            </span>
+          </button>
+        )}
+        {scale && onScale && (
         <button
           type="button"
           title={
@@ -105,6 +110,7 @@ export function BoardSettings({
             ⇄
           </span>
         </button>
+        )}
       </div>
       {open && (
         <div className="fb-menu settings-menu" role="group" aria-label="Choose terms">

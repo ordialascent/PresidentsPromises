@@ -20,7 +20,13 @@ src/
                 and the searchable, filterable list of every promise. fuzzy.ts is a domain-neutral
                 string matcher; search.ts is the policy that ranks promises
                 with it.
-  App.tsx       renders the promises board.
+  charts/       the Charts page's numbers (model.ts): recurring commitments,
+                topics by term, broken promises by attempt, kept share by type.
+                Pure functions over the corpus, read the same way as the board.
+  pages/        the board, the methodology page (#method) and the Charts
+                page (#charts, one chart at #charts/<id>).
+  App.tsx       the hash routes and the term scope, which the board and the
+                charts share and the URL keeps (?terms=).
 data/           the append-only snapshot + its provenance docs.
 scripts/        the insert-only refresh job.
 ```
