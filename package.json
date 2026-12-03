@@ -8,7 +8,6 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run",
-    "refresh": "node scripts/refresh.mjs",
     "build:corpus": "node scripts/build-corpus.mjs",
     "validate": "node scripts/validate-corpus.mjs"
   },
