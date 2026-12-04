@@ -97,6 +97,11 @@ rows:
   - ref: "¶119.13"
     decision: attack
     note: "About the president's choice of topics."
+  - ref: "¶131.1"
+    decision: include
+    added: true
+    promises: [biden-2020-china-north-korea]
+    note: "Untriggered; \"I'd make it clear\" answers what he would do as president about North Korea (¶130.2)."
   - ref: "¶131.6"
     decision: past
     note: "Quotes what he told China as Vice President."

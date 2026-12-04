@@ -103,7 +103,9 @@ export function MethodPage() {
             </li>
             <li>
               <strong>Added by reading:</strong> a future statement with no trigger word, such as
-              “People will be able to take their HMO to court”. These are marked as added.
+              “People will be able to take their HMO to court”, or a debate answer about what the
+              candidate would do as president (“I would appoint …”), read as firm. These are marked as
+              added.
             </li>
           </ul>
           <p>

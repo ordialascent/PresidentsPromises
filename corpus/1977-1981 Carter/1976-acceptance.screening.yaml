@@ -3,9 +3,8 @@
 #
 # Added: ¶5.4 ("I guarantee you that it will be the year ..."), ¶36.3 ("if
 # I'm elected, it's going to be done"), ¶39.4 ("we are finally going to",
-# the trigger split by an adverb), ¶42.1-42.2 ("they'll be in the
-# government if I am elected") and ¶48.2 ("we intend to", read as the 1980
-# and 1984 acceptance speeches read it).
+# the trigger split by an adverb) and ¶42.1-42.2 ("they'll be in the
+# government if I am elected").
 #
 # Not candidates: the "It is time ..." sentences (¶27.1, ¶28.1, ¶30.1,
 # ¶35.1, ¶39.1, ¶40.1, ¶41.1, ¶43.1, ¶45.1) call for something without a
@@ -28,7 +27,7 @@ rows:
   - { ref: "¶37.3", decision: include, promises: [carter-1976-invest-in-people] }
   - { ref: "¶39.4", decision: include, added: true, promises: [carter-1976-income-tax-overhaul] }
   - { ref: "¶42.1-42.2", decision: include, added: true, promises: [carter-1976-include-those-discriminated] }
-  - { ref: "¶48.2", decision: include, added: true, promises: [carter-1976-consumers-free-enterprise] }
+  - { ref: "¶48.2", decision: include, promises: [carter-1976-consumers-free-enterprise] }
   - { ref: "¶49.2", decision: include, promises: [carter-1976-balanced-budget], note: "The \"We will never\" clauses predict what high unemployment prevents; the commitment is the balanced budget he is \"determined to see\"." }
   - { ref: "¶52.2", decision: include, promises: [carter-1976-work-for-peace] }
   - { ref: "¶54.1", decision: past, note: "The founders' \"national commitment\"." }

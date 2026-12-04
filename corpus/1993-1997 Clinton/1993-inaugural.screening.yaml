@@ -2,7 +2,7 @@
 # Every trigger-matched sentence has a row. "Let us …" sentences (¶6.9,
 # ¶9.7, ¶10.6-10.9, ¶16.1-16.2) ask the whole country to act and match no
 # trigger; they are not candidates. ¶7.3 ("we pledge an end to the era of
-# deadlock and drift") is added: a pledge by a "we" that includes the new
+# deadlock and drift") is a pledge by a "we" that includes the new
 # government.
 source: 1993-inaugural
 protocol: 1
@@ -11,7 +11,6 @@ rows:
   - { ref: "¶6.5", decision: describe, note: "Rhetoric; no object." }
   - ref: "¶7.3"
     decision: include
-    added: true
     promises: [clinton-1992-end-deadlock]
   - { ref: "¶8.1", decision: describe, note: "Rhetoric (\"we must be bold\")." }
   - { ref: "¶8.2", decision: describe, note: "Rhetoric; no object." }

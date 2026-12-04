@@ -140,7 +140,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
     "speechYear": 1976,
     "label": "Carter 1976",
     "screening": {
-      "include": 29,
+      "include": 30,
       "others": 2,
       "past": 1,
       "describe": 16,
@@ -148,7 +148,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
       "attack": 0,
       "ceremony": 1
     },
-    "screenedAdded": 13,
+    "screenedAdded": 12,
     "promises": [
       {
         "id": "carter-1976-government-back-to-people",
@@ -722,6 +722,26 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               "url": "https://www.presidency.ucsb.edu/documents/presidential-campaign-debate-0",
               "label": "1976 debate"
             },
+            "ref": "¶137.1",
+            "quote": "I would not work hard to support any of those.",
+            "context": "I would not work hard to support any of those.",
+            "mark": [
+              0,
+              46
+            ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Jimmy Carter",
+              "event": "Presidential Campaign Debate",
+              "year": 1976,
+              "date": "1976-10-22",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-campaign-debate-0",
+              "label": "1976 debate"
+            },
             "ref": "¶137.10",
             "quote": "However, I honor the right of people to seek the constitutional amendments on school busing, on prayer in the schools, and on abortion, but among those you named, I won't actively work for the passage of any of them.",
             "context": "However, I honor the right of people to seek the constitutional amendments on school busing, on prayer in the schools, and on abortion, but among those you named, I won't actively work for the passage of any of them.",
@@ -1243,8 +1263,8 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             "ambiguity": null
           },
           "uncertainty": {
-            "extraction": "probable",
-            "note": "\"We pledge\" is not in the lexicon (\"I pledge\" is); read as firm, as \"we pledge\" was in the 1993 inaugural."
+            "extraction": "clear",
+            "note": null
           },
           "links": []
         },
@@ -1464,8 +1484,8 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             "ambiguity": null
           },
           "uncertainty": {
-            "extraction": "probable",
-            "note": "\"We intend to\" is read like \"I intend to\" (soft), as in the 1980 and 1984 acceptance speeches."
+            "extraction": "clear",
+            "note": null
           },
           "links": []
         },
@@ -2091,7 +2111,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
       "attack": 5,
       "ceremony": 2
     },
-    "screenedAdded": 15,
+    "screenedAdded": 14,
     "promises": [
       {
         "id": "reagan-1980-act-now",
@@ -5259,7 +5279,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
       "attack": 1,
       "ceremony": 1
     },
-    "screenedAdded": 5,
+    "screenedAdded": 4,
     "promises": [
       {
         "id": "reagan-1984-deserve-trust",
@@ -11202,7 +11222,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
       "attack": 1,
       "ceremony": 2
     },
-    "screenedAdded": 5,
+    "screenedAdded": 4,
     "promises": [
       {
         "id": "clinton-1992-end-deadlock",
@@ -32185,7 +32205,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
     "speechYear": 2008,
     "label": "Obama 2008",
     "screening": {
-      "include": 90,
+      "include": 92,
       "others": 3,
       "past": 2,
       "describe": 30,
@@ -35493,6 +35513,61 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         "verdict": null
       },
       {
+        "id": "obama-2008-no-litmus-test",
+        "kind": "promise",
+        "theme": "crime-justice",
+        "restatement": "No litmus test for Supreme Court nominees.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Barack Obama",
+              "event": "Presidential Debate at Hofstra University in Hempstead, New York",
+              "year": 2008,
+              "date": "2008-10-15",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-hofstra-university-hempstead-new-york",
+              "label": "2008 debate"
+            },
+            "ref": "¶381.1",
+            "quote": "Now I would not provide a litmus test.",
+            "context": "Now I would not provide a litmus test.",
+            "mark": [
+              0,
+              38
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "2013-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": [
+            {
+              "kind": "shared",
+              "to": "bush-2004-no-litmus-test"
+            }
+          ]
+        },
+        "verdict": null
+      },
+      {
         "id": "obama-2008-end-iraq-war",
         "kind": "promise",
         "theme": "defense",
@@ -37203,6 +37278,56 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           "uncertainty": {
             "extraction": "clear",
             "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "obama-2008-keep-programs-that-work",
+        "kind": "ambition",
+        "theme": "government",
+        "restatement": "Keep and build on government programs that work.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "Barack Obama",
+              "event": "Inaugural Address",
+              "year": 2009,
+              "date": "2009-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-5",
+              "label": "2009 inaugural address"
+            },
+            "ref": "¶14.3",
+            "quote": "Where the answer is yes, we intend to move forward.",
+            "context": "Where the answer is yes, we intend to move forward.",
+            "mark": [
+              0,
+              51
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "2013-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "\"Move forward\" is read as keeping the programs that pass the test of ¶14.2 (helping families find jobs, care and a dignified retirement), the counterpart of ¶14.4."
           },
           "links": []
         },
@@ -50205,7 +50330,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
     "speechYear": 2020,
     "label": "Biden 2020",
     "screening": {
-      "include": 85,
+      "include": 86,
       "others": 4,
       "past": 5,
       "describe": 42,
@@ -50213,7 +50338,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
       "attack": 6,
       "ceremony": 1
     },
-    "screenedAdded": 27,
+    "screenedAdded": 28,
     "promises": [
       {
         "id": "biden-2020-best-of-us",
@@ -54667,6 +54792,56 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           "uncertainty": {
             "extraction": "probable",
             "note": "Debate ¶100.1 uses \"I'd\" (would) in answer to what he would do; ¶100.17 (\"that's the way I will run it\") points back to ¶100.15-100.16."
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "biden-2020-china-north-korea",
+        "kind": "promise",
+        "theme": "foreign-policy",
+        "restatement": "Make clear to China that it must be part of a deal on North Korea.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Joseph R. Biden, Jr.",
+              "event": "Presidential Debate at Belmont University in Nashville, Tennessee",
+              "year": 2020,
+              "date": "2020-10-22",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-belmont-university-nashville-tennessee-0",
+              "label": "2020 debate"
+            },
+            "ref": "¶131.1",
+            "quote": "Because I'd make it clear, which we were making clear to China, they had to be part of the deal",
+            "context": "Because I'd make it clear, which we were making clear to China, they had to be part of the deal, because here's the root.",
+            "mark": [
+              0,
+              95
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "2025-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "\"I'd\" (would) answers how he would rein in North Korea (¶130.2); \"the deal\" is read as a deal on North Korea's nuclear programme."
           },
           "links": []
         },
@@ -63559,10 +63734,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
 ];
 
 /** Total distinct promises across the corpus (sanity anchor for tests). */
-export const CORPUS_PROMISE_COUNT = 671;
+export const CORPUS_PROMISE_COUNT = 673;
 
 /** Total ambitions across the corpus. */
-export const CORPUS_AMBITION_COUNT = 291;
+export const CORPUS_AMBITION_COUNT = 292;
 
 /** Total promise occurrences (utterances) across the corpus. */
-export const CORPUS_OCCURRENCE_COUNT = 944;
+export const CORPUS_OCCURRENCE_COUNT = 947;

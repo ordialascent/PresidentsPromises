@@ -6,9 +6,8 @@
 # paragraphs. They are kept as published and contain no candidates.
 #
 # Added: ¶55.2 ("that administration will be committed to completing the
-# unfinished agenda"), ¶80.1 ("Our tax policies are and will remain …") and
-# ¶80.2 ("We intend to simplify the entire tax system …"), statements of
-# what his administration will do without a trigger word.
+# unfinished agenda") and ¶80.1 ("Our tax policies are and will remain …"),
+# statements of what his administration will do without a trigger word.
 #
 # Not candidates: ¶68.1, ¶70.1 and ¶71.1 (prayer amendment, tuition tax
 # credits, enterprise zones) argue for bills already before Congress and
@@ -36,7 +35,6 @@ rows:
     promises: [reagan-1984-progrowth-taxes]
   - ref: "¶80.2"
     decision: include
-    added: true
     promises: [reagan-1984-simplify-taxes, reagan-1984-lower-tax-rates]
     note: "\"We intend to\" is an intention: ambitions."
   - { ref: "¶84.2", decision: attack, note: "About the opponents' campaign." }

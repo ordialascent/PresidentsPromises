@@ -4,7 +4,8 @@
 #
 # Added: ¶57.1 ("I would never go to war ... unless our own security was
 # directly threatened"), ¶104.2 ("I would do the opposite in every
-# respect"), ¶155.3 ("I would institute the same kind of procedure as
+# respect"), ¶137.1 ("I would not work hard to support any of those", the
+# amendments ¶137.10 names), ¶155.3 ("I would institute the same kind of procedure as
 # President") and ¶160.2 ("I would make a selection from among those
 # persons"): each says what he would do as President, read as firm, as
 # "If I were President, I would ..." was in 1980.
@@ -26,6 +27,7 @@ rows:
   - { ref: "¶57.1", decision: include, added: true, promises: [carter-1976-no-war-internal-affairs] }
   - { ref: "¶82.2", decision: describe, note: "About Senator Dole." }
   - { ref: "¶104.2", decision: include, added: true, promises: [carter-1976-environment-opposite] }
+  - { ref: "¶137.1", decision: include, added: true, promises: [carter-1976-no-amendment-campaigns] }
   - { ref: "¶137.8", decision: include, promises: [carter-1976-minimize-abortions] }
   - { ref: "¶137.10", decision: include, promises: [carter-1976-no-amendment-campaigns] }
   - { ref: "¶155.3", decision: include, added: true, promises: [carter-1976-merit-judges, carter-1976-merit-diplomats] }
