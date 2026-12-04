@@ -15,6 +15,10 @@ rows:
   - ref: "¶12.8"
     decision: describe
     note: "Restates ¶12.2-12.6 (\"All this we will do\"); no new object."
+  - ref: "¶14.3"
+    decision: include
+    promises: [obama-2008-keep-programs-that-work]
+    note: "\"We intend to\" is soft: an ambition, read as in the 1976, 1980 and 1984 acceptance speeches."
   - ref: "¶14.4"
     decision: include
     added: true
@@ -33,9 +37,8 @@ rows:
   - { ref: "¶20.3", decision: include, promises: [obama-2008-extend-hand] }
   - ref: "¶21.1"
     decision: include
-    added: true
     promises: [obama-2008-help-poor-nations]
-    note: "\"We pledge\" is not in the lexicon; firm pledge to other peoples."
+    note: "Firm pledge to other peoples."
   - ref: "¶21.2"
     decision: describe
     note: "General call to change (\"we must change with it\"); no object beyond ¶21.1."

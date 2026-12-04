@@ -1188,6 +1188,25 @@ promises:
       extraction: clear
     links: []
 
+  - id: obama-2008-keep-programs-that-work
+    kind: ambition
+    sources:
+    - in: inaugural
+      ref: ¶14.3
+      quote: "Where the answer is yes, we intend to move forward."
+    restatement: "Keep and build on government programs that work."
+    type: ongoing
+    theme: government
+    deadline:
+      stated: null
+      applied: 2013-01-20
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: probable
+      note: "\"Move forward\" is read as keeping the programs that pass the test of ¶14.2 (helping families find jobs, care and a dignified retirement), the counterpart of ¶14.4."
+    links: []
+
   - id: obama-2008-keep-american-promise
     kind: ambition
     sources:
@@ -1319,6 +1338,26 @@ promises:
     uncertainty:
       extraction: clear
     links: []
+
+  - id: obama-2008-no-litmus-test
+    kind: promise
+    sources:
+    - in: debate
+      ref: ¶381.1
+      quote: "Now I would not provide a litmus test."
+    restatement: "No litmus test for Supreme Court nominees."
+    type: ongoing
+    theme: crime-justice
+    deadline:
+      stated: null
+      applied: 2013-01-20
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: clear
+    links:
+    - kind: shared
+      to: bush-2004-no-litmus-test
 
   - id: obama-2008-ladders-young-men
     kind: ambition

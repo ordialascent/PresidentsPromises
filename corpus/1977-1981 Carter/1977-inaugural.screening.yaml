@@ -1,8 +1,7 @@
 # Screening ledger for 1977-inaugural.md (protocol v1).
 # Every trigger-matched sentence has a row.
 #
-# Added: ¶22.2 ("We pledge", read as firm, as in the 1993 inaugural);
-# ¶23.2, ¶24.1 and ¶25.1 (the hopes for "when my time as your President has
+# Added: ¶23.2, ¶24.1 and ¶25.1 (the hopes for "when my time as your President has
 # ended", which ¶26.1 calls "my goals"; read as soft).
 #
 # Not candidates: "Let us ..." sentences (¶7.2, ¶8.1 apart from its "we
@@ -22,7 +21,7 @@ rows:
   - { ref: "¶15.2", decision: include, promises: [carter-1976-conduct-abroad] }
   - { ref: "¶18.1", decision: include, promises: [carter-1976-maintain-strength] }
   - { ref: "¶19.1", decision: include, promises: [carter-1976-vigilant, carter-1976-fight-poverty] }
-  - { ref: "¶22.2", decision: include, added: true, promises: [carter-1976-limit-armaments] }
+  - { ref: "¶22.2", decision: include, promises: [carter-1976-limit-armaments] }
   - { ref: "¶22.3", decision: include, promises: [carter-1976-nuclear-step-1977] }
   - { ref: "¶23.2", decision: include, added: true, promises: [carter-1976-hope-humility-justice, carter-1976-hope-end-barriers, carter-1976-hope-productive-work, carter-1976-hope-family] }
   - { ref: "¶24.1", decision: include, added: true, promises: [carter-1976-hope-equal-law, carter-1976-hope-proud-government] }

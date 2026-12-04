@@ -1491,6 +1491,25 @@ promises:
       note: "Debate ¶100.1 uses \"I'd\" (would) in answer to what he would do; ¶100.17 (\"that's the way I will run it\") points back to ¶100.15-100.16."
     links: []
 
+  - id: biden-2020-china-north-korea
+    kind: promise
+    sources:
+    - in: debate
+      ref: "¶131.1"
+      quote: "Because I'd make it clear, which we were making clear to China, they had to be part of the deal"
+    restatement: "Make clear to China that it must be part of a deal on North Korea."
+    type: ongoing
+    theme: foreign-policy
+    deadline:
+      stated: null
+      applied: 2025-01-20
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: probable
+      note: "\"I'd\" (would) answers how he would rein in North Korea (¶130.2); \"the deal\" is read as a deal on North Korea's nuclear programme."
+    links: []
+
   - id: biden-2020-deal-climate
     kind: promise
     sources:

@@ -103,6 +103,11 @@ rows:
     note: "Present-tense design of his plan (\"I exempt small businesses\"), §1."
   - { ref: "¶341.3", decision: include, promises: [obama-2008-small-biz-health-credit] }
   - { ref: "¶365.1", decision: include, promises: [obama-2008-lower-premiums] }
+  - ref: "¶381.1"
+    decision: include
+    added: true
+    promises: [obama-2008-no-litmus-test]
+    note: "\"I would not …\" says what he would do as president, read as firm (PROTOCOL.md §1)."
   - { ref: "¶383.2", decision: include, promises: [obama-2008-judges] }
   - ref: "¶384.1"
     decision: describe

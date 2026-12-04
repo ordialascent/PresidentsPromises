@@ -127,9 +127,7 @@ promises:
     deadline: { stated: null, applied: 1981-01-20 }
     verifiability:
       level: low
-    uncertainty:
-      extraction: probable
-      note: "\"We intend to\" is read like \"I intend to\" (soft), as in the 1980 and 1984 acceptance speeches."
+    uncertainty: { extraction: clear }
     links: []
 
   - id: carter-1976-balanced-budget
@@ -280,6 +278,9 @@ promises:
   - id: carter-1976-no-amendment-campaigns
     kind: promise
     sources:
+    - in: debate
+      ref: ¶137.1
+      quote: "I would not work hard to support any of those."
     - in: debate
       ref: ¶137.10
       quote: "However, I honor the right of people to seek the constitutional amendments on school busing, on prayer in the schools, and on abortion, but among those you named, I won't actively work for the passage of any of them."
@@ -467,9 +468,7 @@ promises:
     deadline: { stated: null, applied: 1981-01-20 }
     verifiability:
       level: low
-    uncertainty:
-      extraction: probable
-      note: "\"We pledge\" is not in the lexicon (\"I pledge\" is); read as firm, as \"we pledge\" was in the 1993 inaugural."
+    uncertainty: { extraction: clear }
     links: []
 
   - id: carter-1976-nuclear-step-1977

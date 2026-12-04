@@ -5,9 +5,8 @@
 #
 # Added: ¶36.3 ("my first act as chief executive will be ..."), ¶36.5
 # ("We are also going to", the trigger split by an adverb), ¶46.2 (spells
-# out ¶46.1), ¶70.2 ("As president, fulfilling that responsibility will be
-# my number one priority") and ¶85.2 ("we intend to do just that", read as
-# the 1984 acceptance read "We intend to").
+# out ¶46.1) and ¶70.2 ("As president, fulfilling that responsibility will
+# be my number one priority").
 #
 # Not candidates: ¶44.1-44.2 (the 30 percent tax cut) state a position he
 # has "long advocated" and the design of a proposal already made (§1);
@@ -61,5 +60,5 @@ rows:
   - { ref: "¶81.3", decision: describe, note: "Quotes Roosevelt's 1932 acceptance speech." }
   - { ref: "¶81.4", decision: describe, note: "Quotes Roosevelt's 1932 acceptance speech." }
   - { ref: "¶81.5", decision: describe, note: "Quotes Roosevelt's 1932 acceptance speech." }
-  - { ref: "¶85.2", decision: include, added: true, promises: [reagan-1980-carry-out-1932-promises] }
+  - { ref: "¶85.2", decision: include, promises: [reagan-1980-carry-out-1932-promises] }
   - { ref: "¶88.1", decision: describe, note: "Asks for a moment of silent prayer." }
