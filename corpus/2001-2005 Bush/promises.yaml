@@ -150,6 +150,9 @@ promises:
       - in: debate
         ref: ¶167.7
         quote: It's an agenda that says we're listen to the young voices in Social Security and say we're going to think differently about making sure we have a system, but also fulfill the promise to the seniors in America.
+      - in: acceptance
+        ref: ¶43.3
+        quote: And I intend to fix it.
     restatement: Reform Social Security.
     group: bush-2000-reform-entitlements
     type: action
@@ -162,10 +165,10 @@ promises:
       object: Social Security programme
       record: enacted legislation (Congress.gov); SSA programme rules
       criterion: a law that changes Social Security's benefits or financing is enacted
-      ambiguity: The occurrences say "strengthen", "reform" and "think differently"; none says what change counts. Any enacted structural change to benefits or financing counts.
+      ambiguity: The occurrences say "strengthen", "fix", "reform" and "think differently"; none says what change counts. Any enacted structural change to benefits or financing counts.
     uncertainty:
       extraction: probable
-      note: Read as one commitment across "strengthen" (acceptance), "reform" (inaugural, debate ¶159.20) and "think differently about making sure we have a system" (debate ¶167.7).
+      note: Read as one commitment across "strengthen" (acceptance ¶41.3), "fix" (acceptance ¶43.3), "reform" (inaugural, debate ¶159.20) and "think differently about making sure we have a system" (debate ¶167.7).
     links: []
 
   - id: bush-2000-reform-medicare
@@ -248,28 +251,6 @@ promises:
       record: enacted legislation; CMS enrollment data
       criterion: a Medicare prescription drug benefit open to every senior is enacted
       ambiguity: '"Affordable" gives no price or share; a drug benefit open to all seniors is read as kept, its cost judged separately.'
-    uncertainty:
-      extraction: clear
-    links: []
-
-  - id: bush-2000-fix-socialsecurity
-    kind: ambition
-    sources:
-      - in: acceptance
-        ref: ¶43.3
-        quote: And I intend to fix it.
-    restatement: Fix Social Security.
-    type: action
-    theme: retirement
-    deadline:
-      stated: null
-      applied: 2005-01-20
-    verifiability:
-      level: medium
-      object: Social Security programme
-      record: enacted legislation (Congress.gov); SSA Trustees reports
-      criterion: a law that changes Social Security's financing is enacted
-      ambiguity: '"Fix" is not defined; same judgement call as the reform promise.'
     uncertainty:
       extraction: clear
     links: []
@@ -374,33 +355,6 @@ promises:
         ref: ¶50.15
         quote: We need to demand on results.
     restatement: Hold schools that spend federal money accountable for results.
-    type: action
-    theme: education
-    deadline:
-      stated: null
-      applied: 2005-01-20
-    verifiability:
-      level: low
-    uncertainty:
-      extraction: clear
-    links: []
-
-  - id: bush-2000-school-exit-funds
-    kind: ambition
-    sources:
-      - in: acceptance
-        ref: ¶53.3
-        quote: And if they don't, parents should get the money to make a different choice.
-      - in: debate
-        ref: ¶35.18-35.19
-        quote: I also believe that we need to say to people that if you cannot meet standards, there has to be a consequence. Instead of just comes the soft bigotry of low expectations, that there has to be a consequence.
-      - in: debate
-        ref: ¶39.14
-        quote: But when we find children trapped in schools that will not change and will not teach, instead of saying oh, this is okay in America just to shuffle poor kids through schools, there has to be a consequence.
-      - in: debate
-        ref: ¶39.16
-        quote: You see, there has to be a consequence.
-    restatement: Give parents the money to choose another school when a school fails to meet standards.
     type: action
     theme: education
     deadline:
@@ -856,30 +810,6 @@ promises:
     restatement: Tell children that drugs and alcohol destroy and bigotry disfigures.
     type: ongoing
     theme: education
-    deadline:
-      stated: null
-      applied: 2005-01-20
-    verifiability:
-      level: low
-    uncertainty:
-      extraction: clear
-    links: []
-
-  - id: bush-2000-gun-enforcement
-    kind: ambition
-    sources:
-      - in: acceptance
-        ref: ¶102.1
-        quote: We must help protect our children in our schools and streets, and by finally and strictly enforcing our nation's gun laws.
-      - in: debate
-        ref: ¶100.11
-        quote: But I also believe strongly that we need to enforce laws on the books that the best way to make sure that we keep our society safe and secure is to hold people accountable for breaking the law.
-      - in: debate
-        ref: ¶100.12-100.13
-        quote: If we catch somebody illegally selling a gun, there needs to be a consequence. If we keep somebody -- you know, illegally using a gun, there needs to be a consequence.
-    restatement: Strictly enforce existing gun laws.
-    type: ongoing
-    theme: crime-justice
     deadline:
       stated: null
       applied: 2005-01-20
@@ -1647,6 +1577,18 @@ promises:
       - in: debate
         ref: ¶39.15
         quote: And the consequence is that federal portion or federal money will go to the parent, so the parent can go to a tutoring program or another public school or another private school.
+      - in: acceptance
+        ref: ¶53.3
+        quote: And if they don't, parents should get the money to make a different choice.
+      - in: debate
+        ref: ¶35.18-35.19
+        quote: I also believe that we need to say to people that if you cannot meet standards, there has to be a consequence. Instead of just comes the soft bigotry of low expectations, that there has to be a consequence.
+      - in: debate
+        ref: ¶39.14
+        quote: But when we find children trapped in schools that will not change and will not teach, instead of saying oh, this is okay in America just to shuffle poor kids through schools, there has to be a consequence.
+      - in: debate
+        ref: ¶39.16
+        quote: You see, there has to be a consequence.
     restatement: Send the federal money for a failing school's pupils to their parents for tutoring or another school.
     type: action
     theme: education
@@ -1660,9 +1602,7 @@ promises:
       criterion: a law lets parents in failing schools take the federal money to tutoring or another public or private school
     uncertainty:
       extraction: clear
-    links:
-      - kind: refines
-        to: bush-2000-school-exit-funds
+    links: []
 
   - id: bush-2000-teacher-protection
     kind: promise
@@ -1932,6 +1872,15 @@ promises:
       - in: debate
         ref: ¶100.20-100.21
         quote: And I'm for enforcing laws on the books. And that's what is going to happen should I earn your confidence.
+      - in: acceptance
+        ref: ¶102.1
+        quote: We must help protect our children in our schools and streets, and by finally and strictly enforcing our nation's gun laws.
+      - in: debate
+        ref: ¶100.11
+        quote: But I also believe strongly that we need to enforce laws on the books that the best way to make sure that we keep our society safe and secure is to hold people accountable for breaking the law.
+      - in: debate
+        ref: ¶100.12-100.13
+        quote: If we catch somebody illegally selling a gun, there needs to be a consequence. If we keep somebody -- you know, illegally using a gun, there needs to be a consequence.
     restatement: Enforce existing gun laws.
     type: ongoing
     theme: crime-justice
@@ -1947,9 +1896,7 @@ promises:
     uncertainty:
       extraction: probable
       note: '"That" in ¶100.21 may also cover "a safe society" (¶100.19).'
-    links:
-      - kind: refines
-        to: bush-2000-gun-enforcement
+    links: []
 
   - id: bush-2000-farmers-feed-world
     kind: ambition

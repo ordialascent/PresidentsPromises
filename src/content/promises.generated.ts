@@ -20289,6 +20289,26 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               0,
               209
             ]
+          },
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "George W. Bush",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Philadelphia",
+              "year": 2000,
+              "date": "2000-08-03",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-0",
+              "label": "2000 acceptance speech"
+            },
+            "ref": "¶43.3",
+            "quote": "And I intend to fix it.",
+            "context": "And I intend to fix it.",
+            "mark": [
+              0,
+              23
+            ]
           }
         ],
         "protocol": {
@@ -20303,11 +20323,11 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             "object": "Social Security programme",
             "record": "enacted legislation (Congress.gov); SSA programme rules",
             "criterion": "a law that changes Social Security's benefits or financing is enacted",
-            "ambiguity": "The occurrences say \"strengthen\", \"reform\" and \"think differently\"; none says what change counts. Any enacted structural change to benefits or financing counts."
+            "ambiguity": "The occurrences say \"strengthen\", \"fix\", \"reform\" and \"think differently\"; none says what change counts. Any enacted structural change to benefits or financing counts."
           },
           "uncertainty": {
             "extraction": "probable",
-            "note": "Read as one commitment across \"strengthen\" (acceptance), \"reform\" (inaugural, debate ¶159.20) and \"think differently about making sure we have a system\" (debate ¶167.7)."
+            "note": "Read as one commitment across \"strengthen\" (acceptance ¶41.3), \"fix\" (acceptance ¶43.3), \"reform\" (inaugural, debate ¶159.20) and \"think differently about making sure we have a system\" (debate ¶167.7)."
           },
           "links": []
         },
@@ -23461,6 +23481,86 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               0,
               178
             ]
+          },
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "George W. Bush",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Philadelphia",
+              "year": 2000,
+              "date": "2000-08-03",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-0",
+              "label": "2000 acceptance speech"
+            },
+            "ref": "¶53.3",
+            "quote": "And if they don't, parents should get the money to make a different choice.",
+            "context": "And if they don't, parents should get the money to make a different choice.",
+            "mark": [
+              0,
+              75
+            ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "George W. Bush",
+              "event": "Presidential Debate in St. Louis",
+              "year": 2000,
+              "date": "2000-10-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-st-louis-0",
+              "label": "2000 debate"
+            },
+            "ref": "¶35.18-35.19",
+            "quote": "I also believe that we need to say to people that if you cannot meet standards, there has to be a consequence. Instead of just comes the soft bigotry of low expectations, that there has to be a consequence.",
+            "context": "I also believe that we need to say to people that if you cannot meet standards, there has to be a consequence. Instead of just comes the soft bigotry of low expectations, that there has to be a consequence.",
+            "mark": [
+              0,
+              206
+            ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "George W. Bush",
+              "event": "Presidential Debate in St. Louis",
+              "year": 2000,
+              "date": "2000-10-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-st-louis-0",
+              "label": "2000 debate"
+            },
+            "ref": "¶39.14",
+            "quote": "But when we find children trapped in schools that will not change and will not teach, instead of saying oh, this is okay in America just to shuffle poor kids through schools, there has to be a consequence.",
+            "context": "But when we find children trapped in schools that will not change and will not teach, instead of saying oh, this is okay in America just to shuffle poor kids through schools, there has to be a consequence.",
+            "mark": [
+              0,
+              205
+            ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "George W. Bush",
+              "event": "Presidential Debate in St. Louis",
+              "year": 2000,
+              "date": "2000-10-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-st-louis-0",
+              "label": "2000 debate"
+            },
+            "ref": "¶39.16",
+            "quote": "You see, there has to be a consequence.",
+            "context": "You see, there has to be a consequence.",
+            "mark": [
+              0,
+              39
+            ]
           }
         ],
         "protocol": {
@@ -23481,12 +23581,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             "extraction": "clear",
             "note": null
           },
-          "links": [
-            {
-              "kind": "refines",
-              "to": "bush-2000-school-exit-funds"
-            }
-          ]
+          "links": []
         },
         "verdict": {
           "verdict": "partly",
@@ -23919,6 +24014,66 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               0,
               106
             ]
+          },
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "George W. Bush",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Philadelphia",
+              "year": 2000,
+              "date": "2000-08-03",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-0",
+              "label": "2000 acceptance speech"
+            },
+            "ref": "¶102.1",
+            "quote": "We must help protect our children in our schools and streets, and by finally and strictly enforcing our nation's gun laws.",
+            "context": "We must help protect our children in our schools and streets, and by finally and strictly enforcing our nation's gun laws.",
+            "mark": [
+              0,
+              122
+            ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "George W. Bush",
+              "event": "Presidential Debate in St. Louis",
+              "year": 2000,
+              "date": "2000-10-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-st-louis-0",
+              "label": "2000 debate"
+            },
+            "ref": "¶100.11",
+            "quote": "But I also believe strongly that we need to enforce laws on the books that the best way to make sure that we keep our society safe and secure is to hold people accountable for breaking the law.",
+            "context": "But I also believe strongly that we need to enforce laws on the books that the best way to make sure that we keep our society safe and secure is to hold people accountable for breaking the law.",
+            "mark": [
+              0,
+              193
+            ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "George W. Bush",
+              "event": "Presidential Debate in St. Louis",
+              "year": 2000,
+              "date": "2000-10-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-st-louis-0",
+              "label": "2000 debate"
+            },
+            "ref": "¶100.12-100.13",
+            "quote": "If we catch somebody illegally selling a gun, there needs to be a consequence. If we keep somebody -- you know, illegally using a gun, there needs to be a consequence.",
+            "context": "If we catch somebody illegally selling a gun, there needs to be a consequence. If we keep somebody -- you know, illegally using a gun, there needs to be a consequence.",
+            "mark": [
+              0,
+              167
+            ]
           }
         ],
         "protocol": {
@@ -23939,12 +24094,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             "extraction": "probable",
             "note": "\"That\" in ¶100.21 may also cover \"a safe society\" (¶100.19)."
           },
-          "links": [
-            {
-              "kind": "refines",
-              "to": "bush-2000-gun-enforcement"
-            }
-          ]
+          "links": []
         },
         "verdict": {
           "verdict": "kept",
@@ -24390,56 +24540,6 @@ export const CORPUS_TERMS: CorpusTerm[] = [
     ],
     "ambitions": [
       {
-        "id": "bush-2000-fix-socialsecurity",
-        "kind": "ambition",
-        "theme": "retirement",
-        "restatement": "Fix Social Security.",
-        "quality": "medium",
-        "occurrences": [
-          {
-            "source": {
-              "kind": "acceptance",
-              "medium": "speech",
-              "speaker": "George W. Bush",
-              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Philadelphia",
-              "year": 2000,
-              "date": "2000-08-03",
-              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
-              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-0",
-              "label": "2000 acceptance speech"
-            },
-            "ref": "¶43.3",
-            "quote": "And I intend to fix it.",
-            "context": "And I intend to fix it.",
-            "mark": [
-              0,
-              23
-            ]
-          }
-        ],
-        "protocol": {
-          "type": "action",
-          "group": null,
-          "deadline": {
-            "stated": null,
-            "applied": "2005-01-20"
-          },
-          "verifiability": {
-            "level": "medium",
-            "object": "Social Security programme",
-            "record": "enacted legislation (Congress.gov); SSA Trustees reports",
-            "criterion": "a law that changes Social Security's financing is enacted",
-            "ambiguity": "\"Fix\" is not defined; same judgement call as the reform promise."
-          },
-          "uncertainty": {
-            "extraction": "clear",
-            "note": null
-          },
-          "links": []
-        },
-        "verdict": null
-      },
-      {
         "id": "bush-2000-end-low-expectations",
         "kind": "ambition",
         "theme": "education",
@@ -24644,116 +24744,6 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             "mark": [
               0,
               29
-            ]
-          }
-        ],
-        "protocol": {
-          "type": "action",
-          "group": null,
-          "deadline": {
-            "stated": null,
-            "applied": "2005-01-20"
-          },
-          "verifiability": {
-            "level": "low",
-            "object": null,
-            "record": null,
-            "criterion": null,
-            "ambiguity": null
-          },
-          "uncertainty": {
-            "extraction": "clear",
-            "note": null
-          },
-          "links": []
-        },
-        "verdict": null
-      },
-      {
-        "id": "bush-2000-school-exit-funds",
-        "kind": "ambition",
-        "theme": "education",
-        "restatement": "Give parents the money to choose another school when a school fails to meet standards.",
-        "quality": "low",
-        "occurrences": [
-          {
-            "source": {
-              "kind": "acceptance",
-              "medium": "speech",
-              "speaker": "George W. Bush",
-              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Philadelphia",
-              "year": 2000,
-              "date": "2000-08-03",
-              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
-              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-0",
-              "label": "2000 acceptance speech"
-            },
-            "ref": "¶53.3",
-            "quote": "And if they don't, parents should get the money to make a different choice.",
-            "context": "And if they don't, parents should get the money to make a different choice.",
-            "mark": [
-              0,
-              75
-            ]
-          },
-          {
-            "source": {
-              "kind": "debate",
-              "medium": "debate",
-              "speaker": "George W. Bush",
-              "event": "Presidential Debate in St. Louis",
-              "year": 2000,
-              "date": "2000-10-17",
-              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
-              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-st-louis-0",
-              "label": "2000 debate"
-            },
-            "ref": "¶35.18-35.19",
-            "quote": "I also believe that we need to say to people that if you cannot meet standards, there has to be a consequence. Instead of just comes the soft bigotry of low expectations, that there has to be a consequence.",
-            "context": "I also believe that we need to say to people that if you cannot meet standards, there has to be a consequence. Instead of just comes the soft bigotry of low expectations, that there has to be a consequence.",
-            "mark": [
-              0,
-              206
-            ]
-          },
-          {
-            "source": {
-              "kind": "debate",
-              "medium": "debate",
-              "speaker": "George W. Bush",
-              "event": "Presidential Debate in St. Louis",
-              "year": 2000,
-              "date": "2000-10-17",
-              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
-              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-st-louis-0",
-              "label": "2000 debate"
-            },
-            "ref": "¶39.14",
-            "quote": "But when we find children trapped in schools that will not change and will not teach, instead of saying oh, this is okay in America just to shuffle poor kids through schools, there has to be a consequence.",
-            "context": "But when we find children trapped in schools that will not change and will not teach, instead of saying oh, this is okay in America just to shuffle poor kids through schools, there has to be a consequence.",
-            "mark": [
-              0,
-              205
-            ]
-          },
-          {
-            "source": {
-              "kind": "debate",
-              "medium": "debate",
-              "speaker": "George W. Bush",
-              "event": "Presidential Debate in St. Louis",
-              "year": 2000,
-              "date": "2000-10-17",
-              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
-              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-st-louis-0",
-              "label": "2000 debate"
-            },
-            "ref": "¶39.16",
-            "quote": "You see, there has to be a consequence.",
-            "context": "You see, there has to be a consequence.",
-            "mark": [
-              0,
-              39
             ]
           }
         ],
@@ -25004,96 +24994,6 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             "mark": [
               0,
               143
-            ]
-          }
-        ],
-        "protocol": {
-          "type": "ongoing",
-          "group": null,
-          "deadline": {
-            "stated": null,
-            "applied": "2005-01-20"
-          },
-          "verifiability": {
-            "level": "low",
-            "object": null,
-            "record": null,
-            "criterion": null,
-            "ambiguity": null
-          },
-          "uncertainty": {
-            "extraction": "clear",
-            "note": null
-          },
-          "links": []
-        },
-        "verdict": null
-      },
-      {
-        "id": "bush-2000-gun-enforcement",
-        "kind": "ambition",
-        "theme": "crime-justice",
-        "restatement": "Strictly enforce existing gun laws.",
-        "quality": "low",
-        "occurrences": [
-          {
-            "source": {
-              "kind": "acceptance",
-              "medium": "speech",
-              "speaker": "George W. Bush",
-              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in Philadelphia",
-              "year": 2000,
-              "date": "2000-08-03",
-              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
-              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-0",
-              "label": "2000 acceptance speech"
-            },
-            "ref": "¶102.1",
-            "quote": "We must help protect our children in our schools and streets, and by finally and strictly enforcing our nation's gun laws.",
-            "context": "We must help protect our children in our schools and streets, and by finally and strictly enforcing our nation's gun laws.",
-            "mark": [
-              0,
-              122
-            ]
-          },
-          {
-            "source": {
-              "kind": "debate",
-              "medium": "debate",
-              "speaker": "George W. Bush",
-              "event": "Presidential Debate in St. Louis",
-              "year": 2000,
-              "date": "2000-10-17",
-              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
-              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-st-louis-0",
-              "label": "2000 debate"
-            },
-            "ref": "¶100.11",
-            "quote": "But I also believe strongly that we need to enforce laws on the books that the best way to make sure that we keep our society safe and secure is to hold people accountable for breaking the law.",
-            "context": "But I also believe strongly that we need to enforce laws on the books that the best way to make sure that we keep our society safe and secure is to hold people accountable for breaking the law.",
-            "mark": [
-              0,
-              193
-            ]
-          },
-          {
-            "source": {
-              "kind": "debate",
-              "medium": "debate",
-              "speaker": "George W. Bush",
-              "event": "Presidential Debate in St. Louis",
-              "year": 2000,
-              "date": "2000-10-17",
-              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
-              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-st-louis-0",
-              "label": "2000 debate"
-            },
-            "ref": "¶100.12-100.13",
-            "quote": "If we catch somebody illegally selling a gun, there needs to be a consequence. If we keep somebody -- you know, illegally using a gun, there needs to be a consequence.",
-            "context": "If we catch somebody illegally selling a gun, there needs to be a consequence. If we keep somebody -- you know, illegally using a gun, there needs to be a consequence.",
-            "mark": [
-              0,
-              167
             ]
           }
         ],
@@ -63737,7 +63637,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
 export const CORPUS_PROMISE_COUNT = 673;
 
 /** Total ambitions across the corpus. */
-export const CORPUS_AMBITION_COUNT = 292;
+export const CORPUS_AMBITION_COUNT = 289;
 
 /** Total promise occurrences (utterances) across the corpus. */
-export const CORPUS_OCCURRENCE_COUNT = 947;
+export const CORPUS_OCCURRENCE_COUNT = 955;
