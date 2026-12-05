@@ -115,6 +115,12 @@ One promise has **one object** that could get **one verdict**.
   with several `sources` occurrences. "Same" means same object and same success
   criterion; a sharper restatement (a number added) stays its own promise and
   is linked with `refines`.
+- **Firm wording wins.** When the same commitment is stated both firmly and
+  softly in one term ("We will reform Social Security"; "I intend to fix
+  it"), the soft occurrences are merged into the promise as further
+  `sources`; no separate ambition is recorded. The firm share therefore
+  counts each commitment once, by the strongest wording the president gave
+  it. A commitment stated only softly stays an ambition.
 - A list of manner-only commitments that are all `low` ("advance my convictions
   with civility, serve with courage, …") may stay one promise.
 

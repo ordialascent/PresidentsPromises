@@ -41,16 +41,16 @@ rows:
   - { ref: "¶35.4", decision: include, promises: [bush-2000-remind-love-children] }
   - { ref: "¶35.6", decision: describe, note: '"I want" is inside an imagined parent''s words.' }
   - { ref: "¶35.10", decision: include, promises: [bush-2000-annual-testing] }
-  - { ref: "¶35.18-35.19", decision: include, promises: [bush-2000-school-exit-funds] }
+  - { ref: "¶35.18-35.19", decision: include, promises: [bush-2000-school-funds-to-parents] }
   - { ref: "¶39.10", decision: include, promises: [bush-2000-school-accountability] }
   - { ref: "¶39.13", decision: include, promises: [bush-2000-praise-school-success] }
-  - { ref: "¶39.14", decision: include, promises: [bush-2000-school-exit-funds] }
+  - { ref: "¶39.14", decision: include, promises: [bush-2000-school-funds-to-parents] }
   - ref: "¶39.15"
     decision: include
     added: true
     promises: [bush-2000-school-funds-to-parents]
-    note: Firm version of the ambition bush-2000-school-exit-funds, naming the mechanism; link refines.
-  - { ref: "¶39.16", decision: include, promises: [bush-2000-school-exit-funds] }
+    note: Names the mechanism of the surrounding "there has to be a consequence" turns, which are merged into this promise as soft restatements (§3).
+  - { ref: "¶39.16", decision: include, promises: [bush-2000-school-funds-to-parents] }
   - { ref: "¶50.9", decision: include, promises: [bush-2000-local-control] }
   - { ref: "¶50.13", decision: include, promises: [bush-2000-school-accountability] }
   - { ref: "¶50.15", decision: include, promises: [bush-2000-school-accountability] }
@@ -76,13 +76,13 @@ rows:
   - { ref: "¶89.21", decision: include, promises: [bush-2000-defense-review] }
   - { ref: "¶100.7", decision: include, promises: [bush-2000-guns-from-prohibited] }
   - { ref: "¶100.10", decision: include, promises: [bush-2000-juvenile-gun-age] }
-  - { ref: "¶100.11", decision: include, promises: [bush-2000-gun-enforcement] }
-  - { ref: "¶100.12-100.13", decision: include, promises: [bush-2000-gun-enforcement] }
+  - { ref: "¶100.11", decision: include, promises: [bush-2000-enforce-gun-laws] }
+  - { ref: "¶100.12-100.13", decision: include, promises: [bush-2000-enforce-gun-laws] }
   - ref: "¶100.20-100.21"
     decision: include
     added: true
     promises: [bush-2000-enforce-gun-laws]
-    note: Firm version of the ambition bush-2000-gun-enforcement; link refines. "That" may also cover "a safe society" (¶100.19); extraction probable.
+    note: Soft restatements (¶100.11-100.13) are merged into this promise (§3). "That" may also cover "a safe society" (¶100.19); extraction probable.
   - { ref: "¶107.1-107.2", decision: include, promises: [bush-2000-farmers-feed-world] }
   - { ref: "¶107.3", decision: include, promises: [bush-2000-open-markets] }
   - { ref: "¶107.5", decision: include, promises: [bush-2000-fast-track] }
@@ -149,8 +149,8 @@ rows:
 
 # Result:
 #   76 rows: 67 include (11 of them added), 9 excluded (describe 8, ceremony 1)
-#   include → 56 ids: 26 promises (high 8, medium 7, low 11) + 30 ambitions
-#   (high 7, medium 8, low 15). Spoken debate language is softer than the
+#   include → 54 ids: 26 promises (high 8, medium 7, low 11) + 28 ambitions
+#   (high 7, medium 8, low 13). Spoken debate language is softer than the
 #   written speeches: more ambitions than promises.
 #
 # Decisions for promises.yaml (kind · type · verifiability). Ids new in this
@@ -159,12 +159,12 @@ rows:
 #   promises
 #     high     teacher-protection(=legacy), defense-review, caregiver-exemption,
 #              ss-trillion-accounts (refines socialsecurity-accounts),
-#              school-funds-to-parents (refines school-exit-funds),
+#              school-funds-to-parents (absorbs soft school-exit-funds),
 #              drugs-low-income (refines medicare-drugs), death-tax(=),
 #              socialsecurity-preserve(=)
 #     medium   patients-bill-rights(=legacy), medicare-choices ("choices like
 #              federal employees"), relief-all-taxpayers ("everybody"),
-#              enforce-gun-laws (refines gun-enforcement), reform-medicare(=),
+#              enforce-gun-laws (absorbs soft gun-enforcement), reform-medicare(=),
 #              reform-socialsecurity(=), medicare-drugs(=)
 #     low      bring-parties-together, praise-school-success, stand-by-israel,
 #              not-grow-government, military-mission, appoint-servants,
@@ -180,8 +180,8 @@ rows:
 #     low      choices-for-all, remind-love-children, reach-arab-nations,
 #              military-equipment, keep-peace, guns-from-prohibited,
 #              farmers-feed-world, talk-to-hollywood, clear-ratings,
-#              worker-ownership, no-child-left-behind; school-exit-funds(=),
-#              school-accountability(=), local-control(=), gun-enforcement(=)
+#              worker-ownership, no-child-left-behind; school-accountability(=),
+#              local-control(=)
 #
 # The legacy promises.yaml cites 15 debate refs. Under the protocol: ¶30.19
 # ($2,000 health credit, "we need a") and ¶117.13 (after-school money for

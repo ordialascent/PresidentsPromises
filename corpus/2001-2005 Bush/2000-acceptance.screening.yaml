@@ -32,8 +32,8 @@ rows:
     promises: [bush-2000-medicare-solvency, bush-2000-medicare-drugs]
   - ref: "¶43.3"
     decision: include
-    promises: [bush-2000-fix-socialsecurity]
-    note: Ambition ("I intend to"); same object as bush-2000-reform-socialsecurity.
+    promises: [bush-2000-reform-socialsecurity]
+    note: Soft wording ("I intend to") of the firm promise bush-2000-reform-socialsecurity; merged as a restatement (§3).
   - ref: "¶44.1-44.2"
     decision: include
     added: true
@@ -42,7 +42,7 @@ rows:
   - { ref: "¶51.1", decision: include, promises: [bush-2000-end-low-expectations] }
   - { ref: "¶52.1", decision: include, added: true, promises: [bush-2000-local-control] }
   - { ref: "¶53.1", decision: include, added: true, promises: [bush-2000-school-accountability] }
-  - { ref: "¶53.3", decision: include, added: true, promises: [bush-2000-school-exit-funds] }
+  - { ref: "¶53.3", decision: include, added: true, promises: [bush-2000-school-funds-to-parents] }
   - { ref: "¶54.1", decision: include, added: true, promises: [bush-2000-head-start] }
   - { ref: "¶58.1", decision: include, promises: [bush-2000-tax-fairness] }
   - { ref: "¶58.2", decision: describe, note: Lead-in to the three principles in ¶58.3-60.1; no object of its own. }
@@ -73,7 +73,7 @@ rows:
     promises: [bush-2000-charitable-incentives, bush-2000-after-school, bush-2000-mentoring]
   - { ref: "¶99.1", decision: include, promises: [bush-2000-moral-courage] }
   - { ref: "¶100.1", decision: include, promises: [bush-2000-warn-drugs-bigotry] }
-  - { ref: "¶102.1", decision: include, promises: [bush-2000-gun-enforcement] }
+  - { ref: "¶102.1", decision: include, promises: [bush-2000-enforce-gun-laws] }
   - { ref: "¶103.1", decision: include, promises: [bush-2000-teach-values] }
   - { ref: "¶103.2", decision: include, promises: [bush-2000-culture-of-life] }
   - ref: "¶104.2"
