@@ -25,6 +25,7 @@ rows:
   - { ref: "¶76.3", decision: include, promises: [clinton-1992-hundred-days-programs], note: "\"them\" are the issues of ¶76.1." }
   - { ref: "¶91.2", decision: describe, note: "About the question." }
   - { ref: "¶91.3", decision: describe, note: "Comment on carmakers; no commitment." }
+  - { ref: "¶92.4", decision: include, promises: [clinton-1992-control-health-costs], note: "Soft restatement, merged into the firm promise (§3)." }
   - { ref: "¶92.7", decision: include, promises: [clinton-1992-industrial-strategy] }
   - { ref: "¶93.4", decision: include, promises: [clinton-1992-industrial-strategy], note: "\"one of the things\" is the missing government partnership of ¶93.2." }
   - { ref: "¶104.4", decision: include, promises: [clinton-1992-fuel-efficiency] }
@@ -56,6 +57,7 @@ rows:
   - { ref: "¶156.3", decision: include, promises: [clinton-1992-lawyers-loophole] }
   - { ref: "¶156.4", decision: include, promises: [clinton-1992-foreign-lobbying-ban] }
   - { ref: "¶157.2", decision: describe, note: "Prediction." }
+  - { ref: "¶157.3", decision: include, promises: [clinton-1992-industrial-strategy] }
   - { ref: "¶158.1", decision: include, promises: [clinton-1992-more-trade] }
   - { ref: "¶197.3", decision: attack, note: "What Bush should have said." }
   - { ref: "¶207.5", decision: include, promises: [clinton-1992-town-halls] }
@@ -70,6 +72,7 @@ rows:
     added: true
     promises: [clinton-1992-banks-pay-for-failures]
   - { ref: "¶282.1", decision: include, promises: [clinton-1992-cut-congress-spending] }
+  - { ref: "¶284.1", decision: include, promises: [clinton-1992-revitalize-economy], note: "Soft restatement, merged into the firm promise (§3)." }
   - { ref: "¶294.2", decision: describe, note: "Present-tense description of the plan (\"My plan says that we want …\")." }
   - { ref: "¶295.1", decision: include, promises: [clinton-1992-no-middle-class-tax] }
   - ref: "¶295.2"

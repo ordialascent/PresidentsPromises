@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import {
   parseSource,
+  TRIGGERS,
   quoteFits,
   resolveRef,
   triggerOf,
@@ -141,6 +142,13 @@ describe('trigger lexicon', () => {
     expect(triggerOf('But I want a diverse administration.')).toBe('I want');
     expect(triggerOf('There ought to be filters in public libraries.')).toBe('There ought to be');
     expect(triggerOf('I support a bill of rights.')).toBeNull();
+  });
+
+  it('matches spoken obligations ("we\'ve got to", "we shouldn\'t") as soft', () => {
+    expect(triggerOf('We’ve got to fix our health care system.')).toBe("We've got to");
+    expect(triggerOf('We have got to go beyond the politics.')).toBe('We have got to');
+    expect(triggerOf('We shouldn’t be using food.')).toBe("We shouldn't");
+    expect(TRIGGERS.soft).toEqual(expect.arrayContaining(["we've got to", "we shouldn't"]));
   });
 });
 

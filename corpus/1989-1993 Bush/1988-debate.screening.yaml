@@ -39,6 +39,7 @@ rows:
   - { ref: "¶55.2", decision: attack, note: "Paraphrase of the opponent." }
   - { ref: "¶55.4", decision: past }
   - { ref: "¶60.11", decision: describe, note: "Credit to President Reagan." }
+  - { ref: "¶69.9", decision: past, note: "Anecdote from his convention." }
   - { ref: "¶87.8", decision: describe, note: "Defense budget choices in general; no commitment." }
   - { ref: "¶100.6", decision: include, promises: [bush-1988-restrain-spending] }
   - { ref: "¶106.7", decision: include, promises: [bush-1988-no-socialsecurity-changes] }

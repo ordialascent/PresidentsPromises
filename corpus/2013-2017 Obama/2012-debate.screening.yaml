@@ -22,6 +22,7 @@ rows:
   - ref: "¶34.4"
     decision: attack
     note: "Romney's position."
+  - { ref: "¶35.1", decision: attack, note: "His opponent's position on the Russia treaty." }
   - ref: "¶35.2"
     decision: attack
     note: "Romney's position."
@@ -63,6 +64,8 @@ rows:
   - ref: "¶136.3"
     decision: describe
     note: "Summary (\"the kind of leadership that we need to show\")."
+  - { ref: "¶137.1", decision: include, promises: [obama-2012-reduce-deficit] }
+  - { ref: "¶137.3", decision: include, promises: [obama-2012-reduce-deficit] }
   - ref: "¶138.4"
     decision: attack
     note: "About Romney's strategies."
@@ -79,6 +82,7 @@ rows:
     note: "Lead-in (\"not just budgets\")."
   - { ref: "¶193.3", decision: include, promises: [obama-2012-defense-cyber-space] }
   - { ref: "¶193.4", decision: include, promises: [obama-2012-defense-cyber-space] }
+  - { ref: "¶194.1", decision: describe, note: "Rationale for deficit reduction; no separate commitment." }
   - ref: "¶205.4"
     decision: include
     added: true
@@ -101,6 +105,7 @@ rows:
     decision: attack
     note: "Romney's position."
   - { ref: "¶230.3", decision: include, promises: [obama-2012-iran-deal-terms] }
+  - { ref: "¶232.4", decision: include, promises: [obama-2012-iran-pressure], note: "Soft restatement, merged into the firm promise (§3)." }
   - { ref: "¶234.1", decision: include, promises: [obama-2012-iran-pressure] }
   - { ref: "¶235.2", decision: include, promises: [obama-2012-iran-no-endless-talks] }
   - ref: "¶237.1"
@@ -120,6 +125,7 @@ rows:
   - ref: "¶269.3"
     decision: attack
     note: "Romney's position."
+  - { ref: "¶270.2", decision: attack, note: "His opponent's 2008 position." }
   - ref: "¶270.3"
     decision: attack
     note: "Romney's position."
@@ -132,6 +138,7 @@ rows:
   - ref: "¶281.1"
     decision: describe
     note: "Aside (\"We'll agree on that\")."
+  - { ref: "¶292.2", decision: include, promises: [obama-2012-afghanistan-end], note: "Soft restatement, merged into the firm promise (§3)." }
   - { ref: "¶311.1", decision: include, promises: [obama-2012-shrink-terror-networks] }
   - { ref: "¶314.2", decision: include, promises: [obama-2012-vigilance] }
   - ref: "¶314.4"
@@ -165,6 +172,7 @@ rows:
     decision: include
     promises: [obama-2012-strongest-military, obama-2012-keep-faith-troops, obama-2012-go-after-enemies]
     note: "Three objects; split."
+  - { ref: "¶380.2", decision: include, promises: [obama-2012-war-savings-infrastructure, obama-2012-serve-veterans], note: "Soft restatement, merged into the firm promise (§3)." }
   - { ref: "¶381.2", decision: include, promises: [obama-2012-listen-fight-work] }
 
 #   61 rows: 34 include (6 of them added), 27 excluded (attack 10, describe 16, past 1)
