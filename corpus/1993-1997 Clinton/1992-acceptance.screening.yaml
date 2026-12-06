@@ -32,6 +32,7 @@ rows:
     promises: [clinton-1992-child-support]
     note: "Addressed to absent fathers, but \"we will force you\" is a commitment of the government he will lead."
   - { ref: "¶36.1", decision: describe, note: "Introduces an address to children." }
+  - { ref: "¶43.5", decision: include, promises: [clinton-1992-streamline-government], note: "\"A government that works for them\"; Soft restatement, merged into the firm promise (§3)." }
   - ref: "¶45.2"
     decision: include
     promises: [clinton-1992-use-power-to-help]
@@ -72,6 +73,7 @@ rows:
     promises: [clinton-1992-protect-privacy]
     note: "\"I hope …\" frames the whole sentence; an ambition."
   - { ref: "¶71.1", decision: include, promises: [clinton-1992-put-people-first] }
+  - { ref: "¶71.3", decision: include, promises: [clinton-1992-streamline-government], note: "Soft restatement, merged into the firm promise (§3)." }
   - { ref: "¶71.4", decision: describe, note: "Prediction (\"we'll continue to pour billions … down the drain\")." }
   - ref: "¶73.2"
     decision: include

@@ -230,6 +230,9 @@ promises:
     - in: debate
       ref: ¶332.6-332.7
       quote: "control health care costs"
+    - in: debate
+      ref: ¶92.4
+      quote: "We've got to control the health care costs for those people."
     restatement: "Take on insurers and bureaucracies to control health costs."
     group: clinton-1992-health-care
     type: outcome
@@ -295,6 +298,12 @@ promises:
     - in: acceptance
       ref: ¶73.2
       quote: "if we want to use government to help people, we have got to make it work again."
+    - in: acceptance
+      ref: ¶43.5
+      quote: "We have got to go beyond the brain-dead politics in Washington and give our people the kind of government they deserve, a government that works for them."
+    - in: acceptance
+      ref: ¶71.3
+      quote: "we've got to change the way government does business, fundamentally."
     restatement: "Streamline the federal government and change the way it works."
     group: clinton-1992-government-and-police
     type: action
@@ -621,6 +630,9 @@ promises:
     - in: debate
       ref: ¶93.4
       quote: "That's one of the things I want to change."
+    - in: debate
+      ref: ¶157.3
+      quote: "the real thing we've got to have is a competitive economic strategy."
     restatement: "Have a national strategy to build the economic and industrial base."
     type: action
     theme: economy
@@ -995,6 +1007,9 @@ promises:
     - in: debate
       ref: ¶332.6-332.7
       quote: "and revitalize the private economy. That is my commitment to you."
+    - in: debate
+      ref: ¶284.1
+      quote: "We've got to get this country growing again and this economy strong again"
     restatement: "Revitalize the private economy."
     type: outcome
     theme: economy

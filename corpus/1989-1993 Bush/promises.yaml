@@ -753,6 +753,9 @@ promises:
     - in: acceptance
       ref: ¶77.1
       quote: "And I hope to stand for a new harmony, a greater tolerance."
+    - in: acceptance
+      ref: ¶77.3
+      quote: "we've got to leave that tired old baggage of bigotry behind"
     restatement: "Stand for harmony and tolerance among the races."
     type: ongoing
     theme: rights

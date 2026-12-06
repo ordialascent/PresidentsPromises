@@ -57,6 +57,7 @@ rows:
     decision: include
     promises: [biden-2020-encourage-masks, biden-2020-small-business-aid]
     note: "Soft. Two objects; split."
+  - { ref: "¶63.6", decision: describe, note: "Quotes a brokers' memo." }
   - ref: "¶70.5"
     decision: describe
     note: "Aside (\"I won't even get into the last one\")."

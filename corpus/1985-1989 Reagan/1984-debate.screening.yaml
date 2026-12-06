@@ -50,5 +50,6 @@ rows:
   - { ref: "¶204.2", decision: past, note: "Recalls his speech to the British Parliament." }
   - { ref: "¶235.1", decision: include, promises: [reagan-1984-reduce-nuclear, reagan-1984-eliminate-nuclear] }
   - { ref: "¶236.2", decision: describe, note: "Rhetorical question to voters." }
+  - { ref: "¶237.1", decision: describe, note: "Rhetoric (\"dwelling on the past\"); no object." }
   - { ref: "¶237.2", decision: describe, note: "Frames the election." }
   - { ref: "¶241.1", decision: include, promises: [reagan-1984-unfinished-agenda] }

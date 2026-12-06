@@ -567,6 +567,9 @@ promises:
     - in: debate
       ref: ¶240.1
       quote: "make sure that we finally get serious about energy independence"
+    - in: debate
+      ref: ¶34.3
+      quote: "We've got to fix our energy policy that's giving our wealth away."
     restatement: "Get serious about energy independence."
     type: outcome
     theme: energy
@@ -863,6 +866,9 @@ promises:
     - in: acceptance
       ref: ¶49.1
       quote: "Now is the time to finally meet our moral obligation to provide every child a world-class education, because it will take nothing less to compete in the global economy."
+    - in: debate
+      ref: ¶34.4
+      quote: "we've got to invest in our education system for every young person to be able to learn."
     restatement: "Provide every child a world-class education."
     type: outcome
     theme: education
@@ -1345,6 +1351,9 @@ promises:
     - in: debate
       ref: ¶381.1
       quote: "Now I would not provide a litmus test."
+    - in: debate
+      ref: ¶379.1
+      quote: "we shouldn't apply a strict litmus test"
     restatement: "No litmus test for Supreme Court nominees."
     type: ongoing
     theme: crime-justice
@@ -1861,6 +1870,123 @@ promises:
     restatement: "Stand for human rights and protect organising workers (Colombia trade)."
     type: ongoing
     theme: trade
+    deadline:
+      stated: null
+      applied: 2013-01-20
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: clear
+    links: []
+
+  - id: obama-2008-help-homeowners
+    kind: ambition
+    sources:
+    - in: debate
+      ref: ¶32.1
+      quote: "we've got to help homeowners."
+    restatement: "Help homeowners."
+    type: outcome
+    theme: economy
+    deadline:
+      stated: null
+      applied: 2013-01-20
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: clear
+    links: []
+
+  - id: obama-2008-faster-rescue
+    kind: ambition
+    sources:
+    - in: debate
+      ref: ¶33.3
+      quote: "we've got to get the financial package working much quicker than it has been working."
+    restatement: "Get the financial rescue package working much faster."
+    type: action
+    theme: economy
+    deadline:
+      stated: null
+      applied: 2013-01-20
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: probable
+      note: "Spoken before he took office, while the outgoing administration ran the package; \"we\" may mean the government at large."
+    links: []
+
+  - id: obama-2008-fix-health-care
+    kind: ambition
+    sources:
+    - in: debate
+      ref: ¶34.4
+      quote: "We've got to fix our health care system"
+    restatement: "Fix the health care system."
+    type: outcome
+    theme: health
+    deadline:
+      stated: null
+      applied: 2013-01-20
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: clear
+    links: []
+
+  - id: obama-2008-trade-advocate
+    kind: ambition
+    sources:
+    - in: debate
+      ref: ¶288.5
+      quote: "We've got to have a president who is going to be advocating on behalf of American businesses and American workers"
+    - in: debate
+      ref: ¶298.1
+      quote: "we've got to have a president who understands the benefits of free trade but also is going to enforce unfair trade agreements and is going to stand up to other countries."
+    restatement: "As president, advocate for American businesses and workers in trade, enforce trade agreements and stand up to other countries."
+    type: ongoing
+    theme: trade
+    deadline:
+      stated: null
+      applied: 2013-01-20
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: probable
+      note: "¶298.1 says \"enforce unfair trade agreements\"; read as enforcing trade agreements against unfair practice."
+    links: []
+
+  - id: obama-2008-prevention-funding
+    kind: ambition
+    sources:
+    - in: debate
+      ref: ¶316.2
+      quote: "We've got to put more money into preventive care."
+    restatement: "Put more money into preventive care."
+    type: action
+    theme: health
+    deadline:
+      stated: null
+      applied: 2013-01-20
+    verifiability:
+      level: medium
+      object: "federal funding for preventive care"
+      record: "enacted appropriations and health legislation (Congress.gov); HHS budget"
+      criterion: "federal funding dedicated to preventive care rises during the term"
+      ambiguity: "Which spending counts as preventive care is not stated; dedicated federal prevention funding is the reading."
+    uncertainty:
+      extraction: clear
+    links: []
+
+  - id: obama-2008-education-right
+    kind: ambition
+    sources:
+    - in: debate
+      ref: ¶418.1
+      quote: "So we've got to get our education system right."
+    restatement: "Get the education system right."
+    type: outcome
+    theme: education
     deadline:
       stated: null
       applied: 2013-01-20

@@ -8,9 +8,13 @@ protocol: 1
 rows:
   - { ref: "¶27.1", decision: ceremony }
   - { ref: "¶30.2", decision: include, promises: [obama-2008-end-offshoring-tax-breaks, obama-2008-tax-credit-us-jobs] }
+  - { ref: "¶32.1", decision: include, promises: [obama-2008-help-homeowners] }
+  - { ref: "¶33.3", decision: include, promises: [obama-2008-faster-rescue] }
   - ref: "¶34.1"
     decision: describe
     note: "Lead-in (\"Last point I want to make\")."
+  - { ref: "¶34.3", decision: include, promises: [obama-2008-energy-independence] }
+  - { ref: "¶34.4", decision: include, promises: [obama-2008-fix-health-care, obama-2008-world-class-education] }
   - ref: "¶43.4"
     decision: describe
     note: "Contrasts both candidates' tax plans."
@@ -31,6 +35,7 @@ rows:
     decision: describe
     note: "Lead-in."
   - { ref: "¶57.2", decision: include, promises: [obama-2008-tax-cut-95] }
+  - { ref: "¶61.3", decision: describe, note: "Justifies taxes in general; no commitment." }
   - { ref: "¶75.1", decision: include, promises: [obama-2008-tarp-repaid] }
   - ref: "¶76.1"
     decision: describe
@@ -54,6 +59,7 @@ rows:
   - ref: "¶119.1"
     decision: attack
     note: "The last eight years' policies."
+  - { ref: "¶120.1", decision: describe, note: "\"Take this in a new direction\"; no object." }
   - ref: "¶140.2"
     decision: describe
     note: "\"Move in a new direction\"; no object."
@@ -85,16 +91,20 @@ rows:
     note: "Soft restatement about the auto industry falling behind."
   - { ref: "¶287.1", decision: include, promises: [obama-2008-nafta-labor-environment] }
   - { ref: "¶287.2", decision: include, promises: [obama-2008-china-currency] }
+  - { ref: "¶288.5", decision: include, promises: [obama-2008-trade-advocate] }
   - { ref: "¶297.1", decision: include, promises: [obama-2008-colombia-labor] }
+  - { ref: "¶298.1", decision: include, promises: [obama-2008-trade-advocate] }
   - ref: "¶299.1"
     decision: describe
     note: "Lead-in."
+  - { ref: "¶308.1", decision: describe, note: "Lead-in; the plan's commitments follow (¶312-316)." }
   - { ref: "¶312.1", decision: include, promises: [obama-2008-lower-premiums] }
   - { ref: "¶313.1", decision: include, promises: [obama-2008-congress-style-coverage] }
   - { ref: "¶314.1", decision: include, promises: [obama-2008-preexisting-conditions] }
   - { ref: "¶314.2", decision: include, promises: [obama-2008-drug-price-negotiation] }
   - { ref: "¶315.1", decision: include, promises: [obama-2008-health-it] }
   - { ref: "¶316.1", decision: include, promises: [obama-2008-chronic-illness] }
+  - { ref: "¶316.2", decision: include, promises: [obama-2008-prevention-funding] }
   - ref: "¶317.1"
     decision: describe
     note: "Prediction of the plan's costs and savings."
@@ -103,6 +113,7 @@ rows:
     note: "Present-tense design of his plan (\"I exempt small businesses\"), §1."
   - { ref: "¶341.3", decision: include, promises: [obama-2008-small-biz-health-credit] }
   - { ref: "¶365.1", decision: include, promises: [obama-2008-lower-premiums] }
+  - { ref: "¶379.1", decision: include, promises: [obama-2008-no-litmus-test], note: "Soft restatement, merged into the firm promise (§3)." }
   - ref: "¶381.1"
     decision: include
     added: true
@@ -118,6 +129,7 @@ rows:
     note: "Lead-in."
   - { ref: "¶403.1", decision: include, promises: [obama-2008-reduce-unintended-pregnancies] }
   - { ref: "¶405.1", decision: include, promises: [obama-2008-reduce-unintended-pregnancies] }
+  - { ref: "¶418.1", decision: include, promises: [obama-2008-education-right] }
   - { ref: "¶419.1-419.2", decision: include, promises: [obama-2008-early-childhood] }
   - { ref: "¶438.1", decision: include, promises: [obama-2008-early-childhood, obama-2008-teacher-pay-support] }
   - { ref: "¶440.1", decision: include, promises: [obama-2008-remove-bad-teachers] }

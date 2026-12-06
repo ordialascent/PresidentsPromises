@@ -681,6 +681,9 @@ promises:
     - in: acceptance
       ref: ¶41.3
       quote: "Well, I have, and I will."
+    - in: debate
+      ref: ¶292.2
+      quote: "we've got to make sure that we and our coalition partners are pulling out responsibly"
     restatement: "End the war in Afghanistan in 2014."
     type: outcome
     theme: defense
@@ -731,6 +734,9 @@ promises:
     - in: acceptance
       ref: ¶36.6
       quote: "When you take off the uniform, we will serve you as well as you've served us"
+    - in: debate
+      ref: ¶380.2
+      quote: "especially caring for our veterans who sacrificed so much for our freedom."
     restatement: "Serve veterans as well as they served, with jobs, housing and care."
     type: ongoing
     theme: veterans
@@ -770,6 +776,9 @@ promises:
     - in: acceptance
       ref: ¶42.1
       quote: "put more people back to work rebuilding roads and bridges and schools and runways"
+    - in: debate
+      ref: ¶380.2
+      quote: "we've got to do some nation-building here at home rebuilding our roads, our bridges"
     restatement: "Use war savings to put people to work rebuilding roads, bridges, schools and runways."
     group: obama-2012-war-savings
     type: action
@@ -954,6 +963,12 @@ promises:
     - in: debate
       ref: ¶379.2
       quote: "Yes, I want to reduce our deficit by cutting spending that we don't need, but also by asking the wealthy to do a little bit more"
+    - in: debate
+      ref: ¶137.1
+      quote: "we've got to make sure that we reduce our deficit."
+    - in: debate
+      ref: ¶137.3
+      quote: "We've got to do it in a responsible way by cutting out spending we don't need, but also by asking the wealthiest to pay a little bit more."
     restatement: "Reduce the deficit, by cutting unneeded spending and asking the wealthy to pay more."
     group: obama-2012-deficit
     type: outcome
@@ -1677,6 +1692,9 @@ promises:
     - in: debate
       ref: ¶247.3-247.4
       quote: "And we are going to continue to keep the pressure on"
+    - in: debate
+      ref: ¶232.4
+      quote: "And we've got to maintain that pressure."
     restatement: "Keep sanctions pressure on Iran until there is clear evidence it has given up its nuclear programme."
     group: obama-2012-iran
     type: ongoing

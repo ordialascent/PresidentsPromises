@@ -5274,7 +5274,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
       "include": 33,
       "others": 0,
       "past": 1,
-      "describe": 19,
+      "describe": 20,
       "conditional": 0,
       "attack": 1,
       "ceremony": 1
@@ -7139,10 +7139,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
     "speechYear": 1988,
     "label": "H. W. Bush 1988",
     "screening": {
-      "include": 84,
+      "include": 85,
       "others": 4,
-      "past": 1,
-      "describe": 25,
+      "past": 2,
+      "describe": 26,
       "conditional": 0,
       "attack": 5,
       "ceremony": 1
@@ -10473,6 +10473,26 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               0,
               59
             ]
+          },
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "George H. W. Bush",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in New Orleans",
+              "year": 1988,
+              "date": "1988-08-18",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-new",
+              "label": "1988 acceptance speech"
+            },
+            "ref": "¶77.3",
+            "quote": "we've got to leave that tired old baggage of bigotry behind",
+            "context": "And we're on a journey into a new century, and we've got to leave that tired old baggage of bigotry behind.",
+            "mark": [
+              47,
+              106
+            ]
           }
         ],
         "protocol": {
@@ -11214,7 +11234,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
     "speechYear": 1992,
     "label": "Clinton 1992",
     "screening": {
-      "include": 60,
+      "include": 65,
       "others": 2,
       "past": 1,
       "describe": 35,
@@ -11739,6 +11759,26 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               44,
               69
             ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "William J. Clinton",
+              "event": "Presidential Debate in East Lansing, Michigan",
+              "year": 1992,
+              "date": "1992-10-19",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-east-lansing-michigan",
+              "label": "1992 debate"
+            },
+            "ref": "¶92.4",
+            "quote": "We've got to control the health care costs for those people.",
+            "context": "We've got to control the health care costs for those people.",
+            "mark": [
+              0,
+              60
+            ]
           }
         ],
         "protocol": {
@@ -12013,6 +12053,46 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             "mark": [
               60,
               139
+            ]
+          },
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "William J. Clinton",
+              "event": "Address Accepting the Presidential Nomination at the Democratic National Convention in New York",
+              "year": 1992,
+              "date": "1992-07-16",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-democratic-national-convention-new-york",
+              "label": "1992 acceptance speech"
+            },
+            "ref": "¶43.5",
+            "quote": "We have got to go beyond the brain-dead politics in Washington and give our people the kind of government they deserve, a government that works for them.",
+            "context": "We have got to go beyond the brain-dead politics in Washington and give our people the kind of government they deserve, a government that works for them.",
+            "mark": [
+              0,
+              153
+            ]
+          },
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "William J. Clinton",
+              "event": "Address Accepting the Presidential Nomination at the Democratic National Convention in New York",
+              "year": 1992,
+              "date": "1992-07-16",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-democratic-national-convention-new-york",
+              "label": "1992 acceptance speech"
+            },
+            "ref": "¶71.3",
+            "quote": "we've got to change the way government does business, fundamentally.",
+            "context": "To turn our rhetoric into reality we've got to change the way government does business, fundamentally.",
+            "mark": [
+              34,
+              102
             ]
           }
         ],
@@ -13685,6 +13765,26 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               159,
               224
             ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "William J. Clinton",
+              "event": "Presidential Debate in East Lansing, Michigan",
+              "year": 1992,
+              "date": "1992-10-19",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-east-lansing-michigan",
+              "label": "1992 debate"
+            },
+            "ref": "¶284.1",
+            "quote": "We've got to get this country growing again and this economy strong again",
+            "context": "We've got to get this country growing again and this economy strong again, or we can't bring down the deficit.",
+            "mark": [
+              0,
+              73
+            ]
           }
         ],
         "protocol": {
@@ -14056,6 +14156,26 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             "mark": [
               0,
               42
+            ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "William J. Clinton",
+              "event": "Presidential Debate in East Lansing, Michigan",
+              "year": 1992,
+              "date": "1992-10-19",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-east-lansing-michigan",
+              "label": "1992 debate"
+            },
+            "ref": "¶157.3",
+            "quote": "the real thing we've got to have is a competitive economic strategy.",
+            "context": "But the real thing we've got to have is a competitive economic strategy.",
+            "mark": [
+              4,
+              72
             ]
           }
         ],
@@ -19793,7 +19913,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
     "speechYear": 2000,
     "label": "W. Bush 2000",
     "screening": {
-      "include": 133,
+      "include": 134,
       "others": 2,
       "past": 0,
       "describe": 16,
@@ -26235,6 +26355,26 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               0,
               72
             ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "George W. Bush",
+              "event": "Presidential Debate in St. Louis",
+              "year": 2000,
+              "date": "2000-10-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-st-louis-0",
+              "label": "2000 debate"
+            },
+            "ref": "¶107.7",
+            "quote": "We shouldn't be using food.",
+            "context": "We shouldn't be using food.",
+            "mark": [
+              0,
+              27
+            ]
           }
         ],
         "protocol": {
@@ -26691,10 +26831,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
     "speechYear": 2004,
     "label": "W. Bush 2004",
     "screening": {
-      "include": 81,
+      "include": 86,
       "others": 0,
       "past": 1,
-      "describe": 17,
+      "describe": 18,
       "conditional": 0,
       "attack": 3,
       "ceremony": 3
@@ -28271,6 +28411,46 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             "mark": [
               0,
               146
+            ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "George W. Bush",
+              "event": "Presidential Debate in Tempe, Arizona",
+              "year": 2004,
+              "date": "2004-10-13",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-tempe-arizona",
+              "label": "2004 debate"
+            },
+            "ref": "¶185.4",
+            "quote": "Absolutely, we've got to make sure they get educated.",
+            "context": "Absolutely, we've got to make sure they get educated.",
+            "mark": [
+              0,
+              53
+            ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "George W. Bush",
+              "event": "Presidential Debate in Tempe, Arizona",
+              "year": 2004,
+              "date": "2004-10-13",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-tempe-arizona",
+              "label": "2004 debate"
+            },
+            "ref": "¶185.6",
+            "quote": "Absolutely, we've got to make sure they get educated.",
+            "context": "Absolutely, we've got to make sure they get educated.",
+            "mark": [
+              0,
+              53
             ]
           }
         ],
@@ -30365,6 +30545,26 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               0,
               65
             ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "George W. Bush",
+              "event": "Presidential Debate in Tempe, Arizona",
+              "year": 2004,
+              "date": "2004-10-13",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-tempe-arizona",
+              "label": "2004 debate"
+            },
+            "ref": "¶241.5",
+            "quote": "We're just in a period, and we've got to work to bring it out.",
+            "context": "We're just in a period, and we've got to work to bring it out.",
+            "mark": [
+              0,
+              62
+            ]
           }
         ],
         "protocol": {
@@ -31819,6 +32019,26 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               0,
               95
             ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "George W. Bush",
+              "event": "Presidential Debate in Tempe, Arizona",
+              "year": 2004,
+              "date": "2004-10-13",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-tempe-arizona",
+              "label": "2004 debate"
+            },
+            "ref": "¶97.3",
+            "quote": "we've got to introduce high technology into health care.",
+            "context": "And so we've got to introduce high technology into health care.",
+            "mark": [
+              7,
+              63
+            ]
           }
         ],
         "protocol": {
@@ -32092,6 +32312,56 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           "links": []
         },
         "verdict": null
+      },
+      {
+        "id": "bush-2004-education-right",
+        "kind": "ambition",
+        "theme": "education",
+        "restatement": "Get the education system right, so people have jobs in the 21st century.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "George W. Bush",
+              "event": "Presidential Debate in Tempe, Arizona",
+              "year": 2004,
+              "date": "2004-10-13",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-tempe-arizona",
+              "label": "2004 debate"
+            },
+            "ref": "¶171.3",
+            "quote": "we've got to get it right in the education system.",
+            "context": "In order to make sure people have jobs for the 21st century, we've got to get it right in the education system.",
+            "mark": [
+              61,
+              111
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "outcome",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "2009-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
       }
     ]
   },
@@ -32105,10 +32375,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
     "speechYear": 2008,
     "label": "Obama 2008",
     "screening": {
-      "include": 92,
+      "include": 101,
       "others": 3,
       "past": 2,
-      "describe": 30,
+      "describe": 33,
       "conditional": 0,
       "attack": 4,
       "ceremony": 2
@@ -35438,6 +35708,26 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               0,
               38
             ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Barack Obama",
+              "event": "Presidential Debate at Hofstra University in Hempstead, New York",
+              "year": 2008,
+              "date": "2008-10-15",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-hofstra-university-hempstead-new-york",
+              "label": "2008 debate"
+            },
+            "ref": "¶379.1",
+            "quote": "we shouldn't apply a strict litmus test",
+            "context": "Well, I think it's true that we shouldn't apply a strict litmus test and the most important thing in any judge is their capacity to provide fairness and justice to the American people.",
+            "mark": [
+              29,
+              68
+            ]
           }
         ],
         "protocol": {
@@ -36629,6 +36919,26 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               321,
               384
             ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Barack Obama",
+              "event": "Presidential Debate at Hofstra University in Hempstead, New York",
+              "year": 2008,
+              "date": "2008-10-15",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-hofstra-university-hempstead-new-york",
+              "label": "2008 debate"
+            },
+            "ref": "¶34.3",
+            "quote": "We've got to fix our energy policy that's giving our wealth away.",
+            "context": "We've got to fix our energy policy that's giving our wealth away.",
+            "mark": [
+              0,
+              65
+            ]
           }
         ],
         "protocol": {
@@ -36988,6 +37298,26 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             "mark": [
               0,
               168
+            ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Barack Obama",
+              "event": "Presidential Debate at Hofstra University in Hempstead, New York",
+              "year": 2008,
+              "date": "2008-10-15",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-hofstra-university-hempstead-new-york",
+              "label": "2008 debate"
+            },
+            "ref": "¶34.4",
+            "quote": "we've got to invest in our education system for every young person to be able to learn.",
+            "context": "We've got to fix our health care system and we've got to invest in our education system for every young person to be able to learn.",
+            "mark": [
+              44,
+              131
             ]
           }
         ],
@@ -37852,6 +38182,326 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           "links": []
         },
         "verdict": null
+      },
+      {
+        "id": "obama-2008-help-homeowners",
+        "kind": "ambition",
+        "theme": "economy",
+        "restatement": "Help homeowners.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Barack Obama",
+              "event": "Presidential Debate at Hofstra University in Hempstead, New York",
+              "year": 2008,
+              "date": "2008-10-15",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-hofstra-university-hempstead-new-york",
+              "label": "2008 debate"
+            },
+            "ref": "¶32.1",
+            "quote": "we've got to help homeowners.",
+            "context": "Now Sen. McCain and I agree with your idea that we've got to help homeowners.",
+            "mark": [
+              48,
+              77
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "outcome",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "2013-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "obama-2008-faster-rescue",
+        "kind": "ambition",
+        "theme": "economy",
+        "restatement": "Get the financial rescue package working much faster.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Barack Obama",
+              "event": "Presidential Debate at Hofstra University in Hempstead, New York",
+              "year": 2008,
+              "date": "2008-10-15",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-hofstra-university-hempstead-new-york",
+              "label": "2008 debate"
+            },
+            "ref": "¶33.3",
+            "quote": "we've got to get the financial package working much quicker than it has been working.",
+            "context": "And we've got to get the financial package working much quicker than it has been working.",
+            "mark": [
+              4,
+              89
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "2013-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "Spoken before he took office, while the outgoing administration ran the package; \"we\" may mean the government at large."
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "obama-2008-fix-health-care",
+        "kind": "ambition",
+        "theme": "health",
+        "restatement": "Fix the health care system.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Barack Obama",
+              "event": "Presidential Debate at Hofstra University in Hempstead, New York",
+              "year": 2008,
+              "date": "2008-10-15",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-hofstra-university-hempstead-new-york",
+              "label": "2008 debate"
+            },
+            "ref": "¶34.4",
+            "quote": "We've got to fix our health care system",
+            "context": "We've got to fix our health care system and we've got to invest in our education system for every young person to be able to learn.",
+            "mark": [
+              0,
+              39
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "outcome",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "2013-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "obama-2008-trade-advocate",
+        "kind": "ambition",
+        "theme": "trade",
+        "restatement": "As president, advocate for American businesses and workers in trade, enforce trade agreements and stand up to other countries.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Barack Obama",
+              "event": "Presidential Debate at Hofstra University in Hempstead, New York",
+              "year": 2008,
+              "date": "2008-10-15",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-hofstra-university-hempstead-new-york",
+              "label": "2008 debate"
+            },
+            "ref": "¶288.5",
+            "quote": "We've got to have a president who is going to be advocating on behalf of American businesses and American workers",
+            "context": "We've got to have a president who is going to be advocating on behalf of American businesses and American workers and I make no apology for that.",
+            "mark": [
+              0,
+              113
+            ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Barack Obama",
+              "event": "Presidential Debate at Hofstra University in Hempstead, New York",
+              "year": 2008,
+              "date": "2008-10-15",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-hofstra-university-hempstead-new-york",
+              "label": "2008 debate"
+            },
+            "ref": "¶298.1",
+            "quote": "we've got to have a president who understands the benefits of free trade but also is going to enforce unfair trade agreements and is going to stand up to other countries.",
+            "context": "But I think that the important point is we've got to have a president who understands the benefits of free trade but also is going to enforce unfair trade agreements and is going to stand up to other countries.",
+            "mark": [
+              40,
+              210
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "2013-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "¶298.1 says \"enforce unfair trade agreements\"; read as enforcing trade agreements against unfair practice."
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "obama-2008-prevention-funding",
+        "kind": "ambition",
+        "theme": "health",
+        "restatement": "Put more money into preventive care.",
+        "quality": "medium",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Barack Obama",
+              "event": "Presidential Debate at Hofstra University in Hempstead, New York",
+              "year": 2008,
+              "date": "2008-10-15",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-hofstra-university-hempstead-new-york",
+              "label": "2008 debate"
+            },
+            "ref": "¶316.2",
+            "quote": "We've got to put more money into preventive care.",
+            "context": "We've got to put more money into preventive care.",
+            "mark": [
+              0,
+              49
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "2013-01-20"
+          },
+          "verifiability": {
+            "level": "medium",
+            "object": "federal funding for preventive care",
+            "record": "enacted appropriations and health legislation (Congress.gov); HHS budget",
+            "criterion": "federal funding dedicated to preventive care rises during the term",
+            "ambiguity": "Which spending counts as preventive care is not stated; dedicated federal prevention funding is the reading."
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "obama-2008-education-right",
+        "kind": "ambition",
+        "theme": "education",
+        "restatement": "Get the education system right.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Barack Obama",
+              "event": "Presidential Debate at Hofstra University in Hempstead, New York",
+              "year": 2008,
+              "date": "2008-10-15",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-hofstra-university-hempstead-new-york",
+              "label": "2008 debate"
+            },
+            "ref": "¶418.1",
+            "quote": "So we've got to get our education system right.",
+            "context": "So we've got to get our education system right.",
+            "mark": [
+              0,
+              47
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "outcome",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "2013-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
       }
     ]
   },
@@ -37865,12 +38515,12 @@ export const CORPUS_TERMS: CorpusTerm[] = [
     "speechYear": 2012,
     "label": "Obama 2012",
     "screening": {
-      "include": 79,
+      "include": 84,
       "others": 0,
       "past": 1,
-      "describe": 29,
+      "describe": 30,
       "conditional": 0,
-      "attack": 10,
+      "attack": 12,
       "ceremony": 1
     },
     "screenedAdded": 26,
@@ -38297,6 +38947,26 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               0,
               25
             ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Barack Obama",
+              "event": "Presidential Debate at Lynn University in Boca Raton, Florida",
+              "year": 2012,
+              "date": "2012-10-22",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-boca-raton-florida",
+              "label": "2012 debate"
+            },
+            "ref": "¶292.2",
+            "quote": "we've got to make sure that we and our coalition partners are pulling out responsibly",
+            "context": "We've been there a long time, and we've got to make sure that we and our coalition partners are pulling out responsibly and giving Afghans the capabilities that they need.",
+            "mark": [
+              34,
+              119
+            ]
           }
         ],
         "protocol": {
@@ -38467,6 +39137,26 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               0,
               76
             ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Barack Obama",
+              "event": "Presidential Debate at Lynn University in Boca Raton, Florida",
+              "year": 2012,
+              "date": "2012-10-22",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-boca-raton-florida",
+              "label": "2012 debate"
+            },
+            "ref": "¶380.2",
+            "quote": "especially caring for our veterans who sacrificed so much for our freedom.",
+            "context": "But after a decade of war, I think we all recognize we've got to do some nation-building here at home rebuilding our roads, our bridges, and especially caring for our veterans who sacrificed so much for our freedom.",
+            "mark": [
+              141,
+              215
+            ]
           }
         ],
         "protocol": {
@@ -38571,6 +39261,26 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             "mark": [
               183,
               264
+            ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Barack Obama",
+              "event": "Presidential Debate at Lynn University in Boca Raton, Florida",
+              "year": 2012,
+              "date": "2012-10-22",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-boca-raton-florida",
+              "label": "2012 debate"
+            },
+            "ref": "¶380.2",
+            "quote": "we've got to do some nation-building here at home rebuilding our roads, our bridges",
+            "context": "But after a decade of war, I think we all recognize we've got to do some nation-building here at home rebuilding our roads, our bridges, and especially caring for our veterans who sacrificed so much for our freedom.",
+            "mark": [
+              52,
+              135
             ]
           }
         ],
@@ -39983,6 +40693,26 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             "mark": [
               0,
               52
+            ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Barack Obama",
+              "event": "Presidential Debate at Lynn University in Boca Raton, Florida",
+              "year": 2012,
+              "date": "2012-10-22",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-boca-raton-florida",
+              "label": "2012 debate"
+            },
+            "ref": "¶232.4",
+            "quote": "And we've got to maintain that pressure.",
+            "context": "And we've got to maintain that pressure.",
+            "mark": [
+              0,
+              40
             ]
           }
         ],
@@ -42309,6 +43039,46 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             "mark": [
               0,
               128
+            ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Barack Obama",
+              "event": "Presidential Debate at Lynn University in Boca Raton, Florida",
+              "year": 2012,
+              "date": "2012-10-22",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-boca-raton-florida",
+              "label": "2012 debate"
+            },
+            "ref": "¶137.1",
+            "quote": "we've got to make sure that we reduce our deficit.",
+            "context": "And we've got to make sure that we reduce our deficit.",
+            "mark": [
+              4,
+              54
+            ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Barack Obama",
+              "event": "Presidential Debate at Lynn University in Boca Raton, Florida",
+              "year": 2012,
+              "date": "2012-10-22",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-boca-raton-florida",
+              "label": "2012 debate"
+            },
+            "ref": "¶137.3",
+            "quote": "We've got to do it in a responsible way by cutting out spending we don't need, but also by asking the wealthiest to pay a little bit more.",
+            "context": "We've got to do it in a responsible way by cutting out spending we don't need, but also by asking the wealthiest to pay a little bit more.",
+            "mark": [
+              0,
+              138
             ]
           }
         ],
@@ -50233,7 +51003,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
       "include": 86,
       "others": 4,
       "past": 5,
-      "describe": 42,
+      "describe": 43,
       "conditional": 0,
       "attack": 6,
       "ceremony": 1
@@ -63637,7 +64407,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
 export const CORPUS_PROMISE_COUNT = 673;
 
 /** Total ambitions across the corpus. */
-export const CORPUS_AMBITION_COUNT = 289;
+export const CORPUS_AMBITION_COUNT = 296;
 
 /** Total promise occurrences (utterances) across the corpus. */
-export const CORPUS_OCCURRENCE_COUNT = 955;
+export const CORPUS_OCCURRENCE_COUNT = 967;

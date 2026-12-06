@@ -625,6 +625,12 @@ promises:
     - in: acceptance
       ref: ¶30.8-30.9
       quote: 'And that is the spirit of our education reform and the commitment of our country: No dejaremos a ningun nino atras. We will leave no child behind.'
+    - in: debate
+      ref: ¶185.4
+      quote: "Absolutely, we've got to make sure they get educated."
+    - in: debate
+      ref: ¶185.6
+      quote: "Absolutely, we've got to make sure they get educated."
     restatement: Leave no child behind.
     type: outcome
     theme: education
@@ -1092,6 +1098,9 @@ promises:
     - in: debate
       ref: ¶97.6
       quote: We want there to be electronic medical records to cut down on error as well as to reduce costs.
+    - in: debate
+      ref: ¶97.3
+      quote: "we've got to introduce high technology into health care."
     restatement: Electronic medical records, to cut errors and costs.
     type: outcome
     theme: health
@@ -1421,6 +1430,9 @@ promises:
     - in: debate
       ref: ¶241.1
       quote: I'll continue in the 4 years to continue to try to work to do so.
+    - in: debate
+      ref: ¶241.5
+      quote: "We're just in a period, and we've got to work to bring it out."
     restatement: Work in good faith to heal the country's partisan divisions.
     type: ongoing
     theme: government
@@ -1777,6 +1789,24 @@ promises:
     restatement: Give Americans greater freedom from want and fear and a more prosperous, just and equal society.
     type: outcome
     theme: welfare
+    deadline:
+      stated: null
+      applied: 2009-01-20
+    verifiability:
+      level: low
+    uncertainty:
+      extraction: clear
+    links: []
+
+  - id: bush-2004-education-right
+    kind: ambition
+    sources:
+    - in: debate
+      ref: ¶171.3
+      quote: "we've got to get it right in the education system."
+    restatement: "Get the education system right, so people have jobs in the 21st century."
+    type: outcome
+    theme: education
     deadline:
       stated: null
       applied: 2009-01-20

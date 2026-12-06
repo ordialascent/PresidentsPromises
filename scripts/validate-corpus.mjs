@@ -49,6 +49,7 @@ export const TRIGGERS = {
     'I intend to', 'we intend to', 'I plan to', "I'd like to",
     'I want', 'we want', "I don't want", 'I would like', 'we ought to',
     'there needs to be', 'there ought to be', 'there has to be',
+    "we've got to", 'we have got to', "we've gotta", 'we gotta', "we shouldn't",
   ],
 };
 const escape = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');

@@ -90,6 +90,7 @@ rows:
     decision: include
     promises: [bush-2000-food-embargo]
     note: '"From this point forward" is read as the whole term.'
+  - { ref: "¶107.7", decision: include, promises: [bush-2000-food-embargo] }
   - ref: "¶107.22"
     decision: include
     promises: [bush-2000-open-markets]
@@ -148,7 +149,7 @@ rows:
   - { ref: "¶167.21", decision: include, promises: [bush-2000-honor-office] }
 
 # Result:
-#   76 rows: 67 include (11 of them added), 9 excluded (describe 8, ceremony 1)
+#   77 rows: 68 include (11 of them added), 9 excluded (describe 8, ceremony 1)
 #   include → 54 ids: 26 promises (high 8, medium 7, low 11) + 28 ambitions
 #   (high 7, medium 8, low 13). Spoken debate language is softer than the
 #   written speeches: more ambitions than promises.
