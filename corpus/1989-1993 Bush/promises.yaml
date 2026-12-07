@@ -136,6 +136,12 @@ promises:
     - in: inaugural
       ref: ¶17.6
       quote: "We need to compromise; we've had dissension."
+    - in: inaugural
+      ref: ¶17.1
+      quote: "We need a new engagement, too, between the Executive and the Congress."
+    - in: inaugural
+      ref: ¶17.7
+      quote: "We need harmony; we've had a chorus of discordant voices."
     restatement: "Compromise with Congress instead of dissension."
     type: ongoing
     theme: government
@@ -756,6 +762,9 @@ promises:
     - in: acceptance
       ref: ¶77.3
       quote: "we've got to leave that tired old baggage of bigotry behind"
+    - in: acceptance
+      ref: ¶77.2
+      quote: "I think we need a new harmony among the races in our country."
     restatement: "Stand for harmony and tolerance among the races."
     type: ongoing
     theme: rights

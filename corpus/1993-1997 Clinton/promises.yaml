@@ -304,6 +304,9 @@ promises:
     - in: acceptance
       ref: ¶71.3
       quote: "we've got to change the way government does business, fundamentally."
+    - in: acceptance
+      ref: ¶77.1
+      quote: "we need a new approach to government, a government that offers more empowerment and less entitlement."
     restatement: "Streamline the federal government and change the way it works."
     group: clinton-1992-government-and-police
     type: action
@@ -764,6 +767,9 @@ promises:
     - in: debate
       ref: ¶126.1
       quote: "I'll have a free and fair trade policy, a hard-headed realistic policy, and not get caught up in rubber-stamping everything the Bush administration did."
+    - in: debate
+      ref: ¶92.6
+      quote: "We need a tough trade policy that is fair, that insists on open markets in return for open markets."
     restatement: "Have a free, fair and hard-headed trade policy."
     type: ongoing
     theme: trade
@@ -1046,5 +1052,24 @@ promises:
     deadline: { stated: null, applied: 1997-01-20 }
     verifiability:
       level: low
+    uncertainty: { extraction: clear }
+    links: []
+
+  - id: clinton-1992-investment-incentive
+    kind: ambition
+    sources:
+    - in: debate
+      ref: ¶92.3
+      quote: "We need an investment incentive to modernize plant and equipment."
+    restatement: "An investment incentive for businesses to modernize plant and equipment."
+    type: action
+    theme: taxes
+    deadline: { stated: null, applied: 1997-01-20 }
+    verifiability:
+      level: medium
+      object: "a federal tax incentive for business investment in plant and equipment"
+      record: "enacted tax law (Congress.gov)"
+      criterion: "a new tax incentive for business investment in plant and equipment is enacted"
+      ambiguity: "\"Investment incentive\" may be a credit or faster write-offs; either counts."
     uncertainty: { extraction: clear }
     links: []

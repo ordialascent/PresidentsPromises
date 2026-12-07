@@ -28,6 +28,7 @@ rows:
     promises: [reagan-1984-unfinished-agenda]
   - { ref: "¶58.6", decision: include, promises: [reagan-1984-balanced-budget-amendment] }
   - { ref: "¶59.1", decision: include, promises: [reagan-1984-line-item-veto] }
+  - { ref: "¶60.2", decision: attack, note: "Quotes the opponent." }
   - { ref: "¶74.1", decision: include, promises: [reagan-1984-stop-tax-increases], note: "\"Them\" are the opponents committed to raising the tax burden (¶72.1)." }
   - ref: "¶80.1"
     decision: include

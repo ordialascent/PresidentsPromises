@@ -73,6 +73,7 @@ rows:
     note: "¶75.5 (\"That will be a priority with me\") makes the fragment in ¶75.4 firm."
   - { ref: "¶75.6", decision: include, promises: [bush-1988-speak-for-freedom] }
   - { ref: "¶77.1", decision: include, promises: [bush-1988-new-harmony] }
+  - { ref: "¶77.2", decision: include, promises: [bush-1988-new-harmony] }
   - { ref: "¶77.3", decision: include, promises: [bush-1988-new-harmony] }
   - { ref: "¶83.7", decision: describe, note: "Rhetorical question." }
   - { ref: "¶84.2", decision: include, promises: [bush-1988-kinder-gentler] }

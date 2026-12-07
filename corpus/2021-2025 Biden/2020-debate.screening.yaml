@@ -187,6 +187,7 @@ rows:
   - ref: "¶305.15"
     decision: describe
     note: "An outside forecast of economic growth from his plan; a forecast."
+  - { ref: "¶323.1", decision: include, promises: [biden-2020-net-zero-power] }
   - { ref: "¶323.2", decision: include, promises: [biden-2020-capture-fracking-emissions] }
   - ref: "¶333.1"
     decision: include

@@ -72,6 +72,7 @@ rows:
   - { ref: "¶215.1", decision: describe, note: "Debate conduct." }
   - { ref: "¶224.3", decision: describe, note: "About the debate." }
   - { ref: "¶248.1", decision: include, promises: [clinton-1996-accessible-elections] }
+  - { ref: "¶249.1", decision: describe, note: "Wants more televised forums; the reform it argues for is recorded from the acceptance (¶12.3)." }
   - { ref: "¶249.3", decision: describe, note: "\"I promise you\" asserts a fact; no commitment." }
   - { ref: "¶250.1", decision: describe, note: "\"Change the nature of politics\"; no object." }
   - { ref: "¶250.2", decision: describe, note: "Describes a practice he already follows." }

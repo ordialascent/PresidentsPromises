@@ -62,6 +62,9 @@ promises:
     - in: acceptance
       ref: "\u00b654.4"
       quote: "when I take the oath of office next year, I will restore law and order to our country"
+    - in: debate
+      ref: ¶508.2
+      quote: "We need law and order, but we need justice, too."
     restatement: "Restore law and order; end the crime and violence afflicting the country."
     type: outcome
     theme: crime-justice
@@ -476,6 +479,9 @@ promises:
     - in: debate
       ref: "\u00b672.1"
       quote: "Now, I want to build the wall."
+    - in: debate
+      ref: ¶72.2
+      quote: "We need the wall."
     restatement: "Build a great wall on the southern border."
     group: trump-2016-border
     type: action
@@ -1547,6 +1553,9 @@ promises:
     - in: debate
       ref: "\u00b640.1-40.2"
       quote: "We are going to appoint justices that will feel very strongly about the Second Amendment, that will not do damage to the Second Amendment."
+    - in: debate
+      ref: ¶21.1
+      quote: "We need a Supreme Court that in my opinion is going to uphold the Second Amendment"
     restatement: "Appoint justices who will protect the Second Amendment."
     group: trump-2016-supreme-court
     type: action
@@ -1576,6 +1585,12 @@ promises:
     - in: inaugural
       ref: "\u00b618.3"
       quote: "We will bring back our borders."
+    - in: debate
+      ref: ¶68.2
+      quote: "We need strong borders."
+    - in: debate
+      ref: ¶71.9
+      quote: "We need strong borders."
     restatement: "Secure the border."
     group: trump-2016-border
     type: outcome
@@ -2121,4 +2136,25 @@ promises:
       level: low
     uncertainty:
       extraction: clear
+    links: []
+
+  - id: trump-2016-no-amnesty
+    kind: ambition
+    sources:
+    - in: debate
+      ref: "¶71.10"
+      quote: "We need absolute—we cannot give amnesty."
+    restatement: "No amnesty for illegal immigrants."
+    type: ongoing
+    theme: immigration
+    deadline: { stated: null, applied: 2021-01-20 }
+    verifiability:
+      level: medium
+      object: "legal status for unlawful immigrants"
+      record: "enacted legislation (Congress.gov); executive orders (Federal Register)"
+      criterion: "no law or order grants legal status to unlawful immigrants as a class during the term"
+      ambiguity: "\"Amnesty\" is read as a broad grant of legal status; whether keeping an existing deferral counts is a judgement call."
+    uncertainty:
+      extraction: probable
+      note: "The sentence breaks off (\"We need absolute—\"); read as the restarted clause."
     links: []

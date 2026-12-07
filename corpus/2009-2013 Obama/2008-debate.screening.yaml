@@ -130,6 +130,7 @@ rows:
   - { ref: "¶403.1", decision: include, promises: [obama-2008-reduce-unintended-pregnancies] }
   - { ref: "¶405.1", decision: include, promises: [obama-2008-reduce-unintended-pregnancies] }
   - { ref: "¶418.1", decision: include, promises: [obama-2008-education-right] }
+  - { ref: "¶418.2", decision: include, promises: [obama-2008-education-right] }
   - { ref: "¶419.1-419.2", decision: include, promises: [obama-2008-early-childhood] }
   - { ref: "¶438.1", decision: include, promises: [obama-2008-early-childhood, obama-2008-teacher-pay-support] }
   - { ref: "¶440.1", decision: include, promises: [obama-2008-remove-bad-teachers] }

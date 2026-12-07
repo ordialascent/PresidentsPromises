@@ -1570,3 +1570,112 @@ promises:
     links:
     - kind: repeats
       to: clinton-1992-hundred-thousand-police
+
+  - id: clinton-1996-money-laundering-law
+    kind: ambition
+    sources:
+    - in: acceptance
+      ref: ¶90.2
+      quote: "We need new laws to crack down on money laundering"
+    - in: acceptance
+      ref: ¶90.5
+      quote: "We need, in short, the laws that Congress refused to pass."
+    restatement: "New laws to crack down on money laundering by terrorists."
+    group: clinton-1996-terrorism
+    type: action
+    theme: crime-justice
+    deadline: { stated: null, applied: 2001-01-20 }
+    verifiability:
+      level: medium
+      object: "federal money-laundering law"
+      record: "enacted legislation (Congress.gov)"
+      criterion: "a law tightening federal money-laundering rules is enacted"
+      ambiguity: "\"Crack down\" does not say which rules; any enacted tightening counts."
+    uncertainty: { extraction: clear }
+    links:
+      - { kind: refines, to: clinton-1996-antiterror-tools }
+
+  - id: clinton-1996-prosecute-attacks-abroad
+    kind: ambition
+    sources:
+    - in: acceptance
+      ref: ¶90.2
+      quote: "to prosecute and punish those who commit violent acts against American citizens abroad"
+    - in: acceptance
+      ref: ¶90.5
+      quote: "We need, in short, the laws that Congress refused to pass."
+    restatement: "New laws to prosecute and punish violent acts against Americans abroad."
+    group: clinton-1996-terrorism
+    type: action
+    theme: crime-justice
+    deadline: { stated: null, applied: 2001-01-20 }
+    verifiability:
+      level: medium
+      object: "federal jurisdiction over violent acts against US citizens abroad"
+      record: "enacted legislation (Congress.gov)"
+      criterion: "a law extending federal criminal jurisdiction or penalties for violent acts against Americans abroad is enacted"
+      ambiguity: "The speech does not name the offences; any enacted extension counts."
+    uncertainty: { extraction: clear }
+    links:
+      - { kind: refines, to: clinton-1996-antiterror-tools }
+
+  - id: clinton-1996-explosive-taggants
+    kind: ambition
+    sources:
+    - in: acceptance
+      ref: ¶90.2
+      quote: "to add chemical markers or taggants to gunpowder used in bombs so we can crack the bombmakers"
+    - in: acceptance
+      ref: ¶90.5
+      quote: "We need, in short, the laws that Congress refused to pass."
+    restatement: "Require chemical taggants in gunpowder used in bombs."
+    group: clinton-1996-terrorism
+    type: action
+    theme: crime-justice
+    deadline: { stated: null, applied: 2001-01-20 }
+    verifiability:
+      level: high
+      object: "taggant requirement for gunpowder"
+      record: "enacted legislation (Congress.gov); ATF regulations"
+      criterion: "a law or rule requires taggants in black or smokeless powder"
+    uncertainty: { extraction: clear }
+    links:
+      - { kind: refines, to: clinton-1996-antiterror-tools }
+
+  - id: clinton-1996-terrorist-wiretaps
+    kind: ambition
+    sources:
+    - in: acceptance
+      ref: ¶90.2
+      quote: "to extend the same power police now have against organized crime to save lives by tapping all the phones that terrorists use."
+    - in: acceptance
+      ref: ¶90.5
+      quote: "We need, in short, the laws that Congress refused to pass."
+    restatement: "Give police the same wiretap powers against terrorists as against organized crime, covering all phones terrorists use."
+    group: clinton-1996-terrorism
+    type: action
+    theme: crime-justice
+    deadline: { stated: null, applied: 2001-01-20 }
+    verifiability:
+      level: high
+      object: "wiretap authority in terrorism cases"
+      record: "enacted legislation (Congress.gov)"
+      criterion: "a law grants multipoint (roving) wiretap authority in terrorism investigations"
+    uncertainty: { extraction: clear }
+    links:
+      - { kind: refines, to: clinton-1996-antiterror-tools }
+
+  - id: clinton-1996-smaller-government
+    kind: ambition
+    sources:
+    - in: inaugural
+      ref: ¶7.2
+      quote: "We need a new Government for a new century, humble enough not to try to solve all our problems for us but strong enough to give us the tools to solve our problems for ourselves, a Government that is smaller, lives within its means, and does more with less."
+    restatement: "A smaller government that lives within its means and does more with less."
+    type: outcome
+    theme: government
+    deadline: { stated: null, applied: 2001-01-20 }
+    verifiability:
+      level: low
+    uncertainty: { extraction: clear }
+    links: []

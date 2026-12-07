@@ -51,6 +51,7 @@ rows:
   - { ref: "¶31.1", decision: include, promises: [clinton-1996-tough-tests] }
   - { ref: "¶31.3", decision: include, promises: [clinton-1996-reward-teachers] }
   - { ref: "¶31.5", decision: describe, note: "Rhetoric (\"lift them up\")." }
+  - { ref: "¶32.1", decision: describe, note: "Lead-in to ¶32.2." }
   - ref: "¶32.2"
     decision: include
     promises: [clinton-1996-school-construction, clinton-1996-connect-classrooms]
@@ -142,6 +143,8 @@ rows:
     decision: include
     promises: [clinton-1996-antiterror-tools]
     note: "The tools are listed in ¶90.2 (\"we need new laws\", no trigger)."
+  - { ref: "¶90.2", decision: include, promises: [clinton-1996-money-laundering-law, clinton-1996-prosecute-attacks-abroad, clinton-1996-explosive-taggants, clinton-1996-terrorist-wiretaps], note: "Four provisions; split." }
+  - { ref: "¶90.5", decision: include, promises: [clinton-1996-money-laundering-law, clinton-1996-prosecute-attacks-abroad, clinton-1996-explosive-taggants, clinton-1996-terrorist-wiretaps], note: "Sums up the laws of ¶90.2." }
   - { ref: "¶91.1", decision: include, promises: [clinton-1996-airport-security] }
   - { ref: "¶91.3", decision: include, promises: [clinton-1996-bomb-detection] }
   - { ref: "¶91.4", decision: include, promises: [clinton-1996-search-every-plane] }

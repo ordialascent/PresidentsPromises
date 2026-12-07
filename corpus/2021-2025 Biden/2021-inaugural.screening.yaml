@@ -42,6 +42,7 @@ rows:
   - ref: "¶27.1"
     decision: describe
     note: "Rhetoric (\"we're going to need each other\")."
+  - { ref: "¶27.2", decision: describe, note: "Rhetoric (\"we need all our strength\")." }
   - ref: "¶27.4"
     decision: others
     note: "Call on the nation to face the pandemic as one."

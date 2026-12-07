@@ -39,6 +39,7 @@ rows:
     promises: [obama-2012-mideast-partners]
     note: "Untriggered (\"will continue to do\"); a numbered list of four low, manner-only points, kept as one promise."
   - { ref: "¶72.2", decision: include, promises: [obama-2012-no-nation-building-abroad] }
+  - { ref: "¶74.1", decision: describe, note: "Says what a policy will help with; no object of its own." }
   - { ref: "¶80.2", decision: include, promises: [obama-2012-syria-help-opposition] }
   - { ref: "¶80.4", decision: include, promises: [obama-2012-syria-vetted-help] }
   - { ref: "¶93.5", decision: include, promises: [obama-2012-syria-vetted-help] }
@@ -72,6 +73,7 @@ rows:
   - ref: "¶149.1"
     decision: describe
     note: "Lead-in."
+  - { ref: "¶149.4", decision: attack, note: "About the opponent's record." }
   - ref: "¶150.5"
     decision: include
     added: true

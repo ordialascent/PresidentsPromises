@@ -1713,6 +1713,9 @@ promises:
     - in: debate
       ref: "¶346.1-346.3"
       quote: "The first place to do that by the year 2025 is in energy production."
+    - in: debate
+      ref: ¶323.1
+      quote: "We need other industries to transition to get to, ultimately, a complete zero emissions by 2025."
     restatement: "Net-zero emissions from energy production by 2025."
     type: outcome
     theme: energy

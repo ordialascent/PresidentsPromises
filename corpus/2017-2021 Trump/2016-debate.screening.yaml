@@ -6,6 +6,7 @@
 source: 2016-debate
 protocol: 1
 rows:
+  - { ref: "¶21.1", decision: include, promises: [trump-2016-second-amendment-justices], note: "Soft restatement, merged into the firm promise (§3)." }
   - ref: "\u00b621.2"
     decision: attack
     note: "About the opponent winning."
@@ -34,6 +35,7 @@ rows:
   - ref: "\u00b648.3"
     decision: describe
     note: "Prediction that abortion law would return to the states if Roe were overturned; no commitment. His commitment (pro-life justices) is in \u00b622.1 and \u00b644.1."
+  - { ref: "¶68.2", decision: include, promises: [trump-2016-secure-border], note: "Soft restatement, merged into the firm promise (§3)." }
   - ref: "\u00b670.9"
     decision: others
     note: "The Border Patrol's view."
@@ -42,10 +44,13 @@ rows:
     promises: [trump-2016-secure-border]
     note: "Soft restatement of a firm promise; an occurrence of it."
   - { ref: "\u00b671.7", decision: include, promises: [trump-2016-keep-drugs-out] }
+  - { ref: "¶71.9", decision: include, promises: [trump-2016-secure-border], note: "Soft restatement, merged into the firm promise (§3)." }
+  - { ref: "¶71.10", decision: include, promises: [trump-2016-no-amnesty] }
   - ref: "\u00b672.1"
     decision: include
     promises: [trump-2016-border-wall]
     note: "Soft restatement of the firm acceptance promise; an occurrence of it."
+  - { ref: "¶72.2", decision: include, promises: [trump-2016-border-wall], note: "Soft restatement, merged into the firm promise (§3)." }
   - ref: "\u00b672.6-72.7"
     decision: include
     promises: [trump-2016-secure-border, trump-2016-deport-criminal-aliens]
@@ -146,6 +151,7 @@ rows:
   - ref: "\u00b6393.2"
     decision: describe
     note: "Prediction about the current Mosul offensive, before his term."
+  - { ref: "¶394.2", decision: describe, note: "Quotes others." }
   - ref: "\u00b6457.2"
     decision: past
     note: "About ISIS's rise."
@@ -191,6 +197,7 @@ rows:
     promises: [trump-2016-repeal-obamacare]
     note: "Soft restatement. Two acts; split."
   - { ref: "\u00b6507.3", decision: include, promises: [trump-2016-make-america-great-again] }
+  - { ref: "¶508.2", decision: include, promises: [trump-2016-restore-law-and-order], note: "Soft restatement, merged into the firm promise (§3)." }
   - { ref: "\u00b6508.7", decision: include, promises: [trump-2016-more-for-minorities] }
   - ref: "\u00b6509.1"
     decision: attack

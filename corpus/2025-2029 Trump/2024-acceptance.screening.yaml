@@ -43,6 +43,7 @@ rows:
   - ref: "¶37.1"
     decision: past
     note: "Quotes what he told the families."
+  - { ref: "¶39.5", decision: describe, note: "Rhetoric; no object." }
   - ref: "¶43.1-43.2"
     decision: describe
     note: "Rhetoric (\"we will not break\")."
@@ -351,6 +352,7 @@ rows:
   - ref: "¶216.2"
     decision: include
     promises: [trump-2024-cure-cancer-alzheimers]
+  - { ref: "¶216.4", decision: describe, note: "Self-description as the leader needed." }
   - ref: "¶217.1-217.2"
     decision: include
     promises: [trump-2024-womens-sports]

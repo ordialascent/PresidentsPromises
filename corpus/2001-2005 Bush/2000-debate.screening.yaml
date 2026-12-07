@@ -31,6 +31,8 @@ rows:
   - { ref: "¶30.8", decision: describe, note: Repeats ¶30.2. }
   - { ref: "¶30.15", decision: describe, note: Asserts a safety net already exists; no change committed. }
   - { ref: "¶30.16", decision: include, promises: [bush-2000-community-clinics] }
+  - { ref: "¶30.17", decision: include, promises: [bush-2000-health-tax-credits], note: "The program is the credit of ¶30.19. Soft restatement, merged into the firm promise (§3)." }
+  - { ref: "¶30.19", decision: include, promises: [bush-2000-health-credit-amount] }
   - { ref: "¶30.20", decision: include, promises: [bush-2000-smallbiz-insurance] }
   - { ref: "¶30.22", decision: describe, note: Principle introducing ¶30.23; no object of its own. }
   - { ref: "¶30.23", decision: include, promises: [bush-2000-medicare-choices] }
@@ -91,6 +93,7 @@ rows:
     promises: [bush-2000-food-embargo]
     note: '"From this point forward" is read as the whole term.'
   - { ref: "¶107.7", decision: include, promises: [bush-2000-food-embargo] }
+  - { ref: "¶107.11", decision: include, promises: [bush-2000-value-added-processing] }
   - ref: "¶107.22"
     decision: include
     promises: [bush-2000-open-markets]
@@ -124,6 +127,7 @@ rows:
     decision: include
     promises: [bush-2000-foreign-policy-clarity]
     note: ¶146.12 ("a peaceful world") is the stated purpose of ¶146.13.
+  - { ref: "¶159.16", decision: describe, note: "Self-description; no object." }
   - ref: "¶159.20"
     decision: include
     promises: [bush-2000-reform-socialsecurity, bush-2000-ss-trillion-accounts]

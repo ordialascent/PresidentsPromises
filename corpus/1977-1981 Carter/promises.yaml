@@ -615,3 +615,22 @@ promises:
       extraction: probable
       note: "No trigger; \"I would hope\" is read like \"I hope to\" (soft)."
     links: []
+
+  - id: carter-1976-heritage-trust
+    kind: ambition
+    sources:
+    - in: debate
+      ref: ¶102.1
+      quote: "We need a heritage trust program, similar to the one we had in Georgia, to set aside additional lands that have geological and archeological importance, natural areas for enjoyment."
+    restatement: "Create a heritage trust program to set aside lands of geological, archaeological and natural importance."
+    type: action
+    theme: environment
+    deadline: { stated: null, applied: 1981-01-20 }
+    verifiability:
+      level: medium
+      object: "a federal heritage trust program"
+      record: "enacted legislation (Congress.gov); Interior Department orders"
+      criterion: "a federal program to identify and set aside lands of geological, archaeological or natural importance is created"
+      ambiguity: "\"Heritage trust program\" names a kind of program, not a statute; any federal program of that kind counts."
+    uncertainty: { extraction: clear }
+    links: []

@@ -17,6 +17,7 @@ rows:
     decision: describe
     note: "Defines the American promise (\"what we will\")."
   - { ref: "¶39.1", decision: include, promises: [obama-2008-keep-american-promise] }
+  - { ref: "¶39.2", decision: describe, note: "Lead-in to ¶40." }
   - { ref: "¶41.1", decision: include, promises: [obama-2008-end-offshoring-tax-breaks, obama-2008-tax-credit-us-jobs] }
   - { ref: "¶42.1", decision: include, promises: [obama-2008-capgains-smallbiz] }
   - { ref: "¶43.1", decision: include, promises: [obama-2008-tax-cut-95] }
@@ -74,6 +75,9 @@ rows:
   - ref: "¶58.2"
     decision: past
     note: "What he argued in the Senate."
+  - { ref: "¶60.1", decision: attack, note: "About the opponent's judgement." }
+  - { ref: "¶60.3", decision: attack, note: "Contrasts himself with the opponent; no object." }
+  - { ref: "¶61.4", decision: attack, note: "About the opponent." }
   - { ref: "¶63.1", decision: include, promises: [obama-2008-defend-nation, obama-2008-clear-mission, obama-2008-troop-equipment, obama-2008-veterans-care] }
   - { ref: "¶64.1", decision: include, promises: [obama-2008-end-iraq-war, obama-2008-afghanistan-fight] }
   - { ref: "¶64.2", decision: include, promises: [obama-2008-rebuild-military] }
@@ -88,6 +92,8 @@ rows:
     note: "Campaign conduct toward his opponent; ends before the term."
   - { ref: "¶66.2", decision: include, promises: [obama-2008-civil-politics] }
   - { ref: "¶69.5", decision: include, promises: [obama-2008-common-purpose] }
+  - { ref: "¶76.3", decision: describe, note: "Rhetoric about change." }
+  - { ref: "¶78.1", decision: describe, note: "Prediction." }
   - ref: "¶86.2"
     decision: describe
     note: "Quotes Martin Luther King Jr.; not the speaker's own commitment."

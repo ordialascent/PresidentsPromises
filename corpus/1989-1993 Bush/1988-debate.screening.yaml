@@ -19,6 +19,8 @@
 source: 1988-debate
 protocol: 1
 rows:
+  - { ref: "¶5.3", decision: describe, note: "Stated position on the death penalty; no commitment." }
+  - { ref: "¶10.6", decision: describe, note: "Praises his running mate's record." }
   - { ref: "¶10.16", decision: describe, note: "About his running mate." }
   - { ref: "¶16.3", decision: include, promises: [bush-1988-keep-expansion] }
   - { ref: "¶16.4", decision: include, promises: [bush-1988-no-new-taxes] }
@@ -81,6 +83,7 @@ rows:
     decision: include
     promises: [bush-1988-revolving-door]
     note: "Answer to ¶166.4 (\"will you lock that revolving door\"); ¶167.2-167.3 repeat \"I'll do both\"."
+  - { ref: "¶167.11", decision: describe, note: "Lead-in to the ethics promises of ¶167.12-167.13." }
   - { ref: "¶167.12", decision: include, promises: [bush-1988-ethics-office] }
   - { ref: "¶167.13", decision: include, promises: [bush-1988-congress-ethics] }
   - { ref: "¶167.14", decision: include, promises: [bush-1988-public-service] }

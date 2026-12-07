@@ -84,6 +84,8 @@ rows:
   - ref: "¶118.15"
     decision: attack
     note: "About the opponent."
+  - { ref: "¶128.12", decision: describe, note: "Lead-in to ¶128.13-128.15." }
+  - { ref: "¶128.13", decision: include, promises: [trump-2024-finish-wall], note: "Soft restatement, merged into the firm promise (§3)." }
   - ref: "¶128.14"
     decision: include
     promises: [trump-2024-finish-wall]
