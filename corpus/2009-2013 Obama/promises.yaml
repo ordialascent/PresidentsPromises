@@ -1984,6 +1984,9 @@ promises:
     - in: debate
       ref: ¶418.1
       quote: "So we've got to get our education system right."
+    - in: debate
+      ref: ¶418.2
+      quote: "there's been a debate between more money or reform, and I think we need both."
     restatement: "Get the education system right."
     type: outcome
     theme: education

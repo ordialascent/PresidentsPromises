@@ -29,10 +29,10 @@ even without a trigger word.
 | Group  | Patterns |
 |--------|----------|
 | firm   | `I will`, `I'll`, `we will`, `we'll`, `I am / I'm going to`, `we are / we're going to`, `I am / I'm not going to`, `we are / we're not going to`, `I won't`, `we won't`, `I'm / we're gonna`, `I shall`, `we shall`, `my administration will`, `my plan will`, `as president, I`, `on day one`, `I pledge`, `we pledge`, `I promise`, `I commit`, `I vow`, `my pledge`, `my promise`, `commitment` |
-| soft   | `we must`, `we need to`, `we have to`, `we should`, `we ought to`, `I want (to)`, `we want`, `I don't want`, `I hope to`, `I intend to`, `we intend to`, `I plan to`, `I'd like to`, `I would like`, `there needs to be`, `there ought to be`, `there has to be`, `we've got to`, `we have got to`, `we('ve) gotta`, `we shouldn't` |
+| soft   | `we must`, `we need (to)`, `we have to`, `we should`, `we ought to`, `I want (to)`, `we want`, `I don't want`, `I hope to`, `I intend to`, `we intend to`, `I plan to`, `I'd like to`, `I would like`, `there needs to be`, `there ought to be`, `there has to be`, `we've got to`, `we have got to`, `we('ve) gotta`, `we shouldn't` |
 
-Spoken sources (debates) use negations, contractions and wishes with an
-object ("I want a diverse administration") more than written speeches; the
+Spoken sources (debates) use negations, contractions and wishes and needs with an
+object ("I want a diverse administration", "We need strong borders") more than written speeches; the
 lexicon covers them so the same rule reaches both.
 
 A sentence **without** a trigger is added as a candidate only when it states,

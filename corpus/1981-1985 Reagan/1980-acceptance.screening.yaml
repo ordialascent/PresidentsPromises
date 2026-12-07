@@ -23,6 +23,7 @@ rows:
   - { ref: "¶5.1", decision: describe, note: "About his candidacy, not his term." }
   - { ref: "¶5.2", decision: describe, note: "About carrying the campaign's message." }
   - { ref: "¶9.1", decision: describe, note: "Explains why he runs." }
+  - { ref: "¶10.1", decision: describe, note: "Rhetoric (\"rebirth of the American tradition of leadership\"); no object." }
   - { ref: "¶15.1", decision: past, note: "Recalls Lincoln." }
   - { ref: "¶17.2", decision: others, note: "\"Let us make a commitment\" asks the whole country." }
   - { ref: "¶19.1", decision: include, promises: [reagan-1980-restore-capacity] }
@@ -53,6 +54,7 @@ rows:
   - { ref: "¶51.1", decision: include, promises: [reagan-1980-job-skills] }
   - { ref: "¶52.1", decision: include, promises: [reagan-1980-inner-city-opportunities] }
   - { ref: "¶53.1", decision: include, promises: [reagan-1980-restore-hope] }
+  - { ref: "¶60.1", decision: describe, note: "Describes the present (\"when we need strength\")." }
   - { ref: "¶65.1", decision: describe, note: "Introduces his stated positions in ¶65.2." }
   - { ref: "¶70.2", decision: include, added: true, promises: [reagan-1980-safety-first-priority] }
   - { ref: "¶73.2", decision: include, promises: [reagan-1980-negotiate-in-good-faith] }

@@ -45,7 +45,7 @@ export const TRIGGERS = {
     "I won't", "we won't", "I'm gonna", "we're gonna",
   ],
   soft: [
-    'we must', 'we need to', 'we have to', 'we should', 'I want to', 'I hope to',
+    'we must', 'we need to', 'we need', 'we have to', 'we should', 'I want to', 'I hope to',
     'I intend to', 'we intend to', 'I plan to', "I'd like to",
     'I want', 'we want', "I don't want", 'I would like', 'we ought to',
     'there needs to be', 'there ought to be', 'there has to be',

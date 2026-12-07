@@ -80,6 +80,7 @@ rows:
     promises: [clinton-1992-streamline-government]
     note: "Soft restatement of ¶59.1 (make government work again)."
   - { ref: "¶75.2", decision: describe, note: "Rhetoric (\"together we will revitalize America\")." }
+  - { ref: "¶77.1", decision: include, promises: [clinton-1992-streamline-government], note: "Soft restatement, merged into the firm promise (§3)." }
   - { ref: "¶79.4", decision: include, promises: [clinton-1992-build-community] }
   - { ref: "¶86.1", decision: include, promises: [clinton-1992-business-incentives] }
   - ref: "¶88.2"
@@ -94,6 +95,7 @@ rows:
     decision: include
     promises: [clinton-1992-defense-cuts-reinvested]
   - { ref: "¶107.1", decision: others, note: "Asks every American to look beyond stereotypes." }
+  - { ref: "¶107.2", decision: describe, note: "Rhetoric (\"we need each other\")." }
   - { ref: "¶122.3", decision: describe, note: "Rhetoric; no object." }
   - { ref: "¶122.5", decision: describe, note: "Prediction (\"we won't get out of it overnight\")." }
   - { ref: "¶122.6", decision: describe, note: "Rhetoric (\"with commitment, creativity …\")." }

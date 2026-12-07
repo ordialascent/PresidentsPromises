@@ -98,7 +98,7 @@ export function MethodPage() {
               one”, “I pledge”, “I promise” and similar.
             </li>
             <li>
-              <strong>Soft phrases:</strong> “we must”, “we need to”, “I want to”, “we should”, “I hope
+              <strong>Soft phrases:</strong> “we must”, “we need (to)”, “I want to”, “we should”, “I hope
               to”, “there has to be” and similar.
             </li>
             <li>

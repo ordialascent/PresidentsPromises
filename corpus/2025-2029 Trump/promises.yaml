@@ -563,6 +563,9 @@ promises:
     - in: debate
       ref: "¶128.14"
       quote: "We need--and we have to have it."
+    - in: debate
+      ref: ¶128.13
+      quote: "We need walls."
     restatement: "Finish the border wall."
     type: action
     theme: immigration

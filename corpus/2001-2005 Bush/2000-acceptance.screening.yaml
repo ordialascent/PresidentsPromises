@@ -63,6 +63,7 @@ rows:
   - { ref: "¶83.1", decision: include, promises: [bush-2000-honor-trust] }
   - { ref: "¶83.2", decision: include, promises: [bush-2000-use-mandate] }
   - { ref: "¶83.3", decision: include, promises: [bush-2000-will-lead] }
+  - { ref: "¶84.1", decision: describe, note: "Self-description as the leader needed." }
   - { ref: "¶89.4", decision: include, promises: [bush-2000-tear-down-wall] }
   - { ref: "¶91.2", decision: include, promises: [bush-2000-will-lead] }
   - { ref: "¶92.1", decision: include, promises: [bush-2000-health-tax-credits] }

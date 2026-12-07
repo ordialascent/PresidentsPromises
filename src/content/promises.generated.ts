@@ -140,10 +140,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
     "speechYear": 1976,
     "label": "Carter 1976",
     "screening": {
-      "include": 30,
+      "include": 31,
       "others": 2,
       "past": 1,
-      "describe": 16,
+      "describe": 17,
       "conditional": 0,
       "attack": 0,
       "ceremony": 1
@@ -2090,6 +2090,56 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           "links": []
         },
         "verdict": null
+      },
+      {
+        "id": "carter-1976-heritage-trust",
+        "kind": "ambition",
+        "theme": "environment",
+        "restatement": "Create a heritage trust program to set aside lands of geological, archaeological and natural importance.",
+        "quality": "medium",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Jimmy Carter",
+              "event": "Presidential Campaign Debate",
+              "year": 1976,
+              "date": "1976-10-22",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-campaign-debate-0",
+              "label": "1976 debate"
+            },
+            "ref": "¶102.1",
+            "quote": "We need a heritage trust program, similar to the one we had in Georgia, to set aside additional lands that have geological and archeological importance, natural areas for enjoyment.",
+            "context": "We need a heritage trust program, similar to the one we had in Georgia, to set aside additional lands that have geological and archeological importance, natural areas for enjoyment.",
+            "mark": [
+              0,
+              181
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1981-01-20"
+          },
+          "verifiability": {
+            "level": "medium",
+            "object": "a federal heritage trust program",
+            "record": "enacted legislation (Congress.gov); Interior Department orders",
+            "criterion": "a federal program to identify and set aside lands of geological, archaeological or natural importance is created",
+            "ambiguity": "\"Heritage trust program\" names a kind of program, not a statute; any federal program of that kind counts."
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
       }
     ]
   },
@@ -2106,7 +2156,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
       "include": 53,
       "others": 2,
       "past": 1,
-      "describe": 27,
+      "describe": 29,
       "conditional": 0,
       "attack": 5,
       "ceremony": 2
@@ -5276,7 +5326,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
       "past": 1,
       "describe": 20,
       "conditional": 0,
-      "attack": 1,
+      "attack": 2,
       "ceremony": 1
     },
     "screenedAdded": 4,
@@ -7139,10 +7189,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
     "speechYear": 1988,
     "label": "H. W. Bush 1988",
     "screening": {
-      "include": 85,
+      "include": 88,
       "others": 4,
       "past": 2,
-      "describe": 26,
+      "describe": 30,
       "conditional": 0,
       "attack": 5,
       "ceremony": 1
@@ -9973,6 +10023,46 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               0,
               44
             ]
+          },
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "George H. W. Bush",
+              "event": "Inaugural Address",
+              "year": 1989,
+              "date": "1989-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address",
+              "label": "1989 inaugural address"
+            },
+            "ref": "¶17.1",
+            "quote": "We need a new engagement, too, between the Executive and the Congress.",
+            "context": "We need a new engagement, too, between the Executive and the Congress.",
+            "mark": [
+              0,
+              70
+            ]
+          },
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "George H. W. Bush",
+              "event": "Inaugural Address",
+              "year": 1989,
+              "date": "1989-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address",
+              "label": "1989 inaugural address"
+            },
+            "ref": "¶17.7",
+            "quote": "We need harmony; we've had a chorus of discordant voices.",
+            "context": "We need harmony; we've had a chorus of discordant voices.",
+            "mark": [
+              0,
+              57
+            ]
           }
         ],
         "protocol": {
@@ -10492,6 +10582,26 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             "mark": [
               47,
               106
+            ]
+          },
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "George H. W. Bush",
+              "event": "Address Accepting the Presidential Nomination at the Republican National Convention in New Orleans",
+              "year": 1988,
+              "date": "1988-08-18",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-new",
+              "label": "1988 acceptance speech"
+            },
+            "ref": "¶77.2",
+            "quote": "I think we need a new harmony among the races in our country.",
+            "context": "We've come far, but I think we need a new harmony among the races in our country.",
+            "mark": [
+              20,
+              81
             ]
           }
         ],
@@ -11234,10 +11344,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
     "speechYear": 1992,
     "label": "Clinton 1992",
     "screening": {
-      "include": 65,
+      "include": 68,
       "others": 2,
       "past": 1,
-      "describe": 35,
+      "describe": 36,
       "conditional": 0,
       "attack": 1,
       "ceremony": 2
@@ -12093,6 +12203,26 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             "mark": [
               34,
               102
+            ]
+          },
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "William J. Clinton",
+              "event": "Address Accepting the Presidential Nomination at the Democratic National Convention in New York",
+              "year": 1992,
+              "date": "1992-07-16",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-democratic-national-convention-new-york",
+              "label": "1992 acceptance speech"
+            },
+            "ref": "¶77.1",
+            "quote": "we need a new approach to government, a government that offers more empowerment and less entitlement.",
+            "context": "That's why we need a new approach to government, a government that offers more empowerment and less entitlement.",
+            "mark": [
+              11,
+              112
             ]
           }
         ],
@@ -13146,6 +13276,26 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             "mark": [
               220,
               372
+            ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "William J. Clinton",
+              "event": "Presidential Debate in East Lansing, Michigan",
+              "year": 1992,
+              "date": "1992-10-19",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-east-lansing-michigan",
+              "label": "1992 debate"
+            },
+            "ref": "¶92.6",
+            "quote": "We need a tough trade policy that is fair, that insists on open markets in return for open markets.",
+            "context": "We need a tough trade policy that is fair, that insists on open markets in return for open markets.",
+            "mark": [
+              0,
+              99
             ]
           }
         ],
@@ -14910,6 +15060,56 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           "links": []
         },
         "verdict": null
+      },
+      {
+        "id": "clinton-1992-investment-incentive",
+        "kind": "ambition",
+        "theme": "taxes",
+        "restatement": "An investment incentive for businesses to modernize plant and equipment.",
+        "quality": "medium",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "William J. Clinton",
+              "event": "Presidential Debate in East Lansing, Michigan",
+              "year": 1992,
+              "date": "1992-10-19",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-east-lansing-michigan",
+              "label": "1992 debate"
+            },
+            "ref": "¶92.3",
+            "quote": "We need an investment incentive to modernize plant and equipment.",
+            "context": "We need an investment incentive to modernize plant and equipment.",
+            "mark": [
+              0,
+              65
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "1997-01-20"
+          },
+          "verifiability": {
+            "level": "medium",
+            "object": "a federal tax incentive for business investment in plant and equipment",
+            "record": "enacted tax law (Congress.gov)",
+            "criterion": "a new tax incentive for business investment in plant and equipment is enacted",
+            "ambiguity": "\"Investment incentive\" may be a credit or faster write-offs; either counts."
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
       }
     ]
   },
@@ -14923,10 +15123,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
     "speechYear": 1996,
     "label": "Clinton 1996",
     "screening": {
-      "include": 86,
+      "include": 89,
       "others": 4,
       "past": 2,
-      "describe": 62,
+      "describe": 65,
       "conditional": 0,
       "attack": 5,
       "ceremony": 1
@@ -19900,6 +20100,356 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           "links": []
         },
         "verdict": null
+      },
+      {
+        "id": "clinton-1996-money-laundering-law",
+        "kind": "ambition",
+        "theme": "crime-justice",
+        "restatement": "New laws to crack down on money laundering by terrorists.",
+        "quality": "medium",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "William J. Clinton",
+              "event": "Remarks Accepting the Presidential Nomination at the Democratic National Convention in Chicago",
+              "year": 1996,
+              "date": "1996-08-29",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/remarks-accepting-the-presidential-nomination-the-democratic-national-convention-chicago",
+              "label": "1996 acceptance speech"
+            },
+            "ref": "¶90.2",
+            "quote": "We need new laws to crack down on money laundering",
+            "context": "We need new laws to crack down on money laundering and to prosecute and punish those who commit violent acts against American citizens abroad, to add chemical markers or taggants to gunpowder used in bombs so we can crack the bombmakers, to extend the same power police now have against organized crime to save lives by tapping all the phones that terrorists use.",
+            "mark": [
+              0,
+              50
+            ]
+          },
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "William J. Clinton",
+              "event": "Remarks Accepting the Presidential Nomination at the Democratic National Convention in Chicago",
+              "year": 1996,
+              "date": "1996-08-29",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/remarks-accepting-the-presidential-nomination-the-democratic-national-convention-chicago",
+              "label": "1996 acceptance speech"
+            },
+            "ref": "¶90.5",
+            "quote": "We need, in short, the laws that Congress refused to pass.",
+            "context": "We need, in short, the laws that Congress refused to pass.",
+            "mark": [
+              0,
+              58
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": "clinton-1996-terrorism",
+          "deadline": {
+            "stated": null,
+            "applied": "2001-01-20"
+          },
+          "verifiability": {
+            "level": "medium",
+            "object": "federal money-laundering law",
+            "record": "enacted legislation (Congress.gov)",
+            "criterion": "a law tightening federal money-laundering rules is enacted",
+            "ambiguity": "\"Crack down\" does not say which rules; any enacted tightening counts."
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": [
+            {
+              "kind": "refines",
+              "to": "clinton-1996-antiterror-tools"
+            }
+          ]
+        },
+        "verdict": null
+      },
+      {
+        "id": "clinton-1996-prosecute-attacks-abroad",
+        "kind": "ambition",
+        "theme": "crime-justice",
+        "restatement": "New laws to prosecute and punish violent acts against Americans abroad.",
+        "quality": "medium",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "William J. Clinton",
+              "event": "Remarks Accepting the Presidential Nomination at the Democratic National Convention in Chicago",
+              "year": 1996,
+              "date": "1996-08-29",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/remarks-accepting-the-presidential-nomination-the-democratic-national-convention-chicago",
+              "label": "1996 acceptance speech"
+            },
+            "ref": "¶90.2",
+            "quote": "to prosecute and punish those who commit violent acts against American citizens abroad",
+            "context": "We need new laws to crack down on money laundering and to prosecute and punish those who commit violent acts against American citizens abroad, to add chemical markers or taggants to gunpowder used in bombs so we can crack the bombmakers, to extend the same power police now have against organized crime to save lives by tapping all the phones that terrorists use.",
+            "mark": [
+              55,
+              141
+            ]
+          },
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "William J. Clinton",
+              "event": "Remarks Accepting the Presidential Nomination at the Democratic National Convention in Chicago",
+              "year": 1996,
+              "date": "1996-08-29",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/remarks-accepting-the-presidential-nomination-the-democratic-national-convention-chicago",
+              "label": "1996 acceptance speech"
+            },
+            "ref": "¶90.5",
+            "quote": "We need, in short, the laws that Congress refused to pass.",
+            "context": "We need, in short, the laws that Congress refused to pass.",
+            "mark": [
+              0,
+              58
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": "clinton-1996-terrorism",
+          "deadline": {
+            "stated": null,
+            "applied": "2001-01-20"
+          },
+          "verifiability": {
+            "level": "medium",
+            "object": "federal jurisdiction over violent acts against US citizens abroad",
+            "record": "enacted legislation (Congress.gov)",
+            "criterion": "a law extending federal criminal jurisdiction or penalties for violent acts against Americans abroad is enacted",
+            "ambiguity": "The speech does not name the offences; any enacted extension counts."
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": [
+            {
+              "kind": "refines",
+              "to": "clinton-1996-antiterror-tools"
+            }
+          ]
+        },
+        "verdict": null
+      },
+      {
+        "id": "clinton-1996-explosive-taggants",
+        "kind": "ambition",
+        "theme": "crime-justice",
+        "restatement": "Require chemical taggants in gunpowder used in bombs.",
+        "quality": "high",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "William J. Clinton",
+              "event": "Remarks Accepting the Presidential Nomination at the Democratic National Convention in Chicago",
+              "year": 1996,
+              "date": "1996-08-29",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/remarks-accepting-the-presidential-nomination-the-democratic-national-convention-chicago",
+              "label": "1996 acceptance speech"
+            },
+            "ref": "¶90.2",
+            "quote": "to add chemical markers or taggants to gunpowder used in bombs so we can crack the bombmakers",
+            "context": "We need new laws to crack down on money laundering and to prosecute and punish those who commit violent acts against American citizens abroad, to add chemical markers or taggants to gunpowder used in bombs so we can crack the bombmakers, to extend the same power police now have against organized crime to save lives by tapping all the phones that terrorists use.",
+            "mark": [
+              143,
+              236
+            ]
+          },
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "William J. Clinton",
+              "event": "Remarks Accepting the Presidential Nomination at the Democratic National Convention in Chicago",
+              "year": 1996,
+              "date": "1996-08-29",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/remarks-accepting-the-presidential-nomination-the-democratic-national-convention-chicago",
+              "label": "1996 acceptance speech"
+            },
+            "ref": "¶90.5",
+            "quote": "We need, in short, the laws that Congress refused to pass.",
+            "context": "We need, in short, the laws that Congress refused to pass.",
+            "mark": [
+              0,
+              58
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": "clinton-1996-terrorism",
+          "deadline": {
+            "stated": null,
+            "applied": "2001-01-20"
+          },
+          "verifiability": {
+            "level": "high",
+            "object": "taggant requirement for gunpowder",
+            "record": "enacted legislation (Congress.gov); ATF regulations",
+            "criterion": "a law or rule requires taggants in black or smokeless powder",
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": [
+            {
+              "kind": "refines",
+              "to": "clinton-1996-antiterror-tools"
+            }
+          ]
+        },
+        "verdict": null
+      },
+      {
+        "id": "clinton-1996-terrorist-wiretaps",
+        "kind": "ambition",
+        "theme": "crime-justice",
+        "restatement": "Give police the same wiretap powers against terrorists as against organized crime, covering all phones terrorists use.",
+        "quality": "high",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "William J. Clinton",
+              "event": "Remarks Accepting the Presidential Nomination at the Democratic National Convention in Chicago",
+              "year": 1996,
+              "date": "1996-08-29",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/remarks-accepting-the-presidential-nomination-the-democratic-national-convention-chicago",
+              "label": "1996 acceptance speech"
+            },
+            "ref": "¶90.2",
+            "quote": "to extend the same power police now have against organized crime to save lives by tapping all the phones that terrorists use.",
+            "context": "We need new laws to crack down on money laundering and to prosecute and punish those who commit violent acts against American citizens abroad, to add chemical markers or taggants to gunpowder used in bombs so we can crack the bombmakers, to extend the same power police now have against organized crime to save lives by tapping all the phones that terrorists use.",
+            "mark": [
+              238,
+              363
+            ]
+          },
+          {
+            "source": {
+              "kind": "acceptance",
+              "medium": "speech",
+              "speaker": "William J. Clinton",
+              "event": "Remarks Accepting the Presidential Nomination at the Democratic National Convention in Chicago",
+              "year": 1996,
+              "date": "1996-08-29",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/remarks-accepting-the-presidential-nomination-the-democratic-national-convention-chicago",
+              "label": "1996 acceptance speech"
+            },
+            "ref": "¶90.5",
+            "quote": "We need, in short, the laws that Congress refused to pass.",
+            "context": "We need, in short, the laws that Congress refused to pass.",
+            "mark": [
+              0,
+              58
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": "clinton-1996-terrorism",
+          "deadline": {
+            "stated": null,
+            "applied": "2001-01-20"
+          },
+          "verifiability": {
+            "level": "high",
+            "object": "wiretap authority in terrorism cases",
+            "record": "enacted legislation (Congress.gov)",
+            "criterion": "a law grants multipoint (roving) wiretap authority in terrorism investigations",
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": [
+            {
+              "kind": "refines",
+              "to": "clinton-1996-antiterror-tools"
+            }
+          ]
+        },
+        "verdict": null
+      },
+      {
+        "id": "clinton-1996-smaller-government",
+        "kind": "ambition",
+        "theme": "government",
+        "restatement": "A smaller government that lives within its means and does more with less.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "inaugural",
+              "medium": "speech",
+              "speaker": "William J. Clinton",
+              "event": "Inaugural Address",
+              "year": 1997,
+              "date": "1997-01-20",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/inaugural-address-12",
+              "label": "1997 inaugural address"
+            },
+            "ref": "¶7.2",
+            "quote": "We need a new Government for a new century, humble enough not to try to solve all our problems for us but strong enough to give us the tools to solve our problems for ourselves, a Government that is smaller, lives within its means, and does more with less.",
+            "context": "We need a new Government for a new century, humble enough not to try to solve all our problems for us but strong enough to give us the tools to solve our problems for ourselves, a Government that is smaller, lives within its means, and does more with less.",
+            "mark": [
+              0,
+              256
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "outcome",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "2001-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
       }
     ]
   },
@@ -19913,10 +20463,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
     "speechYear": 2000,
     "label": "W. Bush 2000",
     "screening": {
-      "include": 134,
+      "include": 137,
       "others": 2,
       "past": 0,
-      "describe": 16,
+      "describe": 18,
       "conditional": 1,
       "attack": 0,
       "ceremony": 3
@@ -21689,6 +22239,26 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             "mark": [
               0,
               104
+            ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "George W. Bush",
+              "event": "Presidential Debate in St. Louis",
+              "year": 2000,
+              "date": "2000-10-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-st-louis-0",
+              "label": "2000 debate"
+            },
+            "ref": "¶30.17",
+            "quote": "We need a program for the uninsured.",
+            "context": "We need a program for the uninsured.",
+            "mark": [
+              0,
+              36
             ]
           }
         ],
@@ -26809,6 +27379,111 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             "object": "federal tax refunds or cuts",
             "record": "enacted tax law; Treasury",
             "criterion": "a law returning part of the surplus to taxpayers is enacted",
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": []
+        },
+        "verdict": null
+      },
+      {
+        "id": "bush-2000-health-credit-amount",
+        "kind": "ambition",
+        "theme": "health",
+        "restatement": "A $2,000 health insurance credit for uninsured working people.",
+        "quality": "high",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "George W. Bush",
+              "event": "Presidential Debate in St. Louis",
+              "year": 2000,
+              "date": "2000-10-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-st-louis-0",
+              "label": "2000 debate"
+            },
+            "ref": "¶30.19",
+            "quote": "We need a $2,000 credit, rebate for people, working people that don't have insurance, they can get in the marketplace and start purchasing insurance.",
+            "context": "We need a $2,000 credit, rebate for people, working people that don't have insurance, they can get in the marketplace and start purchasing insurance.",
+            "mark": [
+              0,
+              149
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "action",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "2005-01-20"
+          },
+          "verifiability": {
+            "level": "high",
+            "object": "health insurance credit for uninsured workers",
+            "record": "enacted tax law (Congress.gov); IRS",
+            "criterion": "a health insurance credit of $2,000 for uninsured working people is enacted",
+            "ambiguity": null
+          },
+          "uncertainty": {
+            "extraction": "clear",
+            "note": null
+          },
+          "links": [
+            {
+              "kind": "refines",
+              "to": "bush-2000-health-tax-credits"
+            }
+          ]
+        },
+        "verdict": null
+      },
+      {
+        "id": "bush-2000-value-added-processing",
+        "kind": "ambition",
+        "theme": "economy",
+        "restatement": "More work on value-added processing of farm products.",
+        "quality": "low",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "George W. Bush",
+              "event": "Presidential Debate in St. Louis",
+              "year": 2000,
+              "date": "2000-10-17",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-st-louis-0",
+              "label": "2000 debate"
+            },
+            "ref": "¶107.11",
+            "quote": "We need more work on value-added processing.",
+            "context": "We need more work on value-added processing.",
+            "mark": [
+              0,
+              44
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "outcome",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "2005-01-20"
+          },
+          "verifiability": {
+            "level": "low",
+            "object": null,
+            "record": null,
+            "criterion": null,
             "ambiguity": null
           },
           "uncertainty": {
@@ -32375,12 +33050,12 @@ export const CORPUS_TERMS: CorpusTerm[] = [
     "speechYear": 2008,
     "label": "Obama 2008",
     "screening": {
-      "include": 101,
+      "include": 102,
       "others": 3,
       "past": 2,
-      "describe": 33,
+      "describe": 36,
       "conditional": 0,
-      "attack": 4,
+      "attack": 7,
       "ceremony": 2
     },
     "screenedAdded": 10,
@@ -38479,6 +39154,26 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               0,
               47
             ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Barack Obama",
+              "event": "Presidential Debate at Hofstra University in Hempstead, New York",
+              "year": 2008,
+              "date": "2008-10-15",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-hofstra-university-hempstead-new-york",
+              "label": "2008 debate"
+            },
+            "ref": "¶418.2",
+            "quote": "there's been a debate between more money or reform, and I think we need both.",
+            "context": "Now, typically, what's happened is that there's been a debate between more money or reform, and I think we need both.",
+            "mark": [
+              40,
+              117
+            ]
           }
         ],
         "protocol": {
@@ -38518,9 +39213,9 @@ export const CORPUS_TERMS: CorpusTerm[] = [
       "include": 84,
       "others": 0,
       "past": 1,
-      "describe": 30,
+      "describe": 31,
       "conditional": 0,
-      "attack": 12,
+      "attack": 13,
       "ceremony": 1
     },
     "screenedAdded": 26,
@@ -44166,10 +44861,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
     "speechYear": 2016,
     "label": "Trump 2016",
     "screening": {
-      "include": 128,
+      "include": 134,
       "others": 4,
       "past": 4,
-      "describe": 33,
+      "describe": 34,
       "conditional": 0,
       "attack": 6,
       "ceremony": 2
@@ -44361,6 +45056,26 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             "mark": [
               105,
               190
+            ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Donald J. Trump",
+              "event": "Presidential Debate at the University of Nevada in Las Vegas",
+              "year": 2016,
+              "date": "2016-10-19",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-the-university-nevada-las-vegas",
+              "label": "2016 debate"
+            },
+            "ref": "¶508.2",
+            "quote": "We need law and order, but we need justice, too.",
+            "context": "We need law and order, but we need justice, too.",
+            "mark": [
+              0,
+              48
             ]
           }
         ],
@@ -45369,6 +46084,26 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             "mark": [
               0,
               30
+            ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Donald J. Trump",
+              "event": "Presidential Debate at the University of Nevada in Las Vegas",
+              "year": 2016,
+              "date": "2016-10-19",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-the-university-nevada-las-vegas",
+              "label": "2016 debate"
+            },
+            "ref": "¶72.2",
+            "quote": "We need the wall.",
+            "context": "We need the wall.",
+            "mark": [
+              0,
+              17
             ]
           }
         ],
@@ -48895,6 +49630,26 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               84,
               222
             ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Donald J. Trump",
+              "event": "Presidential Debate at the University of Nevada in Las Vegas",
+              "year": 2016,
+              "date": "2016-10-19",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-the-university-nevada-las-vegas",
+              "label": "2016 debate"
+            },
+            "ref": "¶21.1",
+            "quote": "We need a Supreme Court that in my opinion is going to uphold the Second Amendment",
+            "context": "We need a Supreme Court that in my opinion is going to uphold the Second Amendment, and all amendments, but the Second Amendment, which is under absolute siege.",
+            "mark": [
+              0,
+              82
+            ]
           }
         ],
         "protocol": {
@@ -49010,6 +49765,46 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             "mark": [
               0,
               31
+            ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Donald J. Trump",
+              "event": "Presidential Debate at the University of Nevada in Las Vegas",
+              "year": 2016,
+              "date": "2016-10-19",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-the-university-nevada-las-vegas",
+              "label": "2016 debate"
+            },
+            "ref": "¶68.2",
+            "quote": "We need strong borders.",
+            "context": "We need strong borders.",
+            "mark": [
+              0,
+              23
+            ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Donald J. Trump",
+              "event": "Presidential Debate at the University of Nevada in Las Vegas",
+              "year": 2016,
+              "date": "2016-10-19",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-the-university-nevada-las-vegas",
+              "label": "2016 debate"
+            },
+            "ref": "¶71.9",
+            "quote": "We need strong borders.",
+            "context": "We need strong borders.",
+            "mark": [
+              0,
+              23
             ]
           }
         ],
@@ -50987,6 +51782,56 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           "links": []
         },
         "verdict": null
+      },
+      {
+        "id": "trump-2016-no-amnesty",
+        "kind": "ambition",
+        "theme": "immigration",
+        "restatement": "No amnesty for illegal immigrants.",
+        "quality": "medium",
+        "occurrences": [
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Donald J. Trump",
+              "event": "Presidential Debate at the University of Nevada in Las Vegas",
+              "year": 2016,
+              "date": "2016-10-19",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-the-university-nevada-las-vegas",
+              "label": "2016 debate"
+            },
+            "ref": "¶71.10",
+            "quote": "We need absolute—we cannot give amnesty.",
+            "context": "We need absolute—we cannot give amnesty.",
+            "mark": [
+              0,
+              40
+            ]
+          }
+        ],
+        "protocol": {
+          "type": "ongoing",
+          "group": null,
+          "deadline": {
+            "stated": null,
+            "applied": "2021-01-20"
+          },
+          "verifiability": {
+            "level": "medium",
+            "object": "legal status for unlawful immigrants",
+            "record": "enacted legislation (Congress.gov); executive orders (Federal Register)",
+            "criterion": "no law or order grants legal status to unlawful immigrants as a class during the term",
+            "ambiguity": "\"Amnesty\" is read as a broad grant of legal status; whether keeping an existing deferral counts is a judgement call."
+          },
+          "uncertainty": {
+            "extraction": "probable",
+            "note": "The sentence breaks off (\"We need absolute—\"); read as the restarted clause."
+          },
+          "links": []
+        },
+        "verdict": null
       }
     ]
   },
@@ -51000,10 +51845,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
     "speechYear": 2020,
     "label": "Biden 2020",
     "screening": {
-      "include": 86,
+      "include": 87,
       "others": 4,
       "past": 5,
-      "describe": 43,
+      "describe": 44,
       "conditional": 0,
       "attack": 6,
       "ceremony": 1
@@ -56598,6 +57443,26 @@ export const CORPUS_TERMS: CorpusTerm[] = [
               105,
               173
             ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Joseph R. Biden, Jr.",
+              "event": "Presidential Debate at Belmont University in Nashville, Tennessee",
+              "year": 2020,
+              "date": "2020-10-22",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-belmont-university-nashville-tennessee-0",
+              "label": "2020 debate"
+            },
+            "ref": "¶323.1",
+            "quote": "We need other industries to transition to get to, ultimately, a complete zero emissions by 2025.",
+            "context": "I do rule out banning fracking because the answer we need-- We need other industries to transition to get to, ultimately, a complete zero emissions by 2025.",
+            "mark": [
+              60,
+              156
+            ]
           }
         ],
         "protocol": {
@@ -56684,10 +57549,10 @@ export const CORPUS_TERMS: CorpusTerm[] = [
     "speechYear": 2024,
     "label": "Trump 2024",
     "screening": {
-      "include": 159,
+      "include": 160,
       "others": 2,
       "past": 9,
-      "describe": 53,
+      "describe": 56,
       "conditional": 1,
       "attack": 14,
       "ceremony": 4
@@ -58946,6 +59811,26 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             "mark": [
               0,
               32
+            ]
+          },
+          {
+            "source": {
+              "kind": "debate",
+              "medium": "debate",
+              "speaker": "Donald J. Trump",
+              "event": "Presidential Debate in Philadelphia, Pennsylvania",
+              "year": 2024,
+              "date": "2024-09-10",
+              "publisher": "Gerhard Peters and John T. Woolley, The American Presidency Project",
+              "url": "https://www.presidency.ucsb.edu/documents/presidential-debate-philadelphia-pennsylvania",
+              "label": "2024 debate"
+            },
+            "ref": "¶128.13",
+            "quote": "We need walls.",
+            "context": "We need walls.",
+            "mark": [
+              0,
+              14
             ]
           }
         ],
@@ -64407,7 +65292,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
 export const CORPUS_PROMISE_COUNT = 673;
 
 /** Total ambitions across the corpus. */
-export const CORPUS_AMBITION_COUNT = 296;
+export const CORPUS_AMBITION_COUNT = 306;
 
 /** Total promise occurrences (utterances) across the corpus. */
-export const CORPUS_OCCURRENCE_COUNT = 967;
+export const CORPUS_OCCURRENCE_COUNT = 976;

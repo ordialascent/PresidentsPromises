@@ -25,7 +25,9 @@ rows:
   - { ref: "¶76.3", decision: include, promises: [clinton-1992-hundred-days-programs], note: "\"them\" are the issues of ¶76.1." }
   - { ref: "¶91.2", decision: describe, note: "About the question." }
   - { ref: "¶91.3", decision: describe, note: "Comment on carmakers; no commitment." }
+  - { ref: "¶92.3", decision: include, promises: [clinton-1992-investment-incentive] }
   - { ref: "¶92.4", decision: include, promises: [clinton-1992-control-health-costs], note: "Soft restatement, merged into the firm promise (§3)." }
+  - { ref: "¶92.6", decision: include, promises: [clinton-1992-fair-trade], note: "Soft restatement, merged into the firm promise (§3)." }
   - { ref: "¶92.7", decision: include, promises: [clinton-1992-industrial-strategy] }
   - { ref: "¶93.4", decision: include, promises: [clinton-1992-industrial-strategy], note: "\"one of the things\" is the missing government partnership of ¶93.2." }
   - { ref: "¶104.4", decision: include, promises: [clinton-1992-fuel-efficiency] }

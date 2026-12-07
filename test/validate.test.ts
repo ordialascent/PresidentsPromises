@@ -150,6 +150,12 @@ describe('trigger lexicon', () => {
     expect(triggerOf('We shouldn’t be using food.')).toBe("We shouldn't");
     expect(TRIGGERS.soft).toEqual(expect.arrayContaining(["we've got to", "we shouldn't"]));
   });
+
+  it('matches "we need" with a noun object, not only "we need to"', () => {
+    expect(triggerOf('We need strong borders.')).toBe('We need');
+    expect(triggerOf('We need to compromise.')).toBe('We need to');
+    expect(triggerOf('We needed a plan.')).toBeNull();
+  });
 });
 
 describe('validateTerm', () => {
