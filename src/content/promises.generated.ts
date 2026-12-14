@@ -11094,7 +11094,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           "type": "action",
           "group": null,
           "deadline": {
-            "stated": null,
+            "stated": "swiftly",
             "applied": "1993-01-20"
           },
           "verifiability": {
@@ -18758,7 +18758,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           "type": "action",
           "group": "clinton-1996-health",
           "deadline": {
-            "stated": null,
+            "stated": "The first thing",
             "applied": "2001-01-20"
           },
           "verifiability": {
@@ -30081,7 +30081,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           "type": "outcome",
           "group": "bush-2004-afghan-iraq-mission",
           "deadline": {
-            "stated": null,
+            "stated": "as quickly as possible",
             "applied": "2009-01-20"
           },
           "verifiability": {
@@ -30514,7 +30514,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           "type": "ongoing",
           "group": null,
           "deadline": {
-            "stated": null,
+            "stated": "during the next 4 years",
             "applied": "2009-01-20"
           },
           "verifiability": {
@@ -30634,7 +30634,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           "type": "ongoing",
           "group": "bush-2004-border",
           "deadline": {
-            "stated": null,
+            "stated": "over the next 4 years",
             "applied": "2009-01-20"
           },
           "verifiability": {
@@ -31301,7 +31301,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           "type": "outcome",
           "group": null,
           "deadline": {
-            "stated": null,
+            "stated": "Over the next 4 years",
             "applied": "2009-01-20"
           },
           "verifiability": {
@@ -31370,7 +31370,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           "type": "ongoing",
           "group": null,
           "deadline": {
-            "stated": null,
+            "stated": "Over the next 4 years",
             "applied": "2009-01-20"
           },
           "verifiability": {
@@ -31420,7 +31420,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           "type": "ongoing",
           "group": null,
           "deadline": {
-            "stated": null,
+            "stated": "Over the next 4 years",
             "applied": "2009-01-20"
           },
           "verifiability": {
@@ -31470,7 +31470,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           "type": "ongoing",
           "group": null,
           "deadline": {
-            "stated": null,
+            "stated": "Over the next 4 years",
             "applied": "2009-01-20"
           },
           "verifiability": {
@@ -37500,7 +37500,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           "type": "outcome",
           "group": null,
           "deadline": {
-            "stated": null,
+            "stated": "Starting today",
             "applied": "2013-01-20"
           },
           "verifiability": {
@@ -57726,7 +57726,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           "type": "outcome",
           "group": null,
           "deadline": {
-            "stated": null,
+            "stated": "quickly",
             "applied": "2029-01-20"
           },
           "verifiability": {
@@ -60367,7 +60367,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           "type": "outcome",
           "group": null,
           "deadline": {
-            "stated": null,
+            "stated": "soon",
             "applied": "2029-01-20"
           },
           "verifiability": {
@@ -61652,7 +61652,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           "type": "action",
           "group": null,
           "deadline": {
-            "stated": null,
+            "stated": "fast",
             "applied": "2029-01-20"
           },
           "verifiability": {
@@ -62223,7 +62223,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
           "type": "outcome",
           "group": null,
           "deadline": {
-            "stated": null,
+            "stated": "soon",
             "applied": "2029-01-20"
           },
           "verifiability": {

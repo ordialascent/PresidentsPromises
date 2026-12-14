@@ -145,6 +145,11 @@ Applied the same way to every promise:
 The stated words are kept in `deadline.stated`; the applied date in
 `deadline.applied`. "Immediately" and "very quickly" are recorded as stated, and
 the applied deadline is end of term (the words give no checkable date).
+`deadline.stated` holds any cited words that attach a time or a speed to the
+commitment itself ("over the next 4 years", "fast", "soon", "the first
+thing"), whatever the applied deadline. Words that date the speaking rather
+than the commitment ("Today we pledge …", "Tonight let us proclaim …") are
+not a deadline.
 
 For an `outcome`, words that name a start ("on day one", "starting on Day 1",
 "when I take the oath") mark when the effort begins, not a date by which a

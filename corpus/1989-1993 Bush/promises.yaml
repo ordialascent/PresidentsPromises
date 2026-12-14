@@ -982,7 +982,7 @@ promises:
     restatement: "Move swiftly on ethanol to create a bigger market for corn."
     type: action
     theme: energy
-    deadline: { stated: null, applied: 1993-01-20 }
+    deadline: { stated: swiftly, applied: 1993-01-20 }
     verifiability:
       level: low
     uncertainty: { extraction: clear }
