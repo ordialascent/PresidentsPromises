@@ -940,7 +940,7 @@ promises:
     type: outcome
     theme: foreign-policy
     deadline:
-      stated: null
+      stated: as quickly as possible
       applied: 2009-01-20
     verifiability:
       level: low
@@ -1127,7 +1127,7 @@ promises:
     type: ongoing
     theme: veterans
     deadline:
-      stated: null
+      stated: during the next 4 years
       applied: 2009-01-20
     verifiability:
       level: low
@@ -1168,7 +1168,7 @@ promises:
     type: ongoing
     theme: immigration
     deadline:
-      stated: null
+      stated: over the next 4 years
       applied: 2009-01-20
     verifiability:
       level: high
@@ -1457,7 +1457,7 @@ promises:
     type: outcome
     theme: economy
     deadline:
-      stated: null
+      stated: Over the next 4 years
       applied: 2009-01-20
     verifiability:
       level: medium
@@ -1479,7 +1479,7 @@ promises:
     type: ongoing
     theme: education
     deadline:
-      stated: null
+      stated: Over the next 4 years
       applied: 2009-01-20
     verifiability:
       level: low
@@ -1497,7 +1497,7 @@ promises:
     type: ongoing
     theme: health
     deadline:
-      stated: null
+      stated: Over the next 4 years
       applied: 2009-01-20
     verifiability:
       level: low
@@ -1515,7 +1515,7 @@ promises:
     type: ongoing
     theme: welfare
     deadline:
-      stated: null
+      stated: Over the next 4 years
       applied: 2009-01-20
     verifiability:
       level: low

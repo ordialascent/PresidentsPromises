@@ -53,7 +53,7 @@ promises:
     type: outcome
     theme: government
     deadline:
-      stated: null
+      stated: quickly
       applied: 2029-01-20
     verifiability:
       level: low
@@ -721,7 +721,7 @@ promises:
     type: outcome
     theme: economy
     deadline:
-      stated: null
+      stated: soon
       applied: 2029-01-20
     verifiability:
       level: low
@@ -1099,7 +1099,7 @@ promises:
     type: action
     theme: immigration
     deadline:
-      stated: null
+      stated: fast
       applied: 2029-01-20
     verifiability:
       level: medium
@@ -1286,7 +1286,7 @@ promises:
     type: outcome
     theme: health
     deadline:
-      stated: null
+      stated: soon
       applied: 2029-01-20
     verifiability:
       level: low

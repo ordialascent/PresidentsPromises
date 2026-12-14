@@ -63,7 +63,7 @@ promises:
     type: outcome
     theme: economy
     deadline:
-      stated: null
+      stated: Starting today
       applied: 2013-01-20
     verifiability:
       level: low

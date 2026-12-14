@@ -849,7 +849,7 @@ promises:
     group: clinton-1996-health
     type: action
     theme: health
-    deadline: { stated: null, applied: 2001-01-20 }
+    deadline: { stated: The first thing, applied: 2001-01-20 }
     verifiability:
       level: medium
       object: "health insurance for unemployed workers"
