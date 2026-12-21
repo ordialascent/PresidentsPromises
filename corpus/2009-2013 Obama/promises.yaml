@@ -4,8 +4,8 @@
 # Every source occurrence is named by an include row in that source's
 # screening ledger (<year>-<kind>.screening.yaml); `npm run validate` checks both.
 #
-# 61 promises (high 6, medium 26, low 29)
-# 24 ambitions (high 3, medium 5, low 16)
+# 62 promises (high 6, medium 27, low 29)
+# 31 ambitions (high 3, medium 6, low 22)
 # Deadlines default to the end of the term (2013-01-20).
 
 protocol: 1
@@ -1523,7 +1523,11 @@ promises:
       stated: null
       applied: 2013-01-20
     verifiability:
-      level: low
+      level: medium
+      object: "US military funding and readiness"
+      record: "DoD budget (National Defense Authorization and appropriations acts); service readiness reports"
+      criterion: "real defense spending is higher in each year of the term than in FY2008"
+      ambiguity: "\"Rebuild\" is not defined and \"future conflicts\" names no capability; the reading is a sustained real increase in the defense budget."
     uncertainty:
       extraction: clear
     links:

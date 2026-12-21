@@ -2,7 +2,7 @@
 # One record per high or medium promise in promises.yaml. Deadline: 2013-01-20
 # unless the promise states another.
 #
-# Complete: high 6/6, medium 26/26.
+# Complete: high 6/6, medium 27/27.
 
 protocol: 1
 verdicts:
@@ -471,6 +471,19 @@ verdicts:
     uncertainty:
       verdict: probable
       note: The record shows the withdrawal; whether it was "responsible" is a judgement the criterion leaves out.
+
+  - promise: obama-2008-rebuild-military
+    verdict: kept
+    as_of: 2026-12-21
+    summary: Real defense outlays were $653.2bn in FY2008 (FY2012 dollars), then $702.3bn, $723.7bn, $715.3bn and $677.9bn in FY2009-2012. They were higher than FY2008 in every year of the term.
+    evidence:
+      - what: OMB Historical Tables, Table 6.1, Composition of Outlays (national defense, constant FY2012 dollars)
+        url: https://www.govinfo.gov/content/pkg/BUDGET-2022-TAB/xls/BUDGET-2022-TAB-7-1.xlsx
+        publisher: Office of Management and Budget (via GovInfo)
+        date: 2021-05-28
+    uncertainty:
+      verdict: probable
+      note: Spending is the only proxy measured; much of it paid for the wars in Iraq and Afghanistan. Real outlays fell from FY2011, and FY2013 ($629.0bn), mostly after the deadline, was below FY2008.
 
   - promise: obama-2008-iran-diplomacy
     verdict: kept

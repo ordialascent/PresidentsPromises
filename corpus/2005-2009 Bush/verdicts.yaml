@@ -2,7 +2,7 @@
 # One record per high or medium promise in promises.yaml. Deadline: 2009-01-20
 # unless the promise states another.
 #
-# Complete: high 16/16, medium 20/20.
+# Complete: high 15/15, medium 21/21.
 
 protocol: 1
 verdicts:

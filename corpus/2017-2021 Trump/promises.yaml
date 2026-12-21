@@ -4,8 +4,8 @@
 # Every source occurrence is named by an include row in that source's
 # screening ledger (<year>-<kind>.screening.yaml); `npm run validate` checks both.
 #
-# 88 promises (high 6, medium 41, low 41)
-# 9 ambitions (high 0, medium 3, low 6)
+# 87 promises (high 5, medium 41, low 41)
+# 10 ambitions (high 0, medium 4, low 6)
 # Deadlines default to the end of the term (2021-01-20).
 
 protocol: 1
