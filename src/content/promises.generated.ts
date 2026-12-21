@@ -36626,7 +36626,7 @@ export const CORPUS_TERMS: CorpusTerm[] = [
         "kind": "promise",
         "theme": "defense",
         "restatement": "Rebuild the military to meet future conflicts.",
-        "quality": "low",
+        "quality": "medium",
         "occurrences": [
           {
             "source": {
@@ -36657,11 +36657,11 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             "applied": "2013-01-20"
           },
           "verifiability": {
-            "level": "low",
-            "object": null,
-            "record": null,
-            "criterion": null,
-            "ambiguity": null
+            "level": "medium",
+            "object": "US military funding and readiness",
+            "record": "DoD budget (National Defense Authorization and appropriations acts); service readiness reports",
+            "criterion": "real defense spending is higher in each year of the term than in FY2008",
+            "ambiguity": "\"Rebuild\" is not defined and \"future conflicts\" names no capability; the reading is a sustained real increase in the defense budget."
           },
           "uncertainty": {
             "extraction": "clear",
@@ -36674,7 +36674,26 @@ export const CORPUS_TERMS: CorpusTerm[] = [
             }
           ]
         },
-        "verdict": null
+        "verdict": {
+          "verdict": "kept",
+          "asOf": "2026-12-21",
+          "summary": "Real defense outlays were $653.2bn in FY2008 (FY2012 dollars), then $702.3bn, $723.7bn, $715.3bn and $677.9bn in FY2009-2012. They were higher than FY2008 in every year of the term.",
+          "attempt": null,
+          "review": null,
+          "evidence": [
+            {
+              "what": "OMB Historical Tables, Table 6.1, Composition of Outlays (national defense, constant FY2012 dollars)",
+              "url": "https://www.govinfo.gov/content/pkg/BUDGET-2022-TAB/xls/BUDGET-2022-TAB-7-1.xlsx",
+              "publisher": "Office of Management and Budget (via GovInfo)",
+              "date": "2021-05-28",
+              "secondary": false
+            }
+          ],
+          "uncertainty": {
+            "verdict": "probable",
+            "note": "Spending is the only proxy measured; much of it paid for the wars in Iraq and Afghanistan. Real outlays fell from FY2011, and FY2013 ($629.0bn), mostly after the deadline, was below FY2008."
+          }
+        }
       },
       {
         "id": "obama-2008-defend-nation",
