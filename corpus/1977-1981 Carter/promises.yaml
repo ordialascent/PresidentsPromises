@@ -5,7 +5,7 @@
 # screening ledger (<year>-<kind>.screening.yaml); `npm run validate` checks both.
 #
 # 19 promises (high 0, medium 8, low 11)
-# 15 ambitions (high 1, medium 1, low 13)
+# 16 ambitions (high 1, medium 2, low 13)
 # Deadlines default to the end of the term (1981-01-20).
 
 protocol: 1

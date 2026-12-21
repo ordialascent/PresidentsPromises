@@ -2,7 +2,7 @@
 # One record per high or medium promise in promises.yaml. Deadline: 2021-01-20
 # unless the promise states another.
 #
-# Complete: high 6/6, medium 41/41.
+# Complete: high 5/5, medium 41/41.
 
 protocol: 1
 verdicts:
